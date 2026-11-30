@@ -84,14 +84,22 @@
   }
 
   function createSubjectCard(level, name, strand) {
-    const card = document.createElement("button");
-    card.type = "button";
+    const isCourse = name === "Counting & Number Sense";
+    const card = document.createElement(isCourse ? "a" : "button");
+    if (isCourse) {
+      card.href = "courses/counting-and-number-sense.html";
+    } else {
+      card.type = "button";
+    }
     card.className = "subject-card";
     card.dataset.level = level.id;
     card.dataset.strand = strand;
     card.dataset.search =
       `${name} ${strand} ${level.name} ${level.range}`.toLowerCase();
-    card.title = `${name} — course page coming soon`;
+    card.title = isCourse
+      ? "Open the Counting & Number Sense course"
+      : `${name} — course page coming soon`;
+    if (isCourse) card.dataset.course = "counting-and-number-sense";
 
     const nameEl = document.createElement("span");
     nameEl.className = "subject-name";
@@ -102,19 +110,27 @@
 
     const tag = document.createElement("span");
     tag.className = "subject-tag";
-    tag.textContent = strand;
+    tag.textContent = isCourse ? "9 modules · Start now" : strand;
 
     const arrow = document.createElement("span");
     arrow.className = "subject-arrow";
     arrow.setAttribute("aria-hidden", "true");
-    arrow.textContent = "↗";
+    arrow.textContent = isCourse ? "→" : "↗";
 
     meta.append(tag, arrow);
     card.append(nameEl, meta);
 
-    card.addEventListener("click", () => {
-      showToast(`“${name}” — course content coming soon.`);
-    });
+    if (isCourse) {
+      card.classList.add("subject-card-course");
+      card.setAttribute(
+        "aria-label",
+        "Counting & Number Sense — open the 9-module interactive course"
+      );
+    } else {
+      card.addEventListener("click", () => {
+        showToast(`“${name}” — course content coming soon.`);
+      });
+    }
 
     return card;
   }

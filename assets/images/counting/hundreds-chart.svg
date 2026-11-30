@@ -1,0 +1,509 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="chartTitle chartDesc">
+  <title id="chartTitle">Hundreds chart with skip-counting patterns</title>
+  <desc id="chartDesc">A hundreds chart from one to one hundred. Even numbers are tinted indigo, multiples of five are outlined in marigold, and multiples of ten are filled green.</desc>
+  <defs>
+    <radialGradient id="chartBg" cx="40%" cy="0%" r="95%">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="60%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#eee9dd"/>
+    </radialGradient>
+    <linearGradient id="chartPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffefb"/>
+      <stop offset="100%" stop-color="#f7f2e7"/>
+    </linearGradient>
+    <filter id="chartShadow" x="-20%" y="-20%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#191814" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#chartBg)"/>
+  <circle cx="1080" cy="120" r="170" fill="#7c3aed" opacity="0.05"/>
+  <circle cx="130" cy="620" r="150" fill="#f2a93b" opacity="0.08"/>
+  <path d="M0 602c210-18 360 16 600 0s390-18 600 0v73H0z" fill="#e6e2d8" opacity="0.55"/>
+
+  <text x="70" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#191814">Hundreds chart</text>
+  <text x="70" y="82" font-family="Verdana, Geneva, sans-serif" font-size="11" font-weight="700" letter-spacing="2.4" fill="#0b7a55">FIND THE PATTERN · PREDICT THE NEXT NUMBER</text>
+
+  <g filter="url(#chartShadow)">
+    <rect x="58" y="92" width="551" height="551" rx="18" fill="#fffefb" stroke="#191814" stroke-opacity="0.08" stroke-width="2"/>
+  </g>
+
+    <g>
+      <rect x="70" y="104" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="95" y="136" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">1</text>
+    </g>
+    <g>
+      <rect x="123" y="104" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="148" y="136" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">2</text>
+    </g>
+    <g>
+      <rect x="176" y="104" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="201" y="136" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">3</text>
+    </g>
+    <g>
+      <rect x="229" y="104" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="254" y="136" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">4</text>
+    </g>
+    <g>
+      <rect x="282" y="104" width="50" height="50" rx="8" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2.5"/>
+      <text x="307" y="136" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#a86f12">5</text>
+    </g>
+    <g>
+      <rect x="335" y="104" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="360" y="136" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">6</text>
+    </g>
+    <g>
+      <rect x="388" y="104" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="413" y="136" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">7</text>
+    </g>
+    <g>
+      <rect x="441" y="104" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="466" y="136" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">8</text>
+    </g>
+    <g>
+      <rect x="494" y="104" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="519" y="136" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">9</text>
+    </g>
+    <g>
+      <rect x="547" y="104" width="50" height="50" rx="8" fill="#0b7a55" stroke="#0b7a55" stroke-width="2.5"/>
+      <text x="572" y="136" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#ffffff">10</text>
+    </g>
+    <g>
+      <rect x="70" y="157" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="95" y="189" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">11</text>
+    </g>
+    <g>
+      <rect x="123" y="157" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="148" y="189" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">12</text>
+    </g>
+    <g>
+      <rect x="176" y="157" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="201" y="189" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">13</text>
+    </g>
+    <g>
+      <rect x="229" y="157" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="254" y="189" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">14</text>
+    </g>
+    <g>
+      <rect x="282" y="157" width="50" height="50" rx="8" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2.5"/>
+      <text x="307" y="189" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#a86f12">15</text>
+    </g>
+    <g>
+      <rect x="335" y="157" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="360" y="189" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">16</text>
+    </g>
+    <g>
+      <rect x="388" y="157" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="413" y="189" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">17</text>
+    </g>
+    <g>
+      <rect x="441" y="157" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="466" y="189" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">18</text>
+    </g>
+    <g>
+      <rect x="494" y="157" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="519" y="189" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">19</text>
+    </g>
+    <g>
+      <rect x="547" y="157" width="50" height="50" rx="8" fill="#0b7a55" stroke="#0b7a55" stroke-width="2.5"/>
+      <text x="572" y="189" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#ffffff">20</text>
+    </g>
+    <g>
+      <rect x="70" y="210" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="95" y="242" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">21</text>
+    </g>
+    <g>
+      <rect x="123" y="210" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="148" y="242" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">22</text>
+    </g>
+    <g>
+      <rect x="176" y="210" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="201" y="242" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">23</text>
+    </g>
+    <g>
+      <rect x="229" y="210" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="254" y="242" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">24</text>
+    </g>
+    <g>
+      <rect x="282" y="210" width="50" height="50" rx="8" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2.5"/>
+      <text x="307" y="242" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#a86f12">25</text>
+    </g>
+    <g>
+      <rect x="335" y="210" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="360" y="242" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">26</text>
+    </g>
+    <g>
+      <rect x="388" y="210" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="413" y="242" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">27</text>
+    </g>
+    <g>
+      <rect x="441" y="210" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="466" y="242" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">28</text>
+    </g>
+    <g>
+      <rect x="494" y="210" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="519" y="242" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">29</text>
+    </g>
+    <g>
+      <rect x="547" y="210" width="50" height="50" rx="8" fill="#0b7a55" stroke="#0b7a55" stroke-width="2.5"/>
+      <text x="572" y="242" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#ffffff">30</text>
+    </g>
+    <g>
+      <rect x="70" y="263" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="95" y="295" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">31</text>
+    </g>
+    <g>
+      <rect x="123" y="263" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="148" y="295" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">32</text>
+    </g>
+    <g>
+      <rect x="176" y="263" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="201" y="295" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">33</text>
+    </g>
+    <g>
+      <rect x="229" y="263" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="254" y="295" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">34</text>
+    </g>
+    <g>
+      <rect x="282" y="263" width="50" height="50" rx="8" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2.5"/>
+      <text x="307" y="295" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#a86f12">35</text>
+    </g>
+    <g>
+      <rect x="335" y="263" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="360" y="295" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">36</text>
+    </g>
+    <g>
+      <rect x="388" y="263" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="413" y="295" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">37</text>
+    </g>
+    <g>
+      <rect x="441" y="263" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="466" y="295" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">38</text>
+    </g>
+    <g>
+      <rect x="494" y="263" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="519" y="295" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">39</text>
+    </g>
+    <g>
+      <rect x="547" y="263" width="50" height="50" rx="8" fill="#0b7a55" stroke="#0b7a55" stroke-width="2.5"/>
+      <text x="572" y="295" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#ffffff">40</text>
+    </g>
+    <g>
+      <rect x="70" y="316" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="95" y="348" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">41</text>
+    </g>
+    <g>
+      <rect x="123" y="316" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="148" y="348" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">42</text>
+    </g>
+    <g>
+      <rect x="176" y="316" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="201" y="348" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">43</text>
+    </g>
+    <g>
+      <rect x="229" y="316" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="254" y="348" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">44</text>
+    </g>
+    <g>
+      <rect x="282" y="316" width="50" height="50" rx="8" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2.5"/>
+      <text x="307" y="348" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#a86f12">45</text>
+    </g>
+    <g>
+      <rect x="335" y="316" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="360" y="348" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">46</text>
+    </g>
+    <g>
+      <rect x="388" y="316" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="413" y="348" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">47</text>
+    </g>
+    <g>
+      <rect x="441" y="316" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="466" y="348" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">48</text>
+    </g>
+    <g>
+      <rect x="494" y="316" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="519" y="348" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">49</text>
+    </g>
+    <g>
+      <rect x="547" y="316" width="50" height="50" rx="8" fill="#0b7a55" stroke="#0b7a55" stroke-width="2.5"/>
+      <text x="572" y="348" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#ffffff">50</text>
+    </g>
+    <g>
+      <rect x="70" y="369" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="95" y="401" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">51</text>
+    </g>
+    <g>
+      <rect x="123" y="369" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="148" y="401" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">52</text>
+    </g>
+    <g>
+      <rect x="176" y="369" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="201" y="401" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">53</text>
+    </g>
+    <g>
+      <rect x="229" y="369" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="254" y="401" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">54</text>
+    </g>
+    <g>
+      <rect x="282" y="369" width="50" height="50" rx="8" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2.5"/>
+      <text x="307" y="401" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#a86f12">55</text>
+    </g>
+    <g>
+      <rect x="335" y="369" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="360" y="401" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">56</text>
+    </g>
+    <g>
+      <rect x="388" y="369" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="413" y="401" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">57</text>
+    </g>
+    <g>
+      <rect x="441" y="369" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="466" y="401" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">58</text>
+    </g>
+    <g>
+      <rect x="494" y="369" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="519" y="401" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">59</text>
+    </g>
+    <g>
+      <rect x="547" y="369" width="50" height="50" rx="8" fill="#0b7a55" stroke="#0b7a55" stroke-width="2.5"/>
+      <text x="572" y="401" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#ffffff">60</text>
+    </g>
+    <g>
+      <rect x="70" y="422" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="95" y="454" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">61</text>
+    </g>
+    <g>
+      <rect x="123" y="422" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="148" y="454" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">62</text>
+    </g>
+    <g>
+      <rect x="176" y="422" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="201" y="454" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">63</text>
+    </g>
+    <g>
+      <rect x="229" y="422" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="254" y="454" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">64</text>
+    </g>
+    <g>
+      <rect x="282" y="422" width="50" height="50" rx="8" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2.5"/>
+      <text x="307" y="454" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#a86f12">65</text>
+    </g>
+    <g>
+      <rect x="335" y="422" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="360" y="454" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">66</text>
+    </g>
+    <g>
+      <rect x="388" y="422" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="413" y="454" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">67</text>
+    </g>
+    <g>
+      <rect x="441" y="422" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="466" y="454" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">68</text>
+    </g>
+    <g>
+      <rect x="494" y="422" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="519" y="454" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">69</text>
+    </g>
+    <g>
+      <rect x="547" y="422" width="50" height="50" rx="8" fill="#0b7a55" stroke="#0b7a55" stroke-width="2.5"/>
+      <text x="572" y="454" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#ffffff">70</text>
+    </g>
+    <g>
+      <rect x="70" y="475" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="95" y="507" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">71</text>
+    </g>
+    <g>
+      <rect x="123" y="475" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="148" y="507" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">72</text>
+    </g>
+    <g>
+      <rect x="176" y="475" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="201" y="507" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">73</text>
+    </g>
+    <g>
+      <rect x="229" y="475" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="254" y="507" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">74</text>
+    </g>
+    <g>
+      <rect x="282" y="475" width="50" height="50" rx="8" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2.5"/>
+      <text x="307" y="507" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#a86f12">75</text>
+    </g>
+    <g>
+      <rect x="335" y="475" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="360" y="507" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">76</text>
+    </g>
+    <g>
+      <rect x="388" y="475" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="413" y="507" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">77</text>
+    </g>
+    <g>
+      <rect x="441" y="475" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="466" y="507" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">78</text>
+    </g>
+    <g>
+      <rect x="494" y="475" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="519" y="507" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">79</text>
+    </g>
+    <g>
+      <rect x="547" y="475" width="50" height="50" rx="8" fill="#0b7a55" stroke="#0b7a55" stroke-width="2.5"/>
+      <text x="572" y="507" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#ffffff">80</text>
+    </g>
+    <g>
+      <rect x="70" y="528" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="95" y="560" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">81</text>
+    </g>
+    <g>
+      <rect x="123" y="528" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="148" y="560" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">82</text>
+    </g>
+    <g>
+      <rect x="176" y="528" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="201" y="560" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">83</text>
+    </g>
+    <g>
+      <rect x="229" y="528" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="254" y="560" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">84</text>
+    </g>
+    <g>
+      <rect x="282" y="528" width="50" height="50" rx="8" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2.5"/>
+      <text x="307" y="560" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#a86f12">85</text>
+    </g>
+    <g>
+      <rect x="335" y="528" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="360" y="560" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">86</text>
+    </g>
+    <g>
+      <rect x="388" y="528" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="413" y="560" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">87</text>
+    </g>
+    <g>
+      <rect x="441" y="528" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="466" y="560" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">88</text>
+    </g>
+    <g>
+      <rect x="494" y="528" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="519" y="560" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">89</text>
+    </g>
+    <g>
+      <rect x="547" y="528" width="50" height="50" rx="8" fill="#0b7a55" stroke="#0b7a55" stroke-width="2.5"/>
+      <text x="572" y="560" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#ffffff">90</text>
+    </g>
+    <g>
+      <rect x="70" y="581" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="95" y="613" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">91</text>
+    </g>
+    <g>
+      <rect x="123" y="581" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="148" y="613" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">92</text>
+    </g>
+    <g>
+      <rect x="176" y="581" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="201" y="613" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">93</text>
+    </g>
+    <g>
+      <rect x="229" y="581" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="254" y="613" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">94</text>
+    </g>
+    <g>
+      <rect x="282" y="581" width="50" height="50" rx="8" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2.5"/>
+      <text x="307" y="613" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#a86f12">95</text>
+    </g>
+    <g>
+      <rect x="335" y="581" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="360" y="613" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">96</text>
+    </g>
+    <g>
+      <rect x="388" y="581" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="413" y="613" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">97</text>
+    </g>
+    <g>
+      <rect x="441" y="581" width="50" height="50" rx="8" fill="#e9efff" stroke="#d5defa" stroke-width="1.5"/>
+      <text x="466" y="613" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#3056d3">98</text>
+    </g>
+    <g>
+      <rect x="494" y="581" width="50" height="50" rx="8" fill="#fffefb" stroke="#e6e2d8" stroke-width="1.5"/>
+      <text x="519" y="613" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="600" fill="#191814">99</text>
+    </g>
+    <g>
+      <rect x="547" y="581" width="50" height="50" rx="8" fill="#0b7a55" stroke="#0b7a55" stroke-width="2.5"/>
+      <text x="572" y="613" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#ffffff">100</text>
+    </g>
+
+  <g filter="url(#chartShadow)">
+    <rect x="640" y="104" width="490" height="500" rx="22" fill="url(#chartPanel)" stroke="#191814" stroke-opacity="0.08" stroke-width="2"/>
+  </g>
+  <text x="670" y="146" font-family="Verdana, Geneva, sans-serif" font-size="12" font-weight="700" letter-spacing="2.4" fill="#3056d3">COUNT BY 5s</text>
+  <text x="670" y="194" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="600" fill="#191814">5, 10, 15, 20 …</text>
+  <text x="670" y="228" font-family="Verdana, Geneva, sans-serif" font-size="13" fill="#191814" opacity="0.66">Every multiple of 5 ends in 0 or 5.</text>
+  <text x="670" y="250" font-family="Verdana, Geneva, sans-serif" font-size="13" fill="#191814" opacity="0.66">Every other one is a multiple of 10.</text>
+
+  <g transform="translate(670 280)">
+    <rect x="0" y="0" width="26" height="26" rx="7" fill="#e9efff" stroke="#d5defa" stroke-width="2"/>
+    <text x="40" y="19" font-family="Verdana, Geneva, sans-serif" font-size="12" fill="#191814" opacity="0.72">Multiples of 2</text>
+    <rect x="196" y="0" width="26" height="26" rx="7" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2.5"/>
+    <text x="236" y="19" font-family="Verdana, Geneva, sans-serif" font-size="12" fill="#191814" opacity="0.72">Multiples of 5</text>
+    <rect x="0" y="42" width="26" height="26" rx="7" fill="#0b7a55"/>
+    <text x="40" y="61" font-family="Verdana, Geneva, sans-serif" font-size="12" fill="#191814" opacity="0.72">Multiples of 10 — both</text>
+  </g>
+
+  <path d="M670 356h430" stroke="#191814" stroke-opacity="0.12" stroke-width="2" stroke-dasharray="5 7"/>
+
+  <text x="670" y="392" font-family="Verdana, Geneva, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8" fill="#a86f12">THE SEQUENCE</text>
+    <g>
+      <rect x="654" y="424" width="64" height="42" rx="10" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2"/>
+      <text x="686" y="451" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#a86f12">5</text>
+    </g>
+    <g>
+      <rect x="728" y="424" width="64" height="42" rx="10" fill="#0b7a55" stroke="#0b7a55" stroke-width="2"/>
+      <text x="760" y="451" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#ffffff">10</text>
+    </g>
+    <g>
+      <rect x="802" y="424" width="64" height="42" rx="10" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2"/>
+      <text x="834" y="451" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#a86f12">15</text>
+    </g>
+    <g>
+      <rect x="876" y="424" width="64" height="42" rx="10" fill="#0b7a55" stroke="#0b7a55" stroke-width="2"/>
+      <text x="908" y="451" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#ffffff">20</text>
+    </g>
+    <g>
+      <rect x="950" y="424" width="64" height="42" rx="10" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2"/>
+      <text x="982" y="451" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#a86f12">25</text>
+    </g>
+    <g>
+      <rect x="1024" y="424" width="64" height="42" rx="10" fill="#0b7a55" stroke="#0b7a55" stroke-width="2"/>
+      <text x="1056" y="451" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#ffffff">30</text>
+    </g>
+    <g>
+      <rect x="654" y="478" width="64" height="42" rx="10" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2"/>
+      <text x="686" y="505" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#a86f12">35</text>
+    </g>
+    <g>
+      <rect x="728" y="478" width="64" height="42" rx="10" fill="#0b7a55" stroke="#0b7a55" stroke-width="2"/>
+      <text x="760" y="505" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#ffffff">40</text>
+    </g>
+    <g>
+      <rect x="802" y="478" width="64" height="42" rx="10" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2"/>
+      <text x="834" y="505" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#a86f12">45</text>
+    </g>
+    <g>
+      <rect x="876" y="478" width="64" height="42" rx="10" fill="#0b7a55" stroke="#0b7a55" stroke-width="2"/>
+      <text x="908" y="505" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#ffffff">50</text>
+    </g>
+    <g>
+      <rect x="950" y="478" width="64" height="42" rx="10" fill="#fdf0d8" stroke="#f2a93b" stroke-width="2"/>
+      <text x="982" y="505" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#a86f12">55</text>
+    </g>
+    <g>
+      <rect x="1024" y="478" width="64" height="42" rx="10" fill="#0b7a55" stroke="#0b7a55" stroke-width="2"/>
+      <text x="1056" y="505" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#ffffff">60</text>
+    </g>
+
+  <g transform="translate(670 548)">
+    <rect width="430" height="34" rx="10" fill="#0b7a55" opacity="0.1"/>
+    <text x="14" y="22" font-family="Verdana, Geneva, sans-serif" font-size="12" fill="#0b7a55">Skip counting is repeated addition: add 5 each time.</text>
+  </g>
+
+  <g transform="translate(1128 610)" opacity="0.65">
+    <path d="M0 0h-34M-17-17v34" stroke="#191814" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

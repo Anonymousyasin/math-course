@@ -793,6 +793,57 @@ input {
   display: none;
 }
 
+a.subject-card {
+  text-decoration: none;
+}
+
+.subject-card-course {
+  border-color: color-mix(in srgb, #0b7a55 34%, var(--border));
+  background:
+    linear-gradient(
+      135deg,
+      color-mix(in srgb, #0b7a55 7%, var(--surface)),
+      var(--surface) 62%
+    );
+}
+
+.subject-card-course::after {
+  content: "";
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #0b7a55;
+  box-shadow: 0 0 0 4px color-mix(in srgb, #0b7a55 16%, transparent);
+}
+
+.subject-card-course .subject-tag {
+  background: color-mix(in srgb, #0b7a55 12%, var(--surface));
+  color: #0b7a55;
+  font-weight: 700;
+}
+
+.subject-card-course .subject-name {
+  padding-right: 14px;
+}
+
+[data-theme="dark"] .subject-card-course {
+  border-color: color-mix(in srgb, #34d399 34%, var(--border));
+  background:
+    linear-gradient(
+      135deg,
+      color-mix(in srgb, #34d399 8%, var(--surface)),
+      var(--surface) 62%
+    );
+}
+
+[data-theme="dark"] .subject-card-course .subject-tag {
+  background: color-mix(in srgb, #34d399 15%, var(--surface));
+  color: #34d399;
+}
+
 .subject-name {
   font-size: 0.96rem;
   font-weight: 600;

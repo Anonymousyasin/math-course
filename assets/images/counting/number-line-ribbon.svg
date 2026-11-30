@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="lineTitle lineDesc">
+  <title id="lineTitle">Number line ribbon with benchmarks</title>
+  <desc id="lineDesc">A colorful ribbon number line from zero to one hundred with benchmark ticks at 0, 25, 50, 75, and 100, and a marker at 82.</desc>
+  <defs>
+    <radialGradient id="lineBg" cx="50%" cy="0%" r="95%">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="60%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#eee9dd"/>
+    </radialGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b7a55"/>
+      <stop offset="42%" stop-color="#3056d3"/>
+      <stop offset="72%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#d11441"/>
+    </linearGradient>
+    <linearGradient id="ribbonShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#191814" stop-opacity="0.18"/>
+    </linearGradient>
+    <filter id="lineShadow" x="-10%" y="-40%" width="120%" height="200%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#191814" flood-opacity="0.18"/>
+    </filter>
+    <filter id="pinShadow" x="-60%" y="-40%" width="220%" height="200%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#191814" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#lineBg)"/>
+  <circle cx="600" cy="300" r="260" fill="#3056d3" opacity="0.05"/>
+  <circle cx="1030" cy="130" r="130" fill="#f2a93b" opacity="0.12"/>
+  <circle cx="160" cy="540" r="150" fill="#7c3aed" opacity="0.06"/>
+  <path d="M0 560c200-18 340 18 600 0s390-20 600 0v115H0z" fill="#e6e2d8" opacity="0.55"/>
+
+  <!-- decorative clouds -->
+  <g fill="#ffffff" opacity="0.75">
+    <path d="M150 150c0-18 14-32 32-32 6-20 24-34 46-34 25 0 45 18 48 42 18 2 31 16 31 33 0 18-15 33-34 33H181c-17 0-31-14-31-32z"/>
+    <path d="M930 96c0-13 10-23 23-23 4-14 17-24 32-24 18 0 32 13 34 30 13 1 22 11 22 23 0 13-11 24-24 24H953c-13 0-23-11-23-23z" opacity="0.7"/>
+  </g>
+
+  <g transform="translate(1040 512)" opacity="0.7">
+    <circle cx="0" cy="0" r="30" fill="#f2a93b"/>
+    <g stroke="#f2a93b" stroke-width="4" stroke-linecap="round">
+      <path d="M0-46v-12M0 46v12M-46 0h-12M46 0h12M-33-33l-8-8M33 33l8 8M33-33l8-8M-33 33l-8 8"/>
+    </g>
+  </g>
+
+  <!-- equal-step guide -->
+  <g opacity="0.55" font-family="Verdana, Geneva, sans-serif" font-size="12" font-weight="600" fill="#191814">
+    <text x="600" y="196" text-anchor="middle" letter-spacing="2.5">EQUAL STEPS · EQUAL DISTANCES</text>
+  </g>
+
+  <!-- ribbon -->
+  <g filter="url(#lineShadow)">
+    <rect x="90" y="330" width="1020" height="30" rx="15" fill="url(#ribbon)"/>
+    <rect x="90" y="330" width="1020" height="30" rx="15" fill="url(#ribbonShade)"/>
+    <path d="M90 345h1020" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="10 10"/>
+    <path d="M72 345l20-13v26z" fill="#0b7a55"/>
+    <path d="M1128 345l-20-13v26z" fill="#d11441"/>
+  </g>
+
+  <!-- ticks and labels -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="600" fill="#191814" text-anchor="middle">
+    <g>
+      <path d="M90 316v58" stroke="#191814" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="90" cy="345" r="7" fill="#fdfcf8" stroke="#191814" stroke-width="3"/>
+      <text x="90" y="420">0</text>
+    </g>
+    <g>
+      <path d="M345 322v46" stroke="#191814" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="345" cy="345" r="6" fill="#fdfcf8" stroke="#191814" stroke-width="3"/>
+      <text x="345" y="420">25</text>
+    </g>
+    <g>
+      <path d="M600 314v62" stroke="#191814" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="600" cy="345" r="7" fill="#fdfcf8" stroke="#191814" stroke-width="3"/>
+      <text x="600" y="420">50</text>
+      <text x="600" y="450" font-family="Verdana, Geneva, sans-serif" font-size="11" font-weight="600" fill="#0b7a55">HALFWAY</text>
+    </g>
+    <g>
+      <path d="M855 322v46" stroke="#191814" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="855" cy="345" r="6" fill="#fdfcf8" stroke="#191814" stroke-width="3"/>
+      <text x="855" y="420">75</text>
+    </g>
+    <g>
+      <path d="M1110 316v58" stroke="#191814" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="1110" cy="345" r="7" fill="#fdfcf8" stroke="#191814" stroke-width="3"/>
+      <text x="1110" y="420">100</text>
+    </g>
+  </g>
+
+  <!-- 82 marker -->
+  <g filter="url(#pinShadow)">
+    <path d="M926 345V270" stroke="#d11441" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="926" cy="345" r="12" fill="#d11441" stroke="#fdfcf8" stroke-width="4"/>
+    <g transform="translate(926 240)">
+      <rect x="-52" y="-40" width="104" height="62" rx="14" fill="#d11441"/>
+      <path d="M-8 22h16l-8 12z" fill="#d11441"/>
+      <text x="0" y="1" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="600" fill="#ffffff">82</text>
+    </g>
+  </g>
+
+  <!-- distance hint -->
+  <g transform="translate(780 476)">
+    <rect width="220" height="66" rx="12" fill="#fffefb" stroke="#191814" stroke-opacity="0.1" stroke-width="2"/>
+    <text x="16" y="25" font-family="Verdana, Geneva, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#d11441">BENCHMARK THINKING</text>
+    <text x="16" y="48" font-family="Verdana, Geneva, sans-serif" font-size="12" fill="#191814" opacity="0.7">82 is 7 past 75, and 18 below 100.</text>
+  </g>
+
+  <g transform="translate(120 476)">
+    <rect width="200" height="66" rx="12" fill="#fffefb" stroke="#191814" stroke-opacity="0.1" stroke-width="2"/>
+    <text x="16" y="25" font-family="Verdana, Geneva, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#0b7a55">EQUAL SPACING</text>
+    <text x="16" y="48" font-family="Verdana, Geneva, sans-serif" font-size="12" fill="#191814" opacity="0.7">0 → 25 is the same jump as 25 → 50.</text>
+  </g>
+
+  <g transform="translate(600 560)" opacity="0.65">
+    <path d="M-8 0h16M0-8v16" stroke="#191814" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -4,6 +4,9 @@ A comprehensive, searchable catalog of **486 mathematics subjects** — from ear
 arithmetic to research-level mathematics. Built with plain HTML, CSS, and
 JavaScript, with no build step and no dependencies.
 
+The first full course, **Counting & Number Sense**, is live: nine interactive
+modules with labs, checks, teaching notes, saved progress, and a final challenge.
+
 **Live preprint:** https://github.com/Anonymousyasin/math-course  
 **Local:** `http://localhost:8000`
 
@@ -56,10 +59,41 @@ arithmetic connects upward to algebra, analysis, topology, and modern research.
 - ⚡ **Zero dependencies** — static HTML, CSS, and vanilla JS
 - 🧭 **Accessible** — semantic sections, keyboard focus states, ARIA labels,
   reduced-motion support
+- 🎓 **First full course** — Counting & Number Sense: 9 modules, 8 interactive
+  labs, 19 module checks, a 6-question final challenge, glossary, research
+  notes, and browser-saved progress
 
-Subject cards are placeholders for now: clicking one shows a “coming soon”
-notice. The catalog is the foundation for future course pages, lessons,
-exercises, and progress tracking.
+The Counting & Number Sense card opens the course. Other subject cards are
+placeholders for now: clicking one shows a “coming soon” notice. The catalog is
+the foundation for the remaining course pages, lessons, and exercises.
+
+### Counting & Number Sense course
+
+Open the card on the catalog, or go directly to
+`courses/counting-and-number-sense.html`.
+
+| Module | Interactive |
+| --- | --- |
+| 01 · Counting principles | Firefly counting jar |
+| 02 · Subitizing | Flash-pattern ten-frame |
+| 03 · Compare & order | Balance challenge |
+| 04 · Place value | Base-ten builder with regrouping |
+| 05 · Number line | Draggable benchmark line |
+| 06 · Parts & wholes | Make-ten number bonds |
+| 07 · Skip counting | Interactive hundreds chart |
+| 08 · Estimation | Estimation jar + rounding |
+| 09 · Real-world number sense | Final mixed challenge |
+
+Progress is stored under `mathcourse-counting-progress-v1` in `localStorage`.
+The course reuses the catalog’s `mathcourse-theme` preference.
+
+### Course illustrations
+
+The course ships with ten custom SVG illustrations in
+`assets/images/counting/`. Each `<img>` displays its SVG immediately and probes
+for a matching PNG, so AI-generated replacements can be dropped in without code
+changes or a broken-image flash. Detailed, palette-matched prompts for all ten
+images are in [`IMAGE-PROMPTS.md`](IMAGE-PROMPTS.md).
 
 ---
 
@@ -84,10 +118,18 @@ Then open **http://localhost:8000**.
 
 ```
 math-course/
-├── index.html    # Page shell, hero, search, footer
-├── style.css     # Design system, responsive layout, dark mode
-├── data.js       # The full subject catalog (levels → subjects → strands)
-├── app.js        # Rendering, search/filtering, theme, interactions
+├── index.html          # Catalog shell, hero, search, footer
+├── style.css           # Design system, responsive layout, dark mode
+├── data.js             # The full subject catalog (levels → subjects → strands)
+├── app.js              # Rendering, search/filtering, theme, interactions
+├── courses/
+│   └── counting-and-number-sense.html
+├── course.css          # Course layout, labs, quizzes, responsive states
+├── course.js           # Course progress, labs, quiz engine, image fallback
+├── assets/
+│   └── images/
+│       └── counting/   # 10 SVG illustrations (+ generated PNG replacements)
+├── IMAGE-PROMPTS.md    # Brand-consistent prompts for all course images
 └── README.md
 ```
 
@@ -105,10 +147,11 @@ Counts, filters, and the catalog totals update automatically.
 
 ## Roadmap
 
-- [ ] Individual subject pages with syllabi and prerequisites
+- [x] First complete course page: Counting & Number Sense
+- [x] Interactive labs, module checks, and saved progress
+- [ ] Course pages for the remaining 485 subjects
 - [ ] Learning paths across levels
-- [ ] Lessons, worked examples, and practice exercises
-- [ ] Progress tracking and bookmarks
+- [ ] Lessons, worked examples, and practice exercises for every course
 - [ ] Exam-prep tracks (JEE, SAT, A-Level, Olympiad)
 - [ ] Search by prerequisites and difficulty
 

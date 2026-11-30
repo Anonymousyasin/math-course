@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="marketTitle marketDesc">
+  <title id="marketTitle">Market stall with apples grouped by ten</title>
+  <desc id="marketDesc">A market stall with two crates of ten apples and one crate of four apples, beside a chalkboard showing twenty-four as two tens and four ones.</desc>
+  <defs>
+    <radialGradient id="marketBg" cx="50%" cy="0%" r="95%">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="60%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#eee9dd"/>
+    </radialGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2c49a"/>
+      <stop offset="100%" stop-color="#c9a374"/>
+    </linearGradient>
+    <linearGradient id="counterWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9b98c"/>
+      <stop offset="100%" stop-color="#b98f5e"/>
+    </linearGradient>
+    <linearGradient id="boardGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#175343"/>
+      <stop offset="100%" stop-color="#0d3b30"/>
+    </linearGradient>
+    <radialGradient id="appleRed" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#f05272"/>
+      <stop offset="100%" stop-color="#c8103c"/>
+    </radialGradient>
+    <radialGradient id="appleWarm" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#ffc76a"/>
+      <stop offset="100%" stop-color="#e89a25"/>
+    </radialGradient>
+    <pattern id="awningStripe" width="76" height="200" patternUnits="userSpaceOnUse">
+      <rect width="76" height="200" fill="#fdfcf8"/>
+      <rect width="38" height="200" fill="#d11441"/>
+    </pattern>
+    <filter id="marketShadow" x="-25%" y="-20%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#191814" flood-opacity="0.16"/>
+    </filter>
+    <filter id="fruitShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#191814" flood-opacity="0.22"/>
+    </filter>
+    <clipPath id="awningClip">
+      <path d="M64 80v94c0 30 144 30 144 0c0 30 144 30 144 0c0 30 144 30 144 0c0 30 144 30 144 0c0 30 144 30 144 0V80z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#marketBg)"/>
+  <circle cx="1050" cy="150" r="180" fill="#f2a93b" opacity="0.1"/>
+  <circle cx="140" cy="580" r="150" fill="#0b7a55" opacity="0.05"/>
+  <path d="M0 552h1200v123H0z" fill="#e6e2d8"/>
+  <path d="M0 552h1200" stroke="#191814" stroke-opacity="0.08" stroke-width="2"/>
+  <g opacity="0.35" stroke="#191814" stroke-width="2">
+    <path d="M60 640h160M980 640h150M500 660h120"/>
+  </g>
+
+  <!-- bunting -->
+  <g>
+    <path d="M780 66c130 58 250 48 360 18" fill="none" stroke="#191814" stroke-width="2" opacity="0.4"/>
+    <path d="M812 84l14 34 20-30z" fill="#3056d3"/>
+    <path d="M884 96l16 32 18-34z" fill="#f2a93b"/>
+    <path d="M960 98l14 32 20-32z" fill="#7c3aed"/>
+    <path d="M1036 88l14 30 20-30z" fill="#0b7a55"/>
+  </g>
+
+  <!-- posts -->
+  <g>
+    <rect x="92" y="178" width="16" height="372" rx="6" fill="url(#wood)"/>
+    <rect x="720" y="178" width="16" height="372" rx="6" fill="url(#wood)"/>
+  </g>
+
+  <!-- awning -->
+  <g filter="url(#marketShadow)">
+    <path d="M64 80v94c0 30 144 30 144 0c0 30 144 30 144 0c0 30 144 30 144 0c0 30 144 30 144 0c0 30 144 30 144 0V80z" fill="url(#awningStripe)"/>
+    <path d="M64 80v94c0 30 144 30 144 0c0 30 144 30 144 0c0 30 144 30 144 0c0 30 144 30 144 0c0 30 144 30 144 0V80z" fill="none" stroke="#191814" stroke-opacity="0.12" stroke-width="2"/>
+    <rect x="64" y="80" width="720" height="14" fill="#191814" opacity="0.14"/>
+  </g>
+
+  <!-- sign hanging from awning -->
+  <g transform="translate(360 214) rotate(-2)" filter="url(#marketShadow)">
+    <rect x="-92" y="-30" width="184" height="58" rx="10" fill="#fdfcf8" stroke="#191814" stroke-opacity="0.12" stroke-width="2"/>
+    <text x="0" y="4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="600" fill="#191814">FRESH APPLES</text>
+    <text x="0" y="21" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="9" font-weight="700" letter-spacing="2" fill="#0b7a55">GROWN LOCALLY</text>
+    <path d="M-70-30v-16M70-30v-16" stroke="#191814" stroke-width="2" opacity="0.4"/>
+  </g>
+
+  <!-- counter -->
+  <g filter="url(#marketShadow)">
+    <rect x="56" y="430" width="724" height="26" rx="8" fill="#e2c49a"/>
+    <rect x="56" y="456" width="724" height="106" rx="0" fill="url(#counterWood)"/>
+    <rect x="56" y="456" width="724" height="10" fill="#191814" opacity="0.1"/>
+    <g stroke="#191814" stroke-opacity="0.1" stroke-width="2">
+      <path d="M150 466v96M300 466v96M450 466v96M600 466v96M710 466v96"/>
+    </g>
+  </g>
+
+  <!-- crate one: 10 -->
+  <g>
+    <rect x="112" y="312" width="190" height="118" rx="8" fill="url(#wood)" stroke="#8f6a40" stroke-width="2"/>
+    <rect x="112" y="312" width="190" height="14" rx="7" fill="#e9cfab"/>
+    <g filter="url(#fruitShadow)">
+      <circle cx="140" cy="338" r="14" fill="url(#appleRed)"/>
+      <circle cx="177" cy="338" r="14" fill="url(#appleRed)"/>
+      <circle cx="214" cy="338" r="14" fill="url(#appleRed)"/>
+      <circle cx="251" cy="338" r="14" fill="url(#appleRed)"/>
+      <circle cx="288" cy="338" r="14" fill="url(#appleRed)"/>
+      <circle cx="140" cy="372" r="14" fill="url(#appleRed)"/>
+      <circle cx="177" cy="372" r="14" fill="url(#appleRed)"/>
+      <circle cx="214" cy="372" r="14" fill="url(#appleRed)"/>
+      <circle cx="251" cy="372" r="14" fill="url(#appleRed)"/>
+      <circle cx="288" cy="372" r="14" fill="url(#appleRed)"/>
+    </g>
+    <g fill="#0b7a55">
+      <path d="M140 323c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+      <path d="M177 323c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+      <path d="M214 323c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+      <path d="M251 323c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+      <path d="M288 323c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+    </g>
+    <rect x="112" y="392" width="190" height="38" rx="0" fill="#d3ad7d" opacity="0.94"/>
+    <g stroke="#8f6a40" stroke-width="2" opacity="0.5">
+      <path d="M112 402h190M112 420h190"/>
+    </g>
+    <g transform="translate(207 424)">
+      <rect x="-26" y="-14" width="52" height="28" rx="14" fill="#0b7a55"/>
+      <text x="0" y="6" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="600" fill="#ffffff">10</text>
+    </g>
+  </g>
+
+  <!-- crate two: 10 -->
+  <g>
+    <rect x="326" y="312" width="190" height="118" rx="8" fill="url(#wood)" stroke="#8f6a40" stroke-width="2"/>
+    <rect x="326" y="312" width="190" height="14" rx="7" fill="#e9cfab"/>
+    <g filter="url(#fruitShadow)">
+      <circle cx="354" cy="338" r="14" fill="url(#appleWarm)"/>
+      <circle cx="391" cy="338" r="14" fill="url(#appleWarm)"/>
+      <circle cx="428" cy="338" r="14" fill="url(#appleWarm)"/>
+      <circle cx="465" cy="338" r="14" fill="url(#appleWarm)"/>
+      <circle cx="502" cy="338" r="14" fill="url(#appleWarm)"/>
+      <circle cx="354" cy="372" r="14" fill="url(#appleWarm)"/>
+      <circle cx="391" cy="372" r="14" fill="url(#appleWarm)"/>
+      <circle cx="428" cy="372" r="14" fill="url(#appleWarm)"/>
+      <circle cx="465" cy="372" r="14" fill="url(#appleWarm)"/>
+      <circle cx="502" cy="372" r="14" fill="url(#appleWarm)"/>
+    </g>
+    <g fill="#0b7a55">
+      <path d="M354 323c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+      <path d="M391 323c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+      <path d="M428 323c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+      <path d="M465 323c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+      <path d="M502 323c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+    </g>
+    <rect x="326" y="392" width="190" height="38" rx="0" fill="#d3ad7d" opacity="0.94"/>
+    <g stroke="#8f6a40" stroke-width="2" opacity="0.5">
+      <path d="M326 402h190M326 420h190"/>
+    </g>
+    <g transform="translate(421 424)">
+      <rect x="-26" y="-14" width="52" height="28" rx="14" fill="#0b7a55"/>
+      <text x="0" y="6" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="600" fill="#ffffff">10</text>
+    </g>
+  </g>
+
+  <!-- crate three: 4 -->
+  <g>
+    <rect x="540" y="348" width="132" height="82" rx="8" fill="url(#wood)" stroke="#8f6a40" stroke-width="2"/>
+    <rect x="540" y="348" width="132" height="12" rx="6" fill="#e9cfab"/>
+    <g filter="url(#fruitShadow)">
+      <circle cx="566" cy="370" r="13" fill="url(#appleRed)"/>
+      <circle cx="602" cy="370" r="13" fill="url(#appleRed)"/>
+      <circle cx="638" cy="370" r="13" fill="url(#appleRed)"/>
+      <circle cx="584" cy="400" r="13" fill="url(#appleRed)"/>
+    </g>
+    <g fill="#0b7a55">
+      <path d="M566 356c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+      <path d="M602 356c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+      <path d="M638 356c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+      <path d="M584 386c-5-7 2-11 5-4 3-7 10-3 5 4z"/>
+    </g>
+    <rect x="540" y="410" width="132" height="20" fill="#d3ad7d" opacity="0.94"/>
+    <g transform="translate(606 424)">
+      <rect x="-22" y="-12" width="44" height="24" rx="12" fill="#d11441"/>
+      <text x="0" y="5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="600" fill="#ffffff">4</text>
+    </g>
+  </g>
+
+  <!-- chalkboard -->
+  <g transform="translate(820 104)" filter="url(#marketShadow)">
+    <rect width="330" height="428" rx="18" fill="#b98f5e"/>
+    <rect x="14" y="14" width="302" height="400" rx="10" fill="url(#boardGreen)"/>
+    <rect x="14" y="14" width="302" height="400" rx="10" fill="none" stroke="#fdfcf8" stroke-opacity="0.12" stroke-width="2"/>
+
+    <text x="40" y="58" font-family="Verdana, Geneva, sans-serif" font-size="11" font-weight="700" letter-spacing="2.5" fill="#8fe0c4">TODAY’S APPLES</text>
+    <text x="40" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-weight="600" fill="#fdfcf8">24</text>
+    <text x="160" y="118" font-family="Verdana, Geneva, sans-serif" font-size="13" font-weight="600" fill="#fdfcf8" opacity="0.7">altogether</text>
+
+    <path d="M40 164h250" stroke="#fdfcf8" stroke-opacity="0.2" stroke-width="2"/>
+
+    <text x="40" y="200" font-family="Verdana, Geneva, sans-serif" font-size="13" font-weight="700" fill="#fdfcf8">2 tens</text>
+    <text x="250" y="200" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" fill="#f2a93b">20</text>
+    <text x="40" y="234" font-family="Verdana, Geneva, sans-serif" font-size="13" font-weight="700" fill="#fdfcf8">4 ones</text>
+    <text x="250" y="234" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" fill="#f2a93b">4</text>
+
+    <path d="M40 254h250" stroke="#fdfcf8" stroke-opacity="0.2" stroke-width="2"/>
+
+    <text x="40" y="292" font-family="Verdana, Geneva, sans-serif" font-size="13" fill="#fdfcf8" opacity="0.82">10 + 10 + 4 = 24</text>
+    <text x="40" y="320" font-family="Verdana, Geneva, sans-serif" font-size="12" fill="#fdfcf8" opacity="0.6">Two full crates, then four more.</text>
+
+    <g transform="translate(40 348)">
+      <rect width="250" height="42" rx="10" fill="#fdfcf8" opacity="0.1"/>
+      <text x="14" y="26" font-family="Verdana, Geneva, sans-serif" font-size="11" fill="#fdfcf8" opacity="0.85">Estimate first. Group by ten. Check.</text>
+    </g>
+
+    <g transform="translate(270 360)" opacity="0.8">
+      <circle cx="0" cy="0" r="15" fill="url(#appleRed)"/>
+      <path d="M0-15c-5-8 3-12 6-4 3-8 11-4 5 4z" fill="#0b7a55"/>
+    </g>
+  </g>
+
+  <g transform="translate(112 600)" opacity="0.7">
+    <text x="0" y="0" font-family="Verdana, Geneva, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#0b7a55">GROUP BY TEN · COUNT THE GROUPS · ADD THE REST</text>
+  </g>
+</svg>

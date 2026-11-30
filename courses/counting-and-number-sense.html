@@ -1,0 +1,1961 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+  >
+  <title>Counting &amp; Number Sense — Interactive Course | MathCourse</title>
+  <meta
+    name="description"
+    content="A free interactive course in counting and number sense: the five counting principles, subitizing, comparison, place value, the number line, number bonds, skip counting, and estimation. Built for ages 5–11."
+  >
+  <meta property="og:title" content="Counting & Number Sense — Interactive Course">
+  <meta
+    property="og:description"
+    content="Nine interactive modules that turn counting into real number sense — from “how many?” to place value, the number line, and estimation."
+  >
+  <meta property="og:type" content="article">
+  <meta name="theme-color" content="#faf9f6">
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b7a55'/%3E%3Ctext x='50' y='73' font-size='64' text-anchor='middle' fill='white' font-family='Georgia,serif'%3E%E2%88%91%3C/text%3E%3C/svg%3E"
+  >
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../course.css">
+</head>
+<body class="course-page">
+  <a class="skip-link" href="#course-main">Skip to the course</a>
+
+  <header class="site-header course-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="MathCourse home">
+        <span class="brand-mark" aria-hidden="true">∑</span>
+        <span class="brand-text">MathCourse</span>
+      </a>
+
+      <nav class="course-header-nav" aria-label="Course links">
+        <a href="../index.html#foundations">Catalog</a>
+        <a href="#modules">Modules</a>
+        <a href="#glossary">Glossary</a>
+      </nav>
+
+      <div class="course-progress" role="group" aria-label="Course progress">
+        <svg class="progress-ring" viewBox="0 0 26 26" aria-hidden="true">
+          <circle class="ring-track" cx="13" cy="13" r="11"></circle>
+          <circle class="ring-fill" cx="13" cy="13" r="11"></circle>
+        </svg>
+        <span class="progress-text">0 / 9</span>
+        <span class="visually-hidden" id="progress-label"
+          >0 of 9 modules complete</span
+        >
+      </div>
+
+      <button
+        class="theme-toggle"
+        id="theme-toggle"
+        type="button"
+        aria-label="Switch to dark mode"
+        title="Switch to dark mode"
+      >
+        <svg
+          class="icon icon-sun"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="4"></circle>
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"
+          ></path>
+        </svg>
+        <svg
+          class="icon icon-moon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="course-main">
+    <section class="course-hero">
+      <div class="container course-hero-grid">
+        <div>
+          <a class="breadcrumb" href="../index.html#foundations"
+            >← Back to the catalog</a
+          >
+          <p class="eyebrow">Early Foundations · Number</p>
+          <h1 class="course-title">Counting &amp; Number Sense</h1>
+          <p class="course-lead">
+            The first and most important idea in mathematics:
+            <strong>numbers tell you how many, how much, and how far</strong>.
+            Nine interactive modules take you from counting a handful of
+            fireflies to building three-digit numbers, placing them on a number
+            line, and estimating like a mathematician.
+          </p>
+
+          <div class="course-meta">
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="M8 9h8M8 13h5"></path></svg>
+              9 modules
+            </span>
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2"></path></svg>
+              90–120 minutes
+            </span>
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5Z"></path><path d="M3 12l9 5 9-5M3 16l9 5 9-5"></path></svg>
+              Ages 5–11
+            </span>
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 9-12h-7l1-8Z"></path></svg>
+              Interactive
+            </span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#module-1">Start module 1</a>
+            <button class="btn btn-ghost" id="resume-btn" type="button">
+              Resume course
+            </button>
+          </div>
+          <p class="course-note">
+            No login. Progress is saved in this browser only.
+          </p>
+        </div>
+
+        <figure class="course-cover">
+          <div class="cover-frame">
+            <img
+              src="../assets/images/counting/hero-counting-table.svg"
+              data-png="../assets/images/counting/hero-counting-table.png"
+              alt="Warm illustration of counting discs arranged in groups of five and ten on a sunlit wooden table."
+              loading="eager"
+            >
+            <span class="cover-badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              9 interactive modules
+            </span>
+          </div>
+          <figcaption class="cover-caption">
+            Counting is not just reciting words. It is a system for finding out
+            <em>how many</em> — and the beginning of every other mathematical
+            idea.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="container course-layout">
+      <aside class="course-sidebar">
+        <p class="sidebar-label">Course map</p>
+        <nav class="module-nav" id="module-nav" aria-label="Course map">
+          <a href="#module-1" id="nav-module-1"
+            ><span class="nav-num">01</span
+            ><span class="nav-title">Counting principles</span
+            ><span class="nav-check" aria-hidden="true">✓</span></a
+          >
+          <a href="#module-2" id="nav-module-2"
+            ><span class="nav-num">02</span
+            ><span class="nav-title">Subitizing</span
+            ><span class="nav-check" aria-hidden="true">✓</span></a
+          >
+          <a href="#module-3" id="nav-module-3"
+            ><span class="nav-num">03</span
+            ><span class="nav-title">Compare &amp; order</span
+            ><span class="nav-check" aria-hidden="true">✓</span></a
+          >
+          <a href="#module-4" id="nav-module-4"
+            ><span class="nav-num">04</span
+            ><span class="nav-title">Place value</span
+            ><span class="nav-check" aria-hidden="true">✓</span></a
+          >
+          <a href="#module-5" id="nav-module-5"
+            ><span class="nav-num">05</span
+            ><span class="nav-title">Number line</span
+            ><span class="nav-check" aria-hidden="true">✓</span></a
+          >
+          <a href="#module-6" id="nav-module-6"
+            ><span class="nav-num">06</span
+            ><span class="nav-title">Parts &amp; wholes</span
+            ><span class="nav-check" aria-hidden="true">✓</span></a
+          >
+          <a href="#module-7" id="nav-module-7"
+            ><span class="nav-num">07</span
+            ><span class="nav-title">Skip counting</span
+            ><span class="nav-check" aria-hidden="true">✓</span></a
+          >
+          <a href="#module-8" id="nav-module-8"
+            ><span class="nav-num">08</span
+            ><span class="nav-title">Estimation</span
+            ><span class="nav-check" aria-hidden="true">✓</span></a
+          >
+          <a href="#module-9" id="nav-module-9"
+            ><span class="nav-num">09</span
+            ><span class="nav-title">Real-world challenge</span
+            ><span class="nav-check" aria-hidden="true">✓</span></a
+          >
+        </nav>
+        <div class="sidebar-card">
+          <h2>How to learn here</h2>
+          <p>
+            Read the big idea, play with the interactive, then answer the check.
+            Explain your thinking out loud — that is where understanding sticks.
+          </p>
+          <a class="mini-link" href="#glossary">Open the glossary →</a>
+        </div>
+      </aside>
+
+      <div class="course-content">
+        <section class="course-intro" aria-labelledby="learn-title">
+          <p class="section-kicker">What you will learn</p>
+          <h2 id="learn-title">Build number sense that lasts</h2>
+          <p>
+            This course follows the research-based path from concrete objects to
+            pictures to symbols. Each module pairs a short explanation with a
+            hands-on lab, a retrieval check, and a teacher or parent note.
+          </p>
+
+          <ul class="objective-grid">
+            <li class="objective">
+              <span class="objective-icon" aria-hidden="true">1</span>
+              Count with understanding using the five counting principles.
+            </li>
+            <li class="objective">
+              <span class="objective-icon" aria-hidden="true">2</span>
+              Recognize small quantities instantly and combine groups.
+            </li>
+            <li class="objective">
+              <span class="objective-icon" aria-hidden="true">3</span>
+              Compare, order, and locate numbers by magnitude.
+            </li>
+            <li class="objective">
+              <span class="objective-icon" aria-hidden="true">4</span>
+              Explain ones, tens, and hundreds — and regroup by ten.
+            </li>
+            <li class="objective">
+              <span class="objective-icon" aria-hidden="true">5</span>
+              Use a number line and benchmarks to estimate position.
+            </li>
+            <li class="objective">
+              <span class="objective-icon" aria-hidden="true">6</span>
+              Compose and decompose numbers to 10 and beyond.
+            </li>
+            <li class="objective">
+              <span class="objective-icon" aria-hidden="true">7</span>
+              Skip count and spot structure on a hundreds chart.
+            </li>
+            <li class="objective">
+              <span class="objective-icon" aria-hidden="true">8</span>
+              Estimate, round, and judge whether an answer is reasonable.
+            </li>
+          </ul>
+
+          <div class="how-to" role="group" aria-label="How each module works">
+            <div class="how-step">
+              <strong>Big idea</strong>
+              <span>One clear concept, in plain language.</span>
+            </div>
+            <div class="how-step">
+              <strong>Try it</strong>
+              <span>Manipulate the model and watch it respond.</span>
+            </div>
+            <div class="how-step">
+              <strong>Check</strong>
+              <span>Retrieve the idea with instant feedback.</span>
+            </div>
+            <div class="how-step">
+              <strong>Explain</strong>
+              <span>Say why it works — the real learning step.</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="modules" id="modules" aria-label="Course modules">
+          <article class="module" id="module-1" data-module="1">
+            <header class="module-head">
+              <p class="module-kicker">Module 01 · Counting</p>
+              <h2 id="module-1-title">Counting that means something</h2>
+              <p class="module-lead">
+                Saying “one, two, three” is only the beginning. Real counting
+                connects one number word to one object, in a stable order, and
+                ends with the size of the whole set.
+              </p>
+              <ul class="module-goals">
+                <li>Use one-to-one correspondence</li>
+                <li>Keep a stable count sequence</li>
+                <li>Name the cardinal number</li>
+                <li>Count in any order</li>
+              </ul>
+            </header>
+
+            <div class="lesson-block">
+              <h3>The big idea</h3>
+              <p>
+                Counting is a <strong>tool for answering “how many?”</strong>.
+                The last number you say is not just the name of the last object —
+                it names the size of the entire collection. That final number is
+                called the <strong>cardinal number</strong>.
+              </p>
+              <p>
+                Researchers describe five principles that make counting work.
+                Children do not need to memorize the names, but they do need
+                many chances to use each one with real objects.
+              </p>
+
+              <ul class="principle-grid">
+                <li class="principle-card">
+                  <span class="principle-num">1</span>
+                  <strong>One-to-one</strong>
+                  <span>One number word for each object — no skips, no repeats.</span>
+                </li>
+                <li class="principle-card">
+                  <span class="principle-num">2</span>
+                  <strong>Stable order</strong>
+                  <span>The number words always come in the same order.</span>
+                </li>
+                <li class="principle-card">
+                  <span class="principle-num">3</span>
+                  <strong>Cardinality</strong>
+                  <span>The last number tells how many are in the whole set.</span>
+                </li>
+                <li class="principle-card">
+                  <span class="principle-num">4</span>
+                  <strong>Order irrelevance</strong>
+                  <span>You can count in any order and still get the same total.</span>
+                </li>
+                <li class="principle-card">
+                  <span class="principle-num">5</span>
+                  <strong>Abstraction</strong>
+                  <span>Anything can be counted — objects, sounds, steps, ideas.</span>
+                </li>
+              </ul>
+
+              <div class="callout callout-misconception">
+                <strong>Common misconception:</strong> “The last number belongs
+                to the last object.” It does not. After counting four apples, the
+                word <em>four</em> describes all four apples together. Try
+                covering the apples and asking “how many?” — the answer is still
+                four.
+              </div>
+            </div>
+
+            <figure class="lesson-figure">
+              <div class="figure-media">
+                <img
+                  src="../assets/images/counting/counting-principles.svg"
+                  data-png="../assets/images/counting/counting-principles.png"
+                  alt="Eight numbered star counters connected by a dashed counting path, with a large card showing the cardinal number eight."
+                  loading="lazy"
+                >
+              </div>
+              <figcaption>
+                Each star gets exactly one number word. The last number, 8, names
+                the whole collection — no matter where the counting started.
+              </figcaption>
+            </figure>
+
+            <div class="lesson-block">
+              <h3>Worked example: count four apples</h3>
+              <div class="worked">
+                <div class="worked-step">
+                  <b>1</b>
+                  <span>Point to one apple and say <strong>“one.”</strong></span>
+                </div>
+                <div class="worked-step">
+                  <b>2</b>
+                  <span>Move to the next apple. Say <strong>“two.”</strong> Do not point twice at the same apple.</span>
+                </div>
+                <div class="worked-step">
+                  <b>3</b>
+                  <span>Continue: <strong>“three,” “four.”</strong> Every apple gets exactly one number word.</span>
+                </div>
+                <div class="worked-step">
+                  <b>4</b>
+                  <span>The last word is <strong>four</strong>. Say: “There are four apples altogether.”</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="interactive" id="count-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m12 3 2.4 5.4 5.6.6-4.2 3.9 1.2 5.6L12 15.7 6.9 18.5 8.1 12.9 4 9l5.6-.6L12 3Z"></path></svg>
+                  Firefly jar
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Tap each firefly exactly once. Count in any order. Watch what
+                  happens to the total when you count from a different place.
+                </p>
+                <div class="count-stage" id="count-stage"></div>
+                <div class="count-readout">
+                  Counted: <span class="count-value" id="count-value">0</span>
+                </div>
+                <p class="feedback" id="count-message" aria-live="polite"></p>
+                <div class="widget-controls">
+                  <button class="btn-small" id="count-reset" type="button">
+                    New jar
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  Mia counts 6 shells: 1, 2, 3, 4, 5, 6. Then she says, “There
+                  are 6 shells.” Which principle is she using?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the last number, 6, names the whole set. That is cardinality.">Cardinality</button>
+                  <button class="option-btn" type="button" data-hint="Stable order is about keeping the number words in the same sequence, not about the final total.">Stable order</button>
+                  <button class="option-btn" type="button" data-hint="Abstraction means anything can be counted — shells, sounds, or steps. Look for the principle about the whole set.">Abstraction</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  Leo counts the same 8 blocks starting from the right, then
+                  starts again from the left. He still gets 8. Which principle
+                  explains this?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="One-to-one means each object gets one number word. Leo is changing the starting point, not skipping or repeating.">One-to-one correspondence</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Exactly — order irrelevance says the starting point does not change the total.">Order irrelevance</button>
+                  <button class="option-btn" type="button" data-hint="Cardinality is about the last number naming the whole set. Here the question is about changing the order.">Cardinality</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <details class="teacher-note">
+              <summary>Teacher &amp; parent note</summary>
+              <div class="teacher-body">
+                <p>
+                  Start with collections of 3–6 objects. Ask the child to touch
+                  each object once and say one number word. Then cover the
+                  collection and ask “how many?” If they recount, that is normal —
+                  cardinality takes time.
+                </p>
+                <p>
+                  Next, count the same set starting from a different object.
+                  Ask: “Did the total change? Why not?” This builds order
+                  irrelevance. Keep the language calm and precise: “You counted
+                  each one once, and the last number told us how many.”
+                </p>
+              </div>
+            </details>
+
+            <footer class="module-footer">
+              <button class="complete-btn" type="button" data-complete="1" aria-pressed="false">
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span class="complete-label">Mark complete</span>
+              </button>
+              <a class="next-link" href="#module-2">Next: Subitizing →</a>
+            </footer>
+          </article>
+
+          <article class="module" id="module-2" data-module="2">
+            <header class="module-head">
+              <p class="module-kicker">Module 02 · Seeing quantity</p>
+              <h2 id="module-2-title">Subitizing: see how many</h2>
+              <p class="module-lead">
+                Your brain can recognize small groups without counting. That
+                “just seeing” is subitizing — and it becomes a superpower when
+                you learn to see smaller groups inside bigger ones.
+              </p>
+              <ul class="module-goals">
+                <li>Subitize groups up to 5</li>
+                <li>See 6–10 as “5 and some more”</li>
+                <li>Use ten-frame patterns</li>
+                <li>Combine parts to find the whole</li>
+              </ul>
+            </header>
+
+            <div class="lesson-block">
+              <h3>The big idea</h3>
+              <p>
+                <strong>Perceptual subitizing</strong> is instantly recognizing a
+                small quantity, usually up to 4 or 5, without counting.
+                <strong>Conceptual subitizing</strong> is seeing two or more
+                small groups and combining them: 8 can be seen as 5 and 3, or as
+                4 and 4.
+              </p>
+              <p>
+                A ten-frame — two rows of five — is one of the most powerful
+                visual tools in early mathematics. It turns 7 into “5 and 2” and
+                9 into “5 and 4,” which makes later addition and subtraction much
+                easier.
+              </p>
+              <div class="callout callout-tip">
+                <strong>Try this:</strong> flash a dot pattern for about one
+                second. Ask “how many?” Then ask “how did you see it?” The
+                explanation matters more than the answer.
+              </div>
+            </div>
+
+            <figure class="lesson-figure">
+              <div class="figure-media">
+                <img
+                  src="../assets/images/counting/subitizing-cards.svg"
+                  data-png="../assets/images/counting/subitizing-cards.png"
+                  alt="Three dot-pattern cards showing small quantities arranged in familiar groups."
+                  loading="lazy"
+                >
+              </div>
+              <figcaption>
+                Familiar arrangements — dice, dominoes, and ten-frames — let
+                children recognize quantity without counting one by one.
+              </figcaption>
+            </figure>
+
+            <div class="interactive" id="subitize-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="7" r="1.5"></circle><circle cx="17" cy="7" r="1.5"></circle><circle cx="7" cy="17" r="1.5"></circle><circle cx="17" cy="17" r="1.5"></circle><circle cx="12" cy="12" r="1.5"></circle></svg>
+                  Flash patterns
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Press flash, look quickly, then choose the number of dots.
+                  After you answer, look for the smaller groups inside the
+                  pattern.
+                </p>
+                <p class="subitize-prompt" id="subitize-prompt">
+                  Press “Flash pattern”, look quickly, then choose how many dots
+                  you saw.
+                </p>
+                <div class="subitize-stage" id="subitize-stage">
+                  <div class="tenframe is-hidden" aria-hidden="true">
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                  </div>
+                </div>
+                <div class="subitize-options" id="subitize-options"></div>
+                <p class="feedback" id="subitize-feedback" aria-live="polite"></p>
+                <div class="widget-controls">
+                  <button class="btn-small btn-solid" id="subitize-flash" type="button">
+                    Flash pattern
+                  </button>
+                  <button class="btn-small" id="subitize-again" type="button" disabled>
+                    Show again
+                  </button>
+                  <button class="btn-small" id="subitize-next" type="button" disabled>
+                    Next pattern
+                  </button>
+                  <span class="score-pill" id="subitize-score">0 correct</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  Which is an example of conceptual subitizing?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="Reciting the count sequence is verbal counting, not instantly seeing a quantity.">Reciting “1, 2, 3, 4, 5”</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — seeing 8 as two groups of 4 combines smaller perceived groups into a whole.">Seeing 8 as two groups of 4</button>
+                  <button class="option-btn" type="button" data-hint="Counting each dot one by one is exact counting, not subitizing.">Counting each dot one by one</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  A ten-frame shows 5 dots in the top row and 2 in the bottom.
+                  What is a smart way to see the total?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Right — 5 and 2 combine to make 7. That is conceptual subitizing.">5 + 2 = 7</button>
+                  <button class="option-btn" type="button" data-hint="The two rows are parts of one whole. We are combining, not multiplying.">5 × 2 = 10</button>
+                  <button class="option-btn" type="button" data-hint="There are only 7 dots, not 14. Count the filled cells, not both rows twice.">7 + 7 = 14</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <details class="teacher-note">
+              <summary>Teacher &amp; parent note</summary>
+              <div class="teacher-body">
+                <p>
+                  Flash ten-frame patterns for about one second. Start with 1–5,
+                  then move to 6–10 so the child sees “5 and some more.” Ask:
+                  “How did you see it?” Accept any correct decomposition.
+                </p>
+                <p>
+                  Avoid turning this into a speed test. The goal is a flexible
+                  mental image of number, not fastest recall. Pair the visual with
+                  the number word and, later, the numeral.
+                </p>
+              </div>
+            </details>
+
+            <footer class="module-footer">
+              <button class="complete-btn" type="button" data-complete="2" aria-pressed="false">
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span class="complete-label">Mark complete</span>
+              </button>
+              <a class="next-link" href="#module-3">Next: Compare &amp; order →</a>
+            </footer>
+          </article>
+
+          <article class="module" id="module-3" data-module="3">
+            <header class="module-head">
+              <p class="module-kicker">Module 03 · Magnitude</p>
+              <h2 id="module-3-title">Compare, order, and reason</h2>
+              <p class="module-lead">
+                Number sense starts with knowing which is more, which is less,
+                and how far apart they are. Comparison is about magnitude — not
+                just about which number looks longer.
+              </p>
+              <ul class="module-goals">
+                <li>Compare groups and numbers</li>
+                <li>Use &lt;, =, and &gt; correctly</li>
+                <li>Order three or more numbers</li>
+                <li>Reason with tens and benchmarks</li>
+              </ul>
+            </header>
+
+            <div class="lesson-block">
+              <h3>The big idea</h3>
+              <p>
+                To compare two numbers, compare their <strong>tens first</strong>,
+                then their ones. 67 has 6 tens and 76 has 7 tens, so 76 is
+                greater. The ones digits only matter when the tens are equal.
+              </p>
+              <p>
+                The symbols are like a hungry mouth: <strong>67 &lt; 76</strong>
+                because the open side faces the greater number. The small point
+                faces the smaller number.
+              </p>
+              <div class="callout callout-misconception">
+                <strong>Common misconception:</strong> “41 is smaller than 14
+                because 1 is smaller than 4.” In 41, the 4 is worth 40. In 14,
+                the 1 is worth 10. Place value decides, not the size of the
+                digits alone.
+              </div>
+            </div>
+
+            <figure class="lesson-figure">
+              <div class="figure-media">
+                <img
+                  src="../assets/images/counting/balance-scale.svg"
+                  data-png="../assets/images/counting/balance-scale.png"
+                  alt="A balance scale comparing two groups of colorful counting counters."
+                  loading="lazy"
+                >
+              </div>
+              <figcaption>
+                A balance scale makes comparison physical: the heavier side goes
+                down, just as the greater number “wins” in a comparison.
+              </figcaption>
+            </figure>
+
+            <div class="interactive" id="compare-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 6h6L7 7ZM17 7l-3 6h6l-3-6Z"></path></svg>
+                  Balance challenge
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Count or subitize each group. Choose the symbol that makes the
+                  comparison true.
+                </p>
+                <div class="compare-stage">
+                  <div class="compare-group" id="compare-left" role="img" aria-label="Left group"></div>
+                  <div class="compare-symbol" id="compare-symbol" aria-hidden="true">?</div>
+                  <div class="compare-group right" id="compare-right" role="img" aria-label="Right group"></div>
+                </div>
+                <div class="compare-options" id="compare-options">
+                  <button class="num-btn" type="button" data-compare="&lt;" aria-label="Less than">&lt;</button>
+                  <button class="num-btn" type="button" data-compare="=" aria-label="Equal to">=</button>
+                  <button class="num-btn" type="button" data-compare="&gt;" aria-label="Greater than">&gt;</button>
+                </div>
+                <p class="feedback" id="compare-feedback" aria-live="polite"></p>
+                <div class="widget-controls">
+                  <button class="btn-small" id="compare-next" type="button" disabled>
+                    New comparison
+                  </button>
+                  <span class="score-pill" id="compare-score">0 correct</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which comparison is true?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="67 has 6 tens; 76 has 7 tens. The greater number is 76.">67 &gt; 76</button>
+                  <button class="option-btn" type="button" data-hint="The tens are different: 6 tens versus 7 tens. They are not equal.">67 = 76</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 67 &lt; 76 because 6 tens is less than 7 tens.">67 &lt; 76</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  Order from least to greatest: 32, 23, 30.
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Right — 23 has 2 tens, then 30 and 32 have 3 tens; 30 &lt; 32.">23, 30, 32</button>
+                  <button class="option-btn" type="button" data-hint="Compare the tens first. 23 has 2 tens, so it comes before 30 and 32.">30, 23, 32</button>
+                  <button class="option-btn" type="button" data-hint="32 is the greatest, not the least. Start with the number that has the fewest tens.">32, 30, 23</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <details class="teacher-note">
+              <summary>Teacher &amp; parent note</summary>
+              <div class="teacher-body">
+                <p>
+                  Build two groups of counters and ask which is greater without
+                  counting when possible. Then count to check. Move to numbers:
+                  “Which is greater, 52 or 25? How do you know?” Prompt for tens
+                  language.
+                </p>
+                <p>
+                  Introduce the symbols only after the child can compare
+                  quantities confidently. Have them draw the symbol as a mouth
+                  that opens toward the greater number.
+                </p>
+              </div>
+            </details>
+
+            <footer class="module-footer">
+              <button class="complete-btn" type="button" data-complete="3" aria-pressed="false">
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span class="complete-label">Mark complete</span>
+              </button>
+              <a class="next-link" href="#module-4">Next: Place value →</a>
+            </footer>
+          </article>
+          <article class="module" id="module-4" data-module="4">
+            <header class="module-head">
+              <p class="module-kicker">Module 04 · Base ten</p>
+              <h2 id="module-4-title">Place value: bundling by ten</h2>
+              <p class="module-lead">
+                Our number system is a brilliant shortcut: ten ones make one ten,
+                and ten tens make one hundred. Place value tells you what each
+                digit is really worth.
+              </p>
+              <ul class="module-goals">
+                <li>Unitize ten ones as one ten</li>
+                <li>Read and build 3-digit numbers</li>
+                <li>Write expanded form</li>
+                <li>Regroup without changing value</li>
+              </ul>
+            </header>
+
+            <div class="lesson-block">
+              <h3>The big idea</h3>
+              <p>
+                In <strong>243</strong>, the 2 means 200, the 4 means 40, and the
+                3 means 3. The digit’s <strong>position</strong> gives it value.
+                Moving one place to the left multiplies the value by ten.
+              </p>
+              <p>
+                Ten single cubes can be bundled into one long “ten.” Ten longs
+                can be traded for one flat “hundred.” The amount never changes —
+                only the way it is packaged.
+              </p>
+
+              <ul class="principle-grid">
+                <li class="principle-card">
+                  <span class="principle-num">1</span>
+                  <strong>Ones</strong>
+                  <span>Single units. 10 ones = 1 ten.</span>
+                </li>
+                <li class="principle-card">
+                  <span class="principle-num">10</span>
+                  <strong>Tens</strong>
+                  <span>Groups of ten. 10 tens = 1 hundred.</span>
+                </li>
+                <li class="principle-card">
+                  <span class="principle-num">100</span>
+                  <strong>Hundreds</strong>
+                  <span>Groups of one hundred. Each place is ten times the place on its right.</span>
+                </li>
+              </ul>
+
+              <div class="callout callout-misconception">
+                <strong>Common misconception:</strong> “The 0 in 305 means
+                nothing.” The 0 is a placeholder: it says there are zero tens.
+                Without it, 305 would become 35. Zero holds the place open.
+              </div>
+            </div>
+
+            <figure class="lesson-figure">
+              <div class="figure-media">
+                <img
+                  src="../assets/images/counting/base-ten-blocks.svg"
+                  data-png="../assets/images/counting/base-ten-blocks.png"
+                  alt="Base-ten blocks: single cubes, ten rods, and a hundred flat arranged on a grid."
+                  loading="lazy"
+                >
+              </div>
+              <figcaption>
+                Base-ten blocks make the ten-for-one trade visible: ten small
+                cubes become one rod, and ten rods become one flat.
+              </figcaption>
+            </figure>
+
+            <div class="lesson-block">
+              <h3>Worked example: build 243</h3>
+              <div class="worked">
+                <div class="worked-step">
+                  <b>1</b>
+                  <span>Read the digits: <strong>2 hundreds, 4 tens, 3 ones</strong>.</span>
+                </div>
+                <div class="worked-step">
+                  <b>2</b>
+                  <span>Build it with blocks: 2 flats, 4 rods, 3 cubes.</span>
+                </div>
+                <div class="worked-step">
+                  <b>3</b>
+                  <span>Write expanded form: <strong>200 + 40 + 3 = 243</strong>.</span>
+                </div>
+                <div class="worked-step">
+                  <b>4</b>
+                  <span>Check the value: <strong>200 + 40 + 3 = 243</strong>. If you ever have 13 ones, trade 10 of them for 1 ten — the total stays the same.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="interactive" id="place-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"></path></svg>
+                  Base-ten builder
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Build the target with the fewest blocks. If you collect ten of
+                  a smaller unit, trade it for one of the next unit.
+                </p>
+                <div class="place-target">
+                  <span>Build</span>
+                  <strong id="place-target-value">243</strong>
+                </div>
+                <div class="place-blocks" id="place-blocks"></div>
+                <div class="place-equation" id="place-equation"></div>
+                <div class="place-controls">
+                  <div class="place-control">
+                    <span>Hundreds</span>
+                    <span class="stepper">
+                      <button type="button" data-place-sub="h" aria-label="Remove one hundred">−</button>
+                      <button type="button" data-place-add="h" aria-label="Add one hundred">+</button>
+                    </span>
+                  </div>
+                  <div class="place-control">
+                    <span>Tens</span>
+                    <span class="stepper">
+                      <button type="button" data-place-sub="t" aria-label="Remove one ten">−</button>
+                      <button type="button" data-place-add="t" aria-label="Add one ten">+</button>
+                    </span>
+                  </div>
+                  <div class="place-control">
+                    <span>Ones</span>
+                    <span class="stepper">
+                      <button type="button" data-place-sub="o" aria-label="Remove one one">−</button>
+                      <button type="button" data-place-add="o" aria-label="Add one one">+</button>
+                    </span>
+                  </div>
+                </div>
+                <div class="trade-row">
+                  <button class="btn-small" id="trade-ones" type="button" disabled>
+                    Trade 10 ones → 1 ten
+                  </button>
+                  <button class="btn-small" id="trade-tens" type="button" disabled>
+                    Trade 10 tens → 1 hundred
+                  </button>
+                </div>
+                <p class="feedback" id="place-feedback" aria-live="polite"></p>
+                <div class="widget-controls">
+                  <button class="btn-small btn-solid" id="place-check" type="button">
+                    Check my number
+                  </button>
+                  <button class="btn-small" id="place-new" type="button">
+                    New target
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  What is the 4 in 437 worth?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the 4 is in the hundreds place, so it is worth 400.">400</button>
+                  <button class="option-btn" type="button" data-hint="The 4 is in the hundreds place, not the tens place.">40</button>
+                  <button class="option-btn" type="button" data-hint="Position matters. The 4 is three places to the left of the ones.">4</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  Which number is 500 + 60 + 2?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="Put the parts in place: 5 hundreds, 6 tens, 2 ones.">5062</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Right — 5 hundreds, 6 tens, and 2 ones make 562.">562</button>
+                  <button class="option-btn" type="button" data-hint="That would be 5000 + 60 + 2. Count the zeros carefully.">5602</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <details class="teacher-note">
+              <summary>Teacher &amp; parent note</summary>
+              <div class="teacher-body">
+                <p>
+                  Use bundled sticks, base-ten blocks, or straws. Make ten ones,
+                  wrap them, and label the bundle “one ten.” Always record the
+                  number in symbols immediately after building it, so the blocks,
+                  words, and digits stay connected.
+                </p>
+                <p>
+                  Ask “How many tens are in 243?” (24 tens, or 2 hundreds and 4
+                  tens). This flexible unitizing is more valuable than fast
+                  answers.
+                </p>
+              </div>
+            </details>
+
+            <footer class="module-footer">
+              <button class="complete-btn" type="button" data-complete="4" aria-pressed="false">
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span class="complete-label">Mark complete</span>
+              </button>
+              <a class="next-link" href="#module-5">Next: Number line →</a>
+            </footer>
+          </article>
+
+          <article class="module" id="module-5" data-module="5">
+            <header class="module-head">
+              <p class="module-kicker">Module 05 · Magnitude on a line</p>
+              <h2 id="module-5-title">The number line and benchmarks</h2>
+              <p class="module-lead">
+                A number line turns numbers into distance. Benchmarks like 0, 25,
+                50, 75, and 100 help you estimate where a number lives — and
+                whether an answer is reasonable.
+              </p>
+              <ul class="module-goals">
+                <li>Place numbers from 0 to 100</li>
+                <li>Use benchmark numbers</li>
+                <li>Understand equal spacing</li>
+                <li>Estimate distance between numbers</li>
+              </ul>
+            </header>
+
+            <div class="lesson-block">
+              <h3>The big idea</h3>
+              <p>
+                On a number line, <strong>equal steps mean equal differences</strong>.
+                The distance from 0 to 25 is the same as the distance from 25 to
+                50. That is why 50 is exactly halfway between 0 and 100.
+              </p>
+              <p>
+                To place 82, do not start at 0 and count every step. Use a
+                benchmark: 82 is just past 75, and far from 100. Benchmarks turn
+                a big empty line into a few friendly landmarks.
+              </p>
+              <div class="callout callout-tip">
+                <strong>Benchmark strategy:</strong> find the two benchmarks the
+                number sits between, then ask whether it is closer to the lower
+                or the upper one. 82 is between 75 and 100, and much closer to
+                75.
+              </div>
+            </div>
+
+            <figure class="lesson-figure">
+              <div class="figure-media">
+                <img
+                  src="../assets/images/counting/number-line-ribbon.svg"
+                  data-png="../assets/images/counting/number-line-ribbon.png"
+                  alt="A winding ribbon number line with evenly spaced tick marks and colored markers."
+                  loading="lazy"
+                >
+              </div>
+              <figcaption>
+                A number line is a map of magnitude. Evenly spaced ticks mean
+                evenly spaced values.
+              </figcaption>
+            </figure>
+
+            <div class="interactive" id="line-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M6 9v6M12 8v8M18 9v6"></path></svg>
+                  Number line explorer
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Place the target number on the line. Drag the marker or use the
+                  arrow keys, then check. The benchmark ticks are your friends.
+                </p>
+                <div class="place-target">
+                  <span>Place</span>
+                  <strong id="line-target-value">37</strong>
+                  <span>on the line</span>
+                </div>
+                <div class="numberline">
+                  <div class="line-track" id="line-track" style="--pos: 50%">
+                    <span class="line-bubble" id="line-bubble" aria-hidden="true">50</span>
+                    <span class="line-marker" aria-hidden="true"></span>
+                  </div>
+                  <input
+                    class="line-input"
+                    id="line-input"
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="50"
+                    step="1"
+                    aria-label="Position on the number line from 0 to 100"
+                  >
+                  <span class="line-focus-ring" aria-hidden="true"></span>
+                  <div class="benchmark-row" aria-hidden="true">
+                    <span>0</span><span>25</span><span>50</span><span>75</span><span>100</span>
+                  </div>
+                </div>
+                <p class="feedback" id="line-feedback" aria-live="polite"></p>
+                <div class="widget-controls">
+                  <button class="btn-small btn-solid" id="line-check" type="button">
+                    Check position
+                  </button>
+                  <button class="btn-small" id="line-new" type="button">
+                    New target
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  Which benchmark is 82 closest to?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="50 is 32 away from 82. Look for the benchmark just below 82.">50</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 82 is only 7 past 75, while it is 18 below 100.">75</button>
+                  <button class="option-btn" type="button" data-hint="100 is 18 away from 82. There is a closer benchmark.">100</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  Which benchmark is exactly halfway between 50 and 100?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="60 is only 10 past 50. Halfway means the same distance from both ends.">60</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 75 is 25 away from 50 and 25 away from 100. Equal distances mean halfway.">75</button>
+                  <button class="option-btn" type="button" data-hint="90 is 40 past 50 and only 10 below 100. That is much closer to 100.">90</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <details class="teacher-note">
+              <summary>Teacher &amp; parent note</summary>
+              <div class="teacher-body">
+                <p>
+                  Make a floor number line with tape. Mark 0, 25, 50, 75, and
+                  100. Ask a child to stand at 37, then at 82. Discuss which
+                  benchmark is closer and how many steps away.
+                </p>
+                <p>
+                  Avoid a line with every number printed at first — it becomes a
+                  counting track. A line with benchmarks encourages magnitude
+                  reasoning. Add more ticks only when the child is ready.
+                </p>
+              </div>
+            </details>
+
+            <footer class="module-footer">
+              <button class="complete-btn" type="button" data-complete="5" aria-pressed="false">
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span class="complete-label">Mark complete</span>
+              </button>
+              <a class="next-link" href="#module-6">Next: Parts &amp; wholes →</a>
+            </footer>
+          </article>
+
+          <article class="module" id="module-6" data-module="6">
+            <header class="module-head">
+              <p class="module-kicker">Module 06 · Part–whole reasoning</p>
+              <h2 id="module-6-title">Compose and decompose numbers</h2>
+              <p class="module-lead">
+                Numbers are made of other numbers. Seeing 8 as 5 and 3, or 10 as
+                6 and 4, lets you add, subtract, and make ten flexibly — without
+                counting every single object.
+              </p>
+              <ul class="module-goals">
+                <li>Use part–part–whole models</li>
+                <li>Know number bonds to 10</li>
+                <li>Use the make-ten strategy</li>
+                <li>Connect addition and subtraction</li>
+              </ul>
+            </header>
+
+            <div class="lesson-block">
+              <h3>The big idea</h3>
+              <p>
+                A <strong>number bond</strong> shows a whole and its two parts.
+                If 10 is the whole and 6 is one part, the other part must be 4.
+                This one relationship gives you a family of facts:
+                <strong>6 + 4 = 10</strong>, <strong>4 + 6 = 10</strong>,
+                <strong>10 − 6 = 4</strong>, and <strong>10 − 4 = 6</strong>.
+              </p>
+              <p>
+                The <strong>make-ten strategy</strong> uses bonds to simplify
+                addition. To add 8 + 5, split 5 into 2 and 3. Then 8 + 2 = 10,
+                and 10 + 3 = 13. You turned a harder fact into a friendly ten.
+              </p>
+              <div class="callout callout-misconception">
+                <strong>Common misconception:</strong> “I just know 8 + 5 = 13,
+                so I do not need a strategy.” Knowing the fact is great — but a
+                strategy explains <em>why</em> it is true and helps when facts are
+                forgotten.
+              </div>
+            </div>
+
+            <figure class="lesson-figure">
+              <div class="figure-media">
+                <img
+                  src="../assets/images/counting/number-bonds.svg"
+                  data-png="../assets/images/counting/number-bonds.png"
+                  alt="A part–part–whole number bond with a whole circle connected to two part circles."
+                  loading="lazy"
+                >
+              </div>
+              <figcaption>
+                A number bond makes the relationship visible: the whole splits
+                into two parts, and the parts recombine into the whole.
+              </figcaption>
+            </figure>
+
+            <div class="interactive" id="bond-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="5" r="2.5"></circle><circle cx="6" cy="18" r="2.5"></circle><circle cx="18" cy="18" r="2.5"></circle><path d="m10.5 7.2-3 8.6M13.5 7.2l3 8.6"></path></svg>
+                  Make ten
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Tap counters to show the target part. Then find how many more
+                  are needed to make 10. Watch the number bond update.
+                </p>
+                <p class="subitize-prompt" id="bond-prompt">
+                  Tap counters to show one part.
+                </p>
+                <div class="bond-stage">
+                  <div class="bond-diagram" aria-hidden="true">
+                    <svg class="bond-lines" viewBox="0 0 200 160" preserveAspectRatio="none">
+                      <line x1="100" y1="68" x2="55" y2="106"></line>
+                      <line x1="100" y1="68" x2="145" y2="106"></line>
+                    </svg>
+                    <div class="bond-whole" id="bond-whole">10</div>
+                    <div class="bond-part" id="bond-part-a">0</div>
+                    <div class="bond-part part-b is-unknown" id="bond-part-b">?</div>
+                  </div>
+                  <div class="bond-frame-wrap">
+                    <div class="tenframe" id="bond-frame">
+                      <button class="bond-frame-cell" type="button" data-index="0" aria-label="Counter 1" aria-pressed="false"><span class="dot"></span></button>
+                      <button class="bond-frame-cell" type="button" data-index="1" aria-label="Counter 2" aria-pressed="false"><span class="dot"></span></button>
+                      <button class="bond-frame-cell" type="button" data-index="2" aria-label="Counter 3" aria-pressed="false"><span class="dot"></span></button>
+                      <button class="bond-frame-cell" type="button" data-index="3" aria-label="Counter 4" aria-pressed="false"><span class="dot"></span></button>
+                      <button class="bond-frame-cell" type="button" data-index="4" aria-label="Counter 5" aria-pressed="false"><span class="dot"></span></button>
+                      <button class="bond-frame-cell" type="button" data-index="5" aria-label="Counter 6" aria-pressed="false"><span class="dot"></span></button>
+                      <button class="bond-frame-cell" type="button" data-index="6" aria-label="Counter 7" aria-pressed="false"><span class="dot"></span></button>
+                      <button class="bond-frame-cell" type="button" data-index="7" aria-label="Counter 8" aria-pressed="false"><span class="dot"></span></button>
+                      <button class="bond-frame-cell" type="button" data-index="8" aria-label="Counter 9" aria-pressed="false"><span class="dot"></span></button>
+                      <button class="bond-frame-cell" type="button" data-index="9" aria-label="Counter 10" aria-pressed="false"><span class="dot"></span></button>
+                    </div>
+                    <span class="bond-frame-label">Tap to fill · tap a filled counter to remove</span>
+                  </div>
+                </div>
+                <div class="bond-options" id="bond-options"></div>
+                <p class="feedback" id="bond-feedback" aria-live="polite"></p>
+                <div class="widget-controls">
+                  <button class="btn-small" id="bond-reset" type="button">
+                    Reset frame
+                  </button>
+                  <button class="btn-small" id="bond-next" type="button" disabled>
+                    New bond
+                  </button>
+                  <span class="score-pill" id="bond-score">0 correct</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which pair makes 10?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="6 + 5 = 11. Look for a pair that fills a ten-frame exactly.">6 + 5</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 7 + 3 = 10. They are a number bond for ten.">7 + 3</button>
+                  <button class="option-btn" type="button" data-hint="8 + 3 = 11. You need the pair that makes exactly 10.">8 + 3</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">If 10 = 6 + ?, what is the missing part?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="6 + 3 = 9. You need one more to reach 10.">3</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Right — 6 + 4 = 10, so the missing part is 4.">4</button>
+                  <button class="option-btn" type="button" data-hint="6 + 6 = 12, which is too much.">6</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Use make-ten: 9 + 4 = ?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 9 + 1 = 10, and 10 + 3 = 13. Split 4 into 1 and 3.">13</button>
+                  <button class="option-btn" type="button" data-hint="9 + 1 = 10, then add the remaining 3. That gives 13, not 12.">12</button>
+                  <button class="option-btn" type="button" data-hint="Start with 9 + 1 = 10, then add the remaining 3. That gives 13, not 14.">14</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <details class="teacher-note">
+              <summary>Teacher &amp; parent note</summary>
+              <div class="teacher-body">
+                <p>
+                  Use a ten-frame and two colors of counters. Ask the child to
+                  show 6 in one color, then “how many more to make 10?” The empty
+                  spaces are the missing part.
+                </p>
+                <p>
+                  Connect the bond to a story: “I have 8 stickers. I need 10. How
+                  many more?” Then connect to symbols. Fingers are a valid and
+                  powerful model — do not rush past them.
+                </p>
+              </div>
+            </details>
+
+            <footer class="module-footer">
+              <button class="complete-btn" type="button" data-complete="6" aria-pressed="false">
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span class="complete-label">Mark complete</span>
+              </button>
+              <a class="next-link" href="#module-7">Next: Skip counting →</a>
+            </footer>
+          </article>
+          <article class="module" id="module-7" data-module="7">
+            <header class="module-head">
+              <p class="module-kicker">Module 07 · Repeated structure</p>
+              <h2 id="module-7-title">Skip counting and patterns</h2>
+              <p class="module-lead">
+                Skip counting is repeated addition. It builds fluency for
+                multiplication, money, time, and place value — and the hundreds
+                chart makes the structure visible.
+              </p>
+              <ul class="module-goals">
+                <li>Count by 2s, 5s, and 10s</li>
+                <li>See patterns on a hundreds chart</li>
+                <li>Predict the next term</li>
+                <li>Connect skip counting to repeated addition</li>
+              </ul>
+            </header>
+
+            <div class="lesson-block">
+              <h3>The big idea</h3>
+              <p>
+                When you count by 5s — 5, 10, 15, 20 — you are adding 5 each
+                time. When you count by 10s, the tens digit changes and the ones
+                digit stays 0. The <strong>hundreds chart</strong> turns those
+                repeated steps into a visual pattern.
+              </p>
+              <p>
+                Patterns are not just pretty; they are predictions. If you know
+                the pattern, you can tell what comes next without reciting the
+                whole sequence from the beginning.
+              </p>
+              <div class="callout callout-tip">
+                <strong>Look for structure:</strong> multiples of 5 end in 0 or
+                5. Multiples of 2 are even. Multiples of 10 end in 0. Every
+                multiple of 10 is also a multiple of 2 and 5.
+              </div>
+            </div>
+
+            <figure class="lesson-figure">
+              <div class="figure-media">
+                <img
+                  src="../assets/images/counting/hundreds-chart.svg"
+                  data-png="../assets/images/counting/hundreds-chart.png"
+                  alt="A ten-by-ten hundreds chart with colored skip-counting paths running through it."
+                  loading="lazy"
+                >
+              </div>
+              <figcaption>
+                Skip-counting paths reveal the repeating structure of our base-ten
+                number system.
+              </figcaption>
+            </figure>
+
+            <div class="interactive" id="pattern-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M4 14h16M9 4v16M14 4v16"></path></svg>
+                  Hundreds chart patterns
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Choose a step and watch the chart light up. Then predict the
+                  next number in the pattern.
+                </p>
+                <div class="pattern-layout">
+                  <div class="hundreds-grid" id="hundreds-grid" role="img" aria-label="Hundreds chart from 1 to 100"></div>
+                  <div class="pattern-panel">
+                    <h4>Count by</h4>
+                    <div class="step-buttons" role="group" aria-label="Skip counting step">
+                      <button class="step-btn" type="button" data-step="1" aria-pressed="false">1s</button>
+                      <button class="step-btn is-active" type="button" data-step="2" aria-pressed="true">2s</button>
+                      <button class="step-btn" type="button" data-step="5" aria-pressed="false">5s</button>
+                      <button class="step-btn" type="button" data-step="10" aria-pressed="false">10s</button>
+                    </div>
+                    <p class="pattern-caption" id="pattern-caption"></p>
+                    <p class="pattern-question" id="pattern-question"></p>
+                    <div class="pattern-options" id="pattern-options"></div>
+                    <p class="feedback" id="pattern-feedback" aria-live="polite"></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  What comes next: 25, 30, 35, ___?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the pattern adds 5 each time, so 35 + 5 = 40.">40</button>
+                  <button class="option-btn" type="button" data-hint="The pattern is counting by 5s. Add 5 to 35, not 10.">45</button>
+                  <button class="option-btn" type="button" data-hint="That would be counting by 1s. This pattern jumps by 5.">36</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  Which numbers are multiples of both 2 and 5?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="15 is a multiple of 5, but it is odd, so it is not a multiple of 2.">10, 15, 20</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Right — multiples of 10 are even and end in 0, so they are multiples of both 2 and 5.">10, 20, 30</button>
+                  <button class="option-btn" type="button" data-hint="25 is a multiple of 5, but it is odd. It is not a multiple of 2.">20, 25, 30</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <details class="teacher-note">
+              <summary>Teacher &amp; parent note</summary>
+              <div class="teacher-body">
+                <p>
+                  Count aloud together while clapping or tapping: one clap per
+                  skip. Then color the multiples on a hundreds chart. Ask “What do
+                  you notice?” before naming the rule.
+                </p>
+                <p>
+                  Connect skip counting to equal groups: 3 groups of 5 is 15, so
+                  3 × 5 = 15. This bridge to multiplication should feel like a
+                  natural observation, not a separate topic.
+                </p>
+              </div>
+            </details>
+
+            <footer class="module-footer">
+              <button class="complete-btn" type="button" data-complete="7" aria-pressed="false">
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span class="complete-label">Mark complete</span>
+              </button>
+              <a class="next-link" href="#module-8">Next: Estimation →</a>
+            </footer>
+          </article>
+
+          <article class="module" id="module-8" data-module="8">
+            <header class="module-head">
+              <p class="module-kicker">Module 08 · Reasonableness</p>
+              <h2 id="module-8-title">Estimate, round, and check</h2>
+              <p class="module-lead">
+                Exact answers matter, but number sense also means knowing about
+                how many — and whether an answer is reasonable. Estimation is a
+                thoughtful approximation, not a wild guess.
+              </p>
+              <ul class="module-goals">
+                <li>Estimate a quantity</li>
+                <li>Round to 10 and 100</li>
+                <li>Use benchmarks to check</li>
+                <li>Explain why an answer is reasonable</li>
+              </ul>
+            </header>
+
+            <div class="lesson-block">
+              <h3>The big idea</h3>
+              <p>
+                An <strong>estimate</strong> is close enough to be useful. To
+                estimate a large set, group it into tens and count the groups. To
+                check a calculation, round each number to a friendly benchmark
+                and compute mentally.
+              </p>
+              <p>
+                <strong>Rounding</strong> replaces a number with a nearby
+                benchmark. To round 47 to the nearest ten, look at the ones digit:
+                7 is 5 or more, so round up to 50. To round 286 to the nearest
+                hundred, look at the tens digit: 8 is 5 or more, so round up to
+                300.
+              </p>
+              <div class="callout callout-misconception">
+                <strong>Common misconception:</strong> “An estimate can be any
+                number.” No — a reasonable estimate must be close to the exact
+                value. 52 + 29 is about 80, not 8,000.
+              </div>
+            </div>
+
+            <figure class="lesson-figure">
+              <div class="figure-media">
+                <img
+                  src="../assets/images/counting/estimation-jar.svg"
+                  data-png="../assets/images/counting/estimation-jar.png"
+                  alt="A glass jar filled with colorful beads, inviting an estimate before counting."
+                  loading="lazy"
+                >
+              </div>
+              <figcaption>
+                Estimation starts with a benchmark: “about how many groups of
+                ten would fit in this jar?”
+              </figcaption>
+            </figure>
+
+            <div class="interactive" id="estimate-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3h8l-1 4v3l4 8a3 3 0 0 1-2.7 4H7.7A3 3 0 0 1 5 18l4-8V7L8 3Z"></path><path d="M6 15h12"></path></svg>
+                  Estimation station
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Look at the jar and make a reasonable estimate. Then reveal the
+                  count and compare. Try grouping the beads into tens.
+                </p>
+                <div class="estimate-layout">
+                  <div class="jar-stage">
+                    <div class="jar" id="estimate-jar" aria-hidden="true"></div>
+                  </div>
+                  <div>
+                    <div class="estimate-form">
+                      <label for="estimate-input">About how many beads?</label>
+                      <input
+                        id="estimate-input"
+                        type="number"
+                        inputmode="numeric"
+                        min="1"
+                        max="200"
+                        step="1"
+                        placeholder="e.g. 40"
+                      >
+                      <button class="btn-small btn-solid" id="estimate-check" type="button">
+                        Check estimate
+                      </button>
+                      <button class="btn-small" id="estimate-reveal" type="button">
+                        Reveal count
+                      </button>
+                    </div>
+                    <p class="feedback" id="estimate-feedback" aria-live="polite"></p>
+                    <p class="feedback" id="estimate-answer" hidden></p>
+                    <div class="widget-controls">
+                      <button class="btn-small" id="estimate-new" type="button">
+                        New jar
+                      </button>
+                    </div>
+                    <div class="rounding-box">
+                      <h4>Quick rounding check</h4>
+                      <p>
+                        Round 47 to the nearest 10: look at the ones digit (7).
+                        Since 7 ≥ 5, round up to <strong>50</strong>.
+                      </p>
+                      <p>
+                        Round 286 to the nearest 100: look at the tens digit (8).
+                        Since 8 ≥ 5, round up to <strong>300</strong>.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Round 68 to the nearest 10.</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="The ones digit is 8, which is 5 or more, so round up, not down.">60</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the ones digit 8 means round up to 70.">70</button>
+                  <button class="option-btn" type="button" data-hint="Rounding to the nearest 10 keeps one zero at the end, but 68 is closer to 70 than 100.">100</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  A jar has 52 beads. Which is the most reasonable estimate?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="5 is far too low for a jar with 52 beads.">5</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 50 is close to 52 and uses a friendly benchmark of five tens.">50</button>
+                  <button class="option-btn" type="button" data-hint="500 is about ten times too high. Compare the size of the jar to a group of ten.">500</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <details class="teacher-note">
+              <summary>Teacher &amp; parent note</summary>
+              <div class="teacher-body">
+                <p>
+                  Before counting a collection, ask for an estimate and a reason:
+                  “About how many? Why do you think so?” Then count by groups of
+                  ten to check. The comparison between estimate and exact count is
+                  the lesson.
+                </p>
+                <p>
+                  For rounding, use a number line with the two nearest tens or
+                  hundreds marked. Ask “Which benchmark is it closer to?” The rule
+                  “5 or more rounds up” should summarize the visual, not replace
+                  it.
+                </p>
+              </div>
+            </details>
+
+            <footer class="module-footer">
+              <button class="complete-btn" type="button" data-complete="8" aria-pressed="false">
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span class="complete-label">Mark complete</span>
+              </button>
+              <a class="next-link" href="#module-9">Next: Real-world challenge →</a>
+            </footer>
+          </article>
+
+          <article class="module" id="module-9" data-module="9">
+            <header class="module-head">
+              <p class="module-kicker">Module 09 · Put it together</p>
+              <h2 id="module-9-title">Number sense in the real world</h2>
+              <p class="module-lead">
+                Number sense is not just school math. It is how you pack party
+                bags, read a bookshelf label, and decide whether a shopping total
+                is plausible.
+              </p>
+              <ul class="module-goals">
+                <li>Choose the right representation</li>
+                <li>Explain your reasoning</li>
+                <li>Check answers for reasonableness</li>
+                <li>Connect counting to everyday life</li>
+              </ul>
+            </header>
+
+            <div class="lesson-block">
+              <h3>The big idea</h3>
+              <p>
+                Fluent mathematicians do not just compute — they
+                <strong>choose a model, estimate, compute, and check</strong>. A
+                good number talk makes the reasoning visible: “I grouped by tens
+                because the set was large,” or “I used a number bond because 8 is
+                close to 10.”
+              </p>
+
+              <ul class="principle-grid">
+                <li class="principle-card">
+                  <span class="principle-num">A</span>
+                  <strong>Party bags</strong>
+                  <span>24 pencils shared equally into 6 bags. 24 ÷ 6 = 4 pencils per bag. Equal groups are skip counting in reverse.</span>
+                </li>
+                <li class="principle-card">
+                  <span class="principle-num">B</span>
+                  <strong>Library shelf</strong>
+                  <span>A label says 305 books. That is 3 hundreds, 0 tens, and 5 ones — not 3 + 0 + 5.</span>
+                </li>
+                <li class="principle-card">
+                  <span class="principle-num">C</span>
+                  <strong>Shopping estimate</strong>
+                  <span>48 + 27 is about 50 + 30 = 80. An exact answer near 80 is reasonable; 800 is not.</span>
+                </li>
+              </ul>
+
+              <div class="callout callout-tip">
+                <strong>Number talk routine:</strong> ask “What do you notice?”
+                → “What is your estimate?” → “How did you get it?” → “Is your
+                answer reasonable?” The explanation is the assessment.
+              </div>
+            </div>
+
+            <figure class="lesson-figure">
+              <div class="figure-media">
+                <img
+                  src="../assets/images/counting/real-world-market.svg"
+                  data-png="../assets/images/counting/real-world-market.png"
+                  alt="A market stall with fruit arranged in crates of ten and a few loose pieces."
+                  loading="lazy"
+                >
+              </div>
+              <figcaption>
+                Real-world quantities invite grouping, estimating, and place-value
+                reasoning — often all at once.
+              </figcaption>
+            </figure>
+
+            <div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Real-world number talk</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  24 pencils are shared equally into 6 bags. How many pencils in
+                  each bag?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That would use only 18 pencils. Share all 24 equally among 6 bags.">3</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 6 groups of 4 make 24, so each bag gets 4 pencils.">4</button>
+                  <button class="option-btn" type="button" data-hint="6 pencils per bag would use 36 pencils — more than you have.">6</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">
+                  A shelf label says 305 books. What does the 0 tell you?
+                </p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="Zero is a placeholder here. It tells you there are zero tens, not that the whole number is zero.">There are no books.</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Right — 305 has 3 hundreds, 0 tens, and 5 ones. The zero holds the tens place.">There are zero tens.</button>
+                  <button class="option-btn" type="button" data-hint="The 0 is in the tens place, between the hundreds and ones digits.">There are zero hundreds.</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <details class="teacher-note">
+              <summary>Teacher &amp; parent note</summary>
+              <div class="teacher-body">
+                <p>
+                  Use real contexts: packing snacks, counting coins, reading house
+                  numbers, estimating a shopping total. Ask the child to choose a
+                  model and explain why it fits.
+                </p>
+                <p>
+                  Celebrate reasonable estimates and good explanations, not just
+                  exact answers. A child who says “about 80 because 48 is near 50
+                  and 27 is near 30” is demonstrating strong number sense.
+                </p>
+              </div>
+            </details>
+
+            <footer class="module-footer">
+              <button class="complete-btn" type="button" data-complete="9" aria-pressed="false">
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span class="complete-label">Mark complete</span>
+              </button>
+              <a class="next-link" href="#final-challenge">Final challenge →</a>
+            </footer>
+          </article>
+        </section>
+
+        <section class="final-card" id="final-challenge" aria-labelledby="final-title">
+          <p class="section-kicker">Put it all together</p>
+          <h2 id="final-title">Final challenge</h2>
+          <p>
+            Six questions that mix the whole course: counting, place value,
+            comparison, the number line, bonds, skip counting, and estimation.
+            Answer one at a time; every answer comes with an explanation.
+          </p>
+
+          <div class="final-score" aria-live="polite">
+            <strong id="final-score">0 / 6</strong>
+            <span>correct</span>
+            <span class="final-message" id="final-message">
+              Work through the questions — the explanations are part of the
+              learning.
+            </span>
+          </div>
+
+          <div class="check final-quiz" id="final-quiz">
+            <div class="quiz-item">
+              <p class="check-question">
+                Which number has 4 hundreds, 0 tens, and 7 ones?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="47 has 4 tens and 7 ones — only two digits.">47</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 407 is 4 hundreds, 0 tens, and 7 ones. The zero holds the tens place.">407</button>
+                <button class="option-btn" type="button" data-hint="470 has 4 hundreds, 7 tens, and 0 ones. The digits are swapped.">470</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                Which is the most reasonable estimate for 198 + 304?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="50 is far too small — each number is already about 200 or 300.">50</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 198 is about 200 and 304 is about 300, so the sum is about 500.">500</button>
+                <button class="option-btn" type="button" data-hint="5,000 is about ten times too large. Round each number to the nearest hundred.">5,000</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                Which number is exactly halfway between 40 and 60?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="45 is only 5 past 40. Halfway means equal distance from both ends.">45</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 50 is 10 away from 40 and 10 away from 60.">50</button>
+                <button class="option-btn" type="button" data-hint="55 is 15 past 40 and only 5 below 60. That is not halfway.">55</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                A child counts 9 toys and says, “There are 9.” Which counting
+                principle is she using?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="Stable order is about the sequence of number words. The final total is a different principle.">Stable order</button>
+                <button class="option-btn" type="button" data-hint="Abstraction means any kind of thing can be counted. Here the key is the final number naming the whole set.">Abstraction</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the last number names the size of the whole set. That is cardinality.">Cardinality</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">Which pair are number bonds for 10?</p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="8 + 3 = 11. You need a pair that makes exactly 10.">8 + 3</button>
+                <button class="option-btn" type="button" data-hint="9 + 2 = 11. Look for the pair that fills a ten-frame.">9 + 2</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 8 + 2 = 10. The parts 8 and 2 combine to make the whole 10.">8 + 2</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                Skip counting by 3s: 3, 6, 9, 12, ___. What comes next?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="13 is only one more than 12. The pattern adds 3 each time.">13</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 12 + 3 = 15. Skip counting is repeated addition.">15</button>
+                <button class="option-btn" type="button" data-hint="18 skips over 15. The step is 3, not 6.">18</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="widget-controls">
+            <button class="btn-small" id="final-reset" type="button">
+              Reset challenge
+            </button>
+            <a class="btn-small" href="#modules">Review the modules</a>
+          </div>
+        </section>
+
+        <section class="glossary" id="glossary" aria-labelledby="glossary-title">
+          <p class="section-kicker">Language of number</p>
+          <h2 class="section-title" id="glossary-title">Glossary</h2>
+          <dl class="glossary-grid">
+            <div class="glossary-item">
+              <dt>Cardinality</dt>
+              <dd>The last number said when counting a set names how many objects are in the whole set.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>One-to-one correspondence</dt>
+              <dd>Matching exactly one number word to each object, with no skips and no repeats.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Subitizing</dt>
+              <dd>Instantly recognizing how many are in a small group without counting one by one.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Conceptual subitizing</dt>
+              <dd>Seeing a larger quantity as smaller recognizable groups, such as 8 as 5 and 3.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Benchmark</dt>
+              <dd>A friendly reference number, such as 5, 10, 25, 50, or 100, used to judge size or position.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Place value</dt>
+              <dd>The value a digit has because of its position in a number: ones, tens, hundreds, and so on.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Unitizing</dt>
+              <dd>Treating a group — such as a bundle of ten — as one countable unit.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Regrouping</dt>
+              <dd>Trading ten of one unit for one of the next larger unit without changing the total value.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Number bond</dt>
+              <dd>A part–part–whole diagram showing two parts that combine to make a whole.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Make ten</dt>
+              <dd>A strategy that splits one addend so the other addend reaches 10, then adds the rest.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Skip counting</dt>
+              <dd>Counting by a constant step larger than one, such as 2s, 5s, or 10s; repeated addition.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Reasonable</dt>
+              <dd>An answer that is plausible given an estimate, benchmark, or the size of the numbers involved.</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="references" id="references" aria-labelledby="references-title">
+          <p class="section-kicker">Where these ideas come from</p>
+          <h2 class="section-title" id="references-title">Research notes</h2>
+          <p class="course-intro-note">
+            The course sequence follows established research on early number
+            development. These sources informed the modules, the visual models,
+            and the teaching notes.
+          </p>
+          <ol>
+            <li>
+              Gelman, R., &amp; Gallistel, C. R. (1978).
+              <em>The Child’s Understanding of Number.</em> Harvard University
+              Press. — The five counting principles.
+            </li>
+            <li>
+              Clements, D. H., &amp; Sarama, J. (2014).
+              <em>Learning and Teaching Early Math: The Learning Trajectories
+              Approach</em> (2nd ed.). Routledge. — Subitizing and early number
+              trajectories.
+            </li>
+            <li>
+              Fuson, K. C. (1990). Conceptual structures for multiunit numbers:
+              Implications for learning and teaching multidigit addition and
+              subtraction. <em>Cognition and Instruction, 7</em>(4), 343–403. —
+              Base-ten and place-value development.
+            </li>
+            <li>
+              Siegler, R. S., &amp; Booth, J. L. (2004). Development of numerical
+              estimation in young children. <em>Child Development, 75</em>(2),
+              428–444. — Number-line estimation and magnitude.
+            </li>
+            <li>
+              National Council of Teachers of Mathematics (2000).
+              <em>Principles and Standards for School Mathematics.</em> NCTM. —
+              Number sense, representation, and reasoning standards.
+            </li>
+            <li>
+              National Research Council (2001).
+              <em>Adding It Up: Helping Children Learn Mathematics.</em> National
+              Academy Press. — Number sense and mathematical proficiency.
+            </li>
+          </ol>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="course-footer">
+    <div class="container course-footer-inner">
+      <p>MathCourse · Counting &amp; Number Sense · © <span id="year">2026</span></p>
+      <div class="footer-links">
+        <a href="../index.html#foundations">Back to the catalog</a>
+        <a href="#modules">Course map</a>
+        <a href="#glossary">Glossary</a>
+        <a href="#references">Research</a>
+      </div>
+    </div>
+  </footer>
+
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+    hidden
+  >
+    ↑
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../course.js"></script>
+</body>
+</html>

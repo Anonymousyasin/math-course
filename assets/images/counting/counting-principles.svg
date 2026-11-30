@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="countTitle countDesc">
+  <title id="countTitle">Counting stars in order</title>
+  <desc id="countDesc">Eight colorful star counters are connected by a dashed counting path and numbered one to eight, with a large card showing the cardinal number eight.</desc>
+  <defs>
+    <radialGradient id="countBg" cx="45%" cy="0%" r="95%">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="60%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#eee9dd"/>
+    </radialGradient>
+    <linearGradient id="countCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffefb"/>
+      <stop offset="100%" stop-color="#f7f2e7"/>
+    </linearGradient>
+    <linearGradient id="countGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f8b62"/>
+      <stop offset="100%" stop-color="#0b7a55"/>
+    </linearGradient>
+    <radialGradient id="starIndigo" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#5b7cf0"/>
+      <stop offset="100%" stop-color="#3056d3"/>
+    </radialGradient>
+    <radialGradient id="starViolet" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#9a63f0"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </radialGradient>
+    <radialGradient id="starWarm" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#ffc76a"/>
+      <stop offset="100%" stop-color="#f2a93b"/>
+    </radialGradient>
+    <radialGradient id="starCoral" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#f05272"/>
+      <stop offset="100%" stop-color="#d11441"/>
+    </radialGradient>
+    <filter id="countShadow" x="-25%" y="-20%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#191814" flood-opacity="0.16"/>
+    </filter>
+    <filter id="starShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#191814" flood-opacity="0.22"/>
+    </filter>
+    <path id="starShape" d="M0-24l7.2 14.6 16.1 2.3-11.6 11.3 2.7 16-14.4-7.6-14.4 7.6 2.7-16L-23.3-7.1l16.1-2.3z"/>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#countBg)"/>
+  <circle cx="1030" cy="120" r="170" fill="#0b7a55" opacity="0.06"/>
+  <circle cx="120" cy="600" r="150" fill="#7c3aed" opacity="0.05"/>
+  <path d="M0 590c220-18 370 16 610 0s360-18 590 0v85H0z" fill="#e6e2d8" opacity="0.6"/>
+
+  <text x="72" y="64" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="600" fill="#191814">Count each one once</text>
+  <text x="72" y="88" font-family="Verdana, Geneva, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#0b7a55">ONE NUMBER WORD · ONE OBJECT</text>
+
+  <g filter="url(#countShadow)">
+    <rect x="54" y="108" width="760" height="470" rx="22" fill="url(#countCard)" stroke="#191814" stroke-opacity="0.08" stroke-width="2"/>
+  </g>
+
+  <!-- dashed counting path -->
+  <path d="M150 202 C210 250 250 254 270 280 C290 306 250 390 190 430 C140 466 250 500 360 510 C430 516 470 440 500 390 C540 324 590 460 620 500 C660 550 700 400 720 320 C740 240 770 190 800 170"
+    fill="none" stroke="#d11441" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 9" opacity="0.55"/>
+
+  <!-- stars -->
+  <g filter="url(#starShadow)">
+    <use href="#starShape" x="150" y="170" fill="url(#starIndigo)" transform="translate(0 30)"/>
+    <use href="#starShape" x="270" y="280" fill="url(#starViolet)"/>
+    <use href="#starShape" x="190" y="430" fill="url(#starWarm)"/>
+    <use href="#starShape" x="360" y="510" fill="url(#starCoral)"/>
+    <use href="#starShape" x="500" y="390" fill="url(#starIndigo)"/>
+    <use href="#starShape" x="620" y="500" fill="url(#starViolet)"/>
+    <use href="#starShape" x="720" y="320" fill="url(#starWarm)"/>
+    <use href="#starShape" x="800" y="170" fill="url(#starCoral)"/>
+  </g>
+
+  <g font-family="Verdana, Geneva, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">
+    <g transform="translate(150 200)"><circle r="15" fill="#191814"/><text y="4">1</text></g>
+    <g transform="translate(270 310)"><circle r="15" fill="#191814"/><text y="4">2</text></g>
+    <g transform="translate(190 460)"><circle r="15" fill="#191814"/><text y="4">3</text></g>
+    <g transform="translate(360 540)"><circle r="15" fill="#191814"/><text y="4">4</text></g>
+    <g transform="translate(500 420)"><circle r="15" fill="#191814"/><text y="4">5</text></g>
+    <g transform="translate(620 530)"><circle r="15" fill="#191814"/><text y="4">6</text></g>
+    <g transform="translate(720 350)"><circle r="15" fill="#191814"/><text y="4">7</text></g>
+    <g transform="translate(800 200)"><circle r="15" fill="#191814"/><text y="4">8</text></g>
+  </g>
+
+  <g transform="translate(120 548)" opacity="0.7">
+    <path d="M0 0h50" stroke="#d11441" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
+    <text x="62" y="4" font-family="Verdana, Geneva, sans-serif" font-size="11" font-weight="600" fill="#191814">any order, same total</text>
+  </g>
+
+  <!-- cardinal card -->
+  <g transform="translate(878 122)" filter="url(#countShadow)">
+    <rect width="250" height="390" rx="24" fill="url(#countGreen)"/>
+    <text x="26" y="46" font-family="Verdana, Geneva, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#d9f5ea">CARDINAL NUMBER</text>
+    <text x="125" y="200" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="140" font-weight="600" fill="#fdfcf8">8</text>
+    <path d="M26 236h198" stroke="#fdfcf8" stroke-opacity="0.22" stroke-width="2"/>
+    <text x="125" y="274" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="13" font-weight="600" fill="#e8f8f1">The last number names</text>
+    <text x="125" y="294" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="13" font-weight="600" fill="#e8f8f1">the whole set.</text>
+    <g transform="translate(26 324)">
+      <rect width="198" height="40" rx="10" fill="#fdfcf8" opacity="0.13"/>
+      <text x="99" y="25" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="11" fill="#fdfcf8">not just the last star</text>
+    </g>
+  </g>
+
+  <g transform="translate(1000 552)" opacity="0.7">
+    <path d="M0 0h60M30-30v60" stroke="#0b7a55" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
+    <text x="0" y="48" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8" fill="#0b7a55">HOW MANY?</text>
+  </g>
+</svg>
