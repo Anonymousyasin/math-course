@@ -1,70 +1,237 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Math Course | Beginner to Ultra Advanced</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MathCourse — Every Math Subject, from Beginner to Ultra Advanced</title>
+  <meta
+    name="description"
+    content="Explore 486 mathematics subjects across six levels — from early arithmetic, algebra, and geometry to topology, algebraic geometry, and research-level mathematics."
+  >
+  <meta property="og:title" content="MathCourse — Every Math Subject">
+  <meta
+    property="og:description"
+    content="A complete, searchable index of 486 mathematics subjects from beginner to ultra advanced."
+  >
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#faf9f6">
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232563eb'/%3E%3Ctext x='50' y='73' font-size='64' text-anchor='middle' fill='white' font-family='Georgia,serif'%3E%E2%88%91%3C/text%3E%3C/svg%3E"
+  >
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="container">
-      <h1>Math Course</h1>
-      <p class="tagline">From very beginner to ultra advanced</p>
+  <a class="skip-link" href="#catalog">Skip to the catalog</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="MathCourse home">
+        <span class="brand-mark" aria-hidden="true">∑</span>
+        <span class="brand-text">MathCourse</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Jump to a level">
+        <a href="#foundations">Foundations</a>
+        <a href="#middle-school">Middle School</a>
+        <a href="#high-school">High School</a>
+        <a href="#undergraduate">Undergraduate</a>
+        <a href="#graduate">Graduate</a>
+        <a href="#research">Research</a>
+      </nav>
+
+      <button
+        class="theme-toggle"
+        id="theme-toggle"
+        type="button"
+        aria-label="Switch to dark mode"
+        title="Switch to dark mode"
+      >
+        <svg
+          class="icon icon-sun"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"
+          />
+        </svg>
+        <svg
+          class="icon icon-moon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+        </svg>
+      </button>
     </div>
   </header>
 
-  <main class="container">
-    <section class="level" id="beginner">
-      <h2>Beginner</h2>
-      <div class="subject-grid">
-        <a href="#" class="subject-card">Arithmetic</a>
-        <a href="#" class="subject-card">Pre-Algebra</a>
-        <a href="#" class="subject-card">Basic Geometry</a>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-symbols" aria-hidden="true">
+        <span style="--x: 6%; --y: 24%; --s: 54px; --r: -10deg; --d: 0s">∑</span>
+        <span style="--x: 14%; --y: 68%; --s: 40px; --r: 8deg; --d: -2s">π</span>
+        <span style="--x: 82%; --y: 20%; --s: 68px; --r: 6deg; --d: -4s">∫</span>
+        <span style="--x: 90%; --y: 64%; --s: 42px; --r: -12deg; --d: -1s">√x</span>
+        <span style="--x: 72%; --y: 82%; --s: 36px; --r: 10deg; --d: -3s">∞</span>
+        <span style="--x: 24%; --y: 10%; --s: 32px; --r: 0deg; --d: -5s">Δ</span>
+      </div>
+
+      <div class="container hero-inner">
+        <p class="eyebrow">The complete mathematics catalog</p>
+        <h1>From counting<br><span class="gradient-text">to the frontier.</span></h1>
+        <p class="hero-sub">
+          A structured index of <strong id="hero-count">486</strong> mathematics
+          subjects across six levels — from early arithmetic to research-level
+          algebra, geometry, analysis, and probability.
+        </p>
+
+        <dl class="hero-stats">
+          <div>
+            <dt>Subjects</dt>
+            <dd id="stat-subjects">486</dd>
+          </div>
+          <div>
+            <dt>Levels</dt>
+            <dd>6</dd>
+          </div>
+          <div>
+            <dt>Topics</dt>
+            <dd id="stat-topics">12</dd>
+          </div>
+        </dl>
+
+        <div class="search-wrap" role="search">
+          <svg
+            class="search-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+          <label class="visually-hidden" for="search">Search subjects</label>
+          <input
+            id="search"
+            type="search"
+            placeholder="Search 486 subjects — try “topology” or “fractions”"
+            autocomplete="off"
+            spellcheck="false"
+            enterkeyhint="search"
+          >
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        </div>
+
+        <div
+          class="level-pills"
+          id="level-pills"
+          role="group"
+          aria-label="Filter by level"
+        ></div>
+
+        <p class="hero-note">
+          Subject names only for now — full course pages are on the roadmap.
+        </p>
       </div>
     </section>
 
-    <section class="level" id="intermediate">
-      <h2>Intermediate</h2>
-      <div class="subject-grid">
-        <a href="#" class="subject-card">Algebra I</a>
-        <a href="#" class="subject-card">Algebra II</a>
-        <a href="#" class="subject-card">Geometry</a>
-        <a href="#" class="subject-card">Trigonometry</a>
+    <div class="container catalog-wrap">
+      <div class="catalog-toolbar">
+        <p id="results-info" class="results-info" aria-live="polite">
+          <strong>486</strong> subjects · 6 levels · 12 topic strands
+        </p>
+        <p class="catalog-key">
+          <span class="key-dot" aria-hidden="true"></span>
+          Curated from school, university &amp; MSC2020 taxonomies
+        </p>
       </div>
-    </section>
 
-    <section class="level" id="advanced">
-      <h2>Advanced</h2>
-      <div class="subject-grid">
-        <a href="#" class="subject-card">Precalculus</a>
-        <a href="#" class="subject-card">Calculus I</a>
-        <a href="#" class="subject-card">Calculus II</a>
-        <a href="#" class="subject-card">Statistics &amp; Probability</a>
-        <a href="#" class="subject-card">Linear Algebra</a>
-      </div>
-    </section>
+      <noscript>
+        <p class="noscript-note">
+          JavaScript is disabled — enable it to browse and search the full
+          catalog.
+        </p>
+      </noscript>
 
-    <section class="level" id="ultra-advanced">
-      <h2>Ultra Advanced</h2>
-      <div class="subject-grid">
-        <a href="#" class="subject-card">Calculus III</a>
-        <a href="#" class="subject-card">Multivariable Calculus</a>
-        <a href="#" class="subject-card">Differential Equations</a>
-        <a href="#" class="subject-card">Real Analysis</a>
-        <a href="#" class="subject-card">Complex Analysis</a>
-        <a href="#" class="subject-card">Abstract Algebra</a>
-        <a href="#" class="subject-card">Topology</a>
-        <a href="#" class="subject-card">Number Theory</a>
-        <a href="#" class="subject-card">Discrete Mathematics</a>
+      <div id="catalog"></div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p class="empty-symbol" aria-hidden="true">∅</p>
+        <h2>No subjects found</h2>
+        <p>Try a different spelling, a shorter query, or clear the filters.</p>
+        <button type="button" id="clear-filters" class="clear-btn">
+          Clear all filters
+        </button>
       </div>
-    </section>
+    </div>
   </main>
 
-  <footer class="container">
-    <p>&copy; <span id="year"></span> Math Course. Subjects only — more content coming soon.</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">∑</span>
+          <span class="brand-text">MathCourse</span>
+        </a>
+        <p class="footer-note">
+          Built for curious learners everywhere. The catalog spans school
+          curricula, university programs, and the AMS Mathematics Subject
+          Classification 2020 research taxonomy.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer links">
+        <a
+          href="https://github.com/Anonymousyasin/math-course"
+          target="_blank"
+          rel="noopener"
+          >GitHub repository ↗</a
+        >
+        <a
+          href="https://github.com/Anonymousyasin/math-course/issues"
+          target="_blank"
+          rel="noopener"
+          >Suggest a subject ↗</a
+        >
+        <a href="#catalog">Browse all subjects</a>
+      </nav>
+
+      <p class="footer-copy">
+        © <span id="year">2026</span> MathCourse · Subject pages coming soon.
+      </p>
+    </div>
   </footer>
 
-  <script src="script.js"></script>
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+    hidden
+  >
+    ↑
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
