@@ -51,7 +51,8 @@ arithmetic connects upward to algebra, analysis, topology, and modern research.
 - 🎚️ **Level filters** with live counts (All / Foundations → Research)
 - 🌗 **Light & dark themes** with saved preference
 - ⌨️ **Keyboard shortcuts** — press `/` to search, `Esc` to clear
-- 📱 **Responsive layout** for phones, tablets, and desktops
+- 📱 **Mobile-first responsive layout** — touch-friendly targets, safe-area
+  support, and no input zoom on iOS
 - ⚡ **Zero dependencies** — static HTML, CSS, and vanilla JS
 - 🧭 **Accessible** — semantic sections, keyboard focus states, ARIA labels,
   reduced-motion support

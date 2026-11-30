@@ -389,8 +389,17 @@
   document.getElementById("stat-subjects").textContent = TOTAL_SUBJECTS;
   document.getElementById("stat-topics").textContent = TOTAL_STRANDS;
   document.getElementById("year").textContent = new Date().getFullYear();
-  searchInput.placeholder =
-    `Search ${TOTAL_SUBJECTS} subjects — try “topology” or “fractions”`;
+
+  const compactSearch = window.matchMedia("(max-width: 600px)");
+
+  function syncSearchPlaceholder() {
+    searchInput.placeholder = compactSearch.matches
+      ? `Search ${TOTAL_SUBJECTS} subjects`
+      : `Search ${TOTAL_SUBJECTS} subjects — try “topology” or “fractions”`;
+  }
+
+  syncSearchPlaceholder();
+  compactSearch.addEventListener?.("change", syncSearchPlaceholder);
 
   /* ------------------------------------------------------------------ */
   /* Init                                                                */
