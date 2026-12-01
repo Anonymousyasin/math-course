@@ -4,8 +4,9 @@ A comprehensive, searchable catalog of **486 mathematics subjects** — from ear
 arithmetic to research-level mathematics. Built with plain HTML, CSS, and
 JavaScript, with no build step and no dependencies.
 
-The first full course, **Counting & Number Sense**, is live: nine interactive
-modules with labs, checks, teaching notes, saved progress, and a final challenge.
+The first full course, **Counting & Number Sense**, is live: a reading-first,
+one-module-at-a-time course with worked examples, labs, checks, teaching notes,
+saved progress, and a final challenge.
 
 **Live preprint:** https://github.com/Anonymousyasin/math-course  
 **Local:** `http://localhost:8000`
@@ -59,9 +60,12 @@ arithmetic connects upward to algebra, analysis, topology, and modern research.
 - ⚡ **Zero dependencies** — static HTML, CSS, and vanilla JS
 - 🧭 **Accessible** — semantic sections, keyboard focus states, ARIA labels,
   reduced-motion support
-- 🎓 **First full course** — Counting & Number Sense: 9 modules, 8 interactive
-  labs, 19 module checks, a 6-question final challenge, glossary, research
-  notes, and browser-saved progress
+- 🎓 **First full course** — Counting & Number Sense: a single-module reader
+  with 9 deeply taught modules, 8 interactive labs, 19 check questions, worked
+  examples, practice with answers, teaching notes, a 6-question final
+  challenge, glossary, research notes, and browser-saved progress
+- 🗺️ **Guided navigation** — course map, deep links (`#module-3`), previous and
+  next controls, and a resume button that opens the first unfinished module
 
 The Counting & Number Sense card opens the course. Other subject cards are
 placeholders for now: clicking one shows a “coming soon” notice. The catalog is
@@ -70,7 +74,8 @@ the foundation for the remaining course pages, lessons, and exercises.
 ### Counting & Number Sense course
 
 Open the card on the catalog, or go directly to
-`courses/counting-and-number-sense.html`.
+`courses/counting-and-number-sense.html`. The course shows one module at a
+time; deep links such as `#module-4` open that module directly.
 
 | Module | Interactive |
 | --- | --- |
@@ -82,7 +87,7 @@ Open the card on the catalog, or go directly to
 | 06 · Parts & wholes | Make-ten number bonds |
 | 07 · Skip counting | Interactive hundreds chart |
 | 08 · Estimation | Estimation jar + rounding |
-| 09 · Real-world number sense | Final mixed challenge |
+| 09 · Real-world number sense | Worked market problem, then the final challenge |
 
 Progress is stored under `mathcourse-counting-progress-v1` in `localStorage`.
 The course reuses the catalog’s `mathcourse-theme` preference.
@@ -124,8 +129,9 @@ math-course/
 ├── app.js              # Rendering, search/filtering, theme, interactions
 ├── courses/
 │   └── counting-and-number-sense.html
-├── course.css          # Course layout, labs, quizzes, responsive states
-├── course.js           # Course progress, labs, quiz engine, image fallback
+├── course.css          # Course components: labs, quizzes, controls
+├── course-reader.css   # Reading edition: single-module layout and typography
+├── course.js           # Router, progress, labs, quiz engine, image fallback
 ├── assets/
 │   └── images/
 │       └── counting/   # 10 SVG illustrations (+ generated PNG replacements)

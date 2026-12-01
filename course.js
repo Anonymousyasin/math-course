@@ -100,7 +100,7 @@
   /* ------------------------------------------------------------------ */
 
   const PROGRESS_KEY = "mathcourse-counting-progress-v1";
-  const moduleEls = $$(".module");
+  const moduleEls = $$(".lesson-module[data-module]");
   const moduleTotal = moduleEls.length;
   const completeButtons = $$("[data-complete]");
   const progressFill = $(".progress-ring .ring-fill");
@@ -143,6 +143,8 @@
       module?.classList.toggle("is-complete", done);
       const nav = $(`#nav-module-${id}`);
       nav?.classList.toggle("is-complete", done);
+      const mapRow = $(`[data-map-module="${id}"]`);
+      mapRow?.classList.toggle("is-complete", done);
     });
 
     if (progressFill) {
@@ -173,45 +175,120 @@
 
   updateProgress();
 
+  /* ------------------------------------------------------------------ */
+  /* Single-module router                                               */
+  /* ------------------------------------------------------------------ */
+
+  const overviewView = $("#overview");
+  const readerShell = $("#reader-shell");
+  const finalView = $("#final-challenge");
+  const referenceView = $("#reference");
+  const navLinks = new Map(
+    $$(".module-nav a").map((link) => [link.getAttribute("href"), link])
+  );
+  const baseTitle = "Counting & Number Sense — Interactive Course | MathCourse";
+
+  function parseRoute() {
+    const hash = (window.location.hash || "").replace(/^#/, "");
+    const moduleMatch = /^module-([1-9])$/.exec(hash);
+    if (moduleMatch) return { view: "module", id: Number(moduleMatch[1]) };
+    if (hash === "final-challenge" || hash === "final-quiz") {
+      return { view: "final" };
+    }
+    if (hash === "reference" || hash === "glossary" || hash === "research") {
+      return { view: "reference" };
+    }
+    return { view: "overview" };
+  }
+
+  let hasRouted = false;
+
+  function showView(route) {
+    const activeModule =
+      route.view === "module" ? $(`#module-${route.id}`) : null;
+
+    if (overviewView) overviewView.hidden = route.view !== "overview";
+    if (readerShell) {
+      readerShell.hidden =
+        route.view === "overview" || route.view === "reference";
+    }
+    if (referenceView) referenceView.hidden = route.view !== "reference";
+    if (finalView) finalView.hidden = route.view !== "final";
+
+    moduleEls.forEach((module) => {
+      module.hidden = module !== activeModule;
+    });
+
+    navLinks.forEach((link, href) => {
+      const isActive =
+        route.view === "module" && href === `#module-${route.id}`;
+      link.classList.toggle("is-active", isActive);
+      if (isActive) {
+        link.setAttribute("aria-current", "location");
+      } else {
+        link.removeAttribute("aria-current");
+      }
+    });
+
+    let focusTarget = null;
+
+    if (route.view === "module") {
+      document.title = `${$(".lesson-title", activeModule)?.textContent} — Counting & Number Sense | MathCourse`;
+      navLinks
+        .get(`#module-${route.id}`)
+        ?.scrollIntoView({ block: "nearest", inline: "nearest" });
+      focusTarget = activeModule?.querySelector(".lesson-title");
+    } else {
+      document.title = baseTitle;
+      if (route.view === "overview") focusTarget = $(".overview-title");
+      if (route.view === "final") focusTarget = $("#final-title");
+      if (route.view === "reference") focusTarget = $(".reference-header h1");
+    }
+
+    if (hasRouted && focusTarget) {
+      focusTarget.focus({ preventScroll: true });
+    }
+    hasRouted = true;
+
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function navigate(hash) {
+    if (window.location.hash === hash) {
+      showView(parseRoute());
+    } else {
+      window.location.hash = hash;
+    }
+  }
+
+  window.addEventListener("hashchange", () => showView(parseRoute()));
+  showView(parseRoute());
+
   $("#resume-btn")?.addEventListener("click", () => {
     const next = moduleEls.find(
       (module) => !completed.has(Number(module.dataset.module))
     );
-    const target = next || $("#final-challenge");
-    target?.scrollIntoView({
-      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-        ? "auto"
-        : "smooth",
-      block: "start",
+    navigate(next ? `#${next.id}` : "#final-challenge");
+    if (next) {
+      showToast(`Resuming with module ${next.dataset.module}.`);
+    } else {
+      showToast("All modules complete — the final challenge is ready.");
+    }
+  });
+
+  $$("a[href^='#']").forEach((link) => {
+    link.addEventListener("click", (event) => {
+      const hash = link.getAttribute("href");
+      if (!hash || hash === "#" || hash === "#course-main") return;
+      event.preventDefault();
+      navigate(hash);
     });
   });
 
-  /* ------------------------------------------------------------------ */
-  /* Scroll spy                                                         */
-  /* ------------------------------------------------------------------ */
-
-  const navLinks = new Map(
-    $$(".module-nav a").map((link) => [link.getAttribute("href"), link])
+  /* Keep the focused headings programmatically focusable. */
+  $$(".lesson-title, #final-title").forEach((heading) =>
+    heading.setAttribute("tabindex", "-1")
   );
-
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          navLinks.forEach((link) => {
-            link.classList.remove("is-active");
-            link.removeAttribute("aria-current");
-          });
-          const active = navLinks.get(`#${entry.target.id}`);
-          active?.classList.add("is-active");
-          active?.setAttribute("aria-current", "location");
-        });
-      },
-      { rootMargin: "-24% 0px -62% 0px", threshold: 0 }
-    );
-    moduleEls.forEach((module) => observer.observe(module));
-  }
 
   /* ------------------------------------------------------------------ */
   /* Quiz engine                                                        */
