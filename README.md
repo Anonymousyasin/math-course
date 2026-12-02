@@ -8,7 +8,8 @@ The first full course, **Counting & Number Sense**, is live: a reading-first,
 one-module-at-a-time course with worked examples, labs, checks, teaching notes,
 saved progress, and a final challenge.
 
-**Live preprint:** https://github.com/Anonymousyasin/math-course  
+**Live site:** https://math-course-khaki.vercel.app  
+**Source:** https://github.com/Anonymousyasin/math-course  
 **Local:** `http://localhost:8000`
 
 ---
@@ -116,6 +117,18 @@ php -S localhost:8000
 ```
 
 Then open **http://localhost:8000**.
+
+---
+
+## Deploy
+
+The site is hosted on Vercel as a static project with no build step:
+
+```bash
+vercel --prod
+```
+
+Production: **https://math-course-khaki.vercel.app**
 
 ---
 
