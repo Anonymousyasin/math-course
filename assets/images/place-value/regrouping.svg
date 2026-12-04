@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1376 768" width="1376" height="768" role="img" aria-labelledby="title desc">
+  <title id="title">Regrouping 2,305 in several ways</title>
+  <desc id="desc">2,305 shown with blocks and three equivalent expressions: 2 thousands + 3 hundreds + 5 ones, 23 hundreds + 5 ones, and 230 tens + 5 ones.</desc>
+  <defs>
+    <radialGradient id="bg" cx="38%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="58%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#eee9dd"/>
+    </radialGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffefb"/>
+      <stop offset="100%" stop-color="#f7f2e7"/>
+    </linearGradient>
+    <linearGradient id="greenPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f8b62"/>
+      <stop offset="100%" stop-color="#0b7a55"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#191814" flood-opacity="0.14"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-20%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#191814" flood-opacity="0.12"/>
+    </filter>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#191814" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1376" height="768" fill="url(#bg)"/>
+  <rect width="1376" height="768" fill="url(#dots)"/>
+  <text x="90" y="92" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#0B7A55" text-anchor="start" letter-spacing="2.4">REGROUP, DON'T CHANGE THE VALUE</text><text x="90" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#191814" text-anchor="start">2,305 can wear several outfits.</text><rect x="90" y="200" width="520" height="460" rx="24" fill="#FFFDF8" stroke="#E6E2D8" stroke-width="1.5" filter="url(#shadow)"/><text x="126" y="250" font-family="Verdana, Geneva, sans-serif" font-size="17" font-weight="700" fill="#6B675E" text-anchor="start" letter-spacing="1.3">STANDARD FORM</text><text x="126" y="360" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-weight="700" fill="#0B7A55" text-anchor="start">2,305</text><text x="126" y="410" font-family="Verdana, Geneva, sans-serif" font-size="20" font-weight="400" fill="#6B675E" text-anchor="start">2 thousands + 3 hundreds + 0 tens + 5 ones</text><g>
+    <rect x="120" y="468" width="64" height="64" rx="5" fill="#0B7A55"/>
+    <line x1="126.4" y1="468" x2="126.4" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="120" y1="474.4" x2="184" y2="474.4" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="132.8" y1="468" x2="132.8" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="120" y1="480.8" x2="184" y2="480.8" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="139.2" y1="468" x2="139.2" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="120" y1="487.2" x2="184" y2="487.2" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="145.6" y1="468" x2="145.6" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="120" y1="493.6" x2="184" y2="493.6" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="152" y1="468" x2="152" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="120" y1="500" x2="184" y2="500" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="158.4" y1="468" x2="158.4" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="120" y1="506.4" x2="184" y2="506.4" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="164.8" y1="468" x2="164.8" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="120" y1="512.8" x2="184" y2="512.8" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="171.2" y1="468" x2="171.2" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="120" y1="519.2" x2="184" y2="519.2" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="177.6" y1="468" x2="177.6" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="120" y1="525.6" x2="184" y2="525.6" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="120" y="468" width="64" height="64" rx="5" fill="none" stroke="#075C40" stroke-opacity="0.4"/>
+    <path d="M120 468 l8 -8 h64 l-8 8 z" fill="#ffffff" opacity="0.2"/>
+    <path d="M184 468 l8 -8 v64 l-8 8 z" fill="#075C40" opacity="0.28"/>
+  </g><g>
+    <rect x="190" y="468" width="64" height="64" rx="5" fill="#0B7A55"/>
+    <line x1="196.4" y1="468" x2="196.4" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="190" y1="474.4" x2="254" y2="474.4" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="202.8" y1="468" x2="202.8" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="190" y1="480.8" x2="254" y2="480.8" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="209.2" y1="468" x2="209.2" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="190" y1="487.2" x2="254" y2="487.2" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="215.6" y1="468" x2="215.6" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="190" y1="493.6" x2="254" y2="493.6" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="222" y1="468" x2="222" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="190" y1="500" x2="254" y2="500" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="228.4" y1="468" x2="228.4" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="190" y1="506.4" x2="254" y2="506.4" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="234.8" y1="468" x2="234.8" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="190" y1="512.8" x2="254" y2="512.8" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="241.2" y1="468" x2="241.2" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="190" y1="519.2" x2="254" y2="519.2" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="247.6" y1="468" x2="247.6" y2="532" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/><line x1="190" y1="525.6" x2="254" y2="525.6" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="190" y="468" width="64" height="64" rx="5" fill="none" stroke="#075C40" stroke-opacity="0.4"/>
+    <path d="M190 468 l8 -8 h64 l-8 8 z" fill="#ffffff" opacity="0.2"/>
+    <path d="M254 468 l8 -8 v64 l-8 8 z" fill="#075C40" opacity="0.28"/>
+  </g><g>
+    <rect x="282" y="486" width="46" height="46" rx="4" fill="#3056D3"/>
+    <line x1="286.6" y1="486" x2="286.6" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="282" y1="490.6" x2="328" y2="490.6" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="291.2" y1="486" x2="291.2" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="282" y1="495.2" x2="328" y2="495.2" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="295.8" y1="486" x2="295.8" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="282" y1="499.8" x2="328" y2="499.8" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="300.4" y1="486" x2="300.4" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="282" y1="504.4" x2="328" y2="504.4" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="305" y1="486" x2="305" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="282" y1="509" x2="328" y2="509" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="309.6" y1="486" x2="309.6" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="282" y1="513.6" x2="328" y2="513.6" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="314.2" y1="486" x2="314.2" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="282" y1="518.2" x2="328" y2="518.2" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="318.8" y1="486" x2="318.8" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="282" y1="522.8" x2="328" y2="522.8" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="323.4" y1="486" x2="323.4" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="282" y1="527.4" x2="328" y2="527.4" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="282" y="486" width="46" height="46" rx="4" fill="none" stroke="#1F3A9E" stroke-opacity="0.35"/>
+    <path d="M282 486 l7 -7 h46 l-7 7 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M328 486 l7 -7 v46 l-7 7 z" fill="#1F3A9E" opacity="0.25"/>
+  </g><g>
+    <rect x="336" y="486" width="46" height="46" rx="4" fill="#3056D3"/>
+    <line x1="340.6" y1="486" x2="340.6" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="336" y1="490.6" x2="382" y2="490.6" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="345.2" y1="486" x2="345.2" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="336" y1="495.2" x2="382" y2="495.2" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="349.8" y1="486" x2="349.8" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="336" y1="499.8" x2="382" y2="499.8" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="354.4" y1="486" x2="354.4" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="336" y1="504.4" x2="382" y2="504.4" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="359" y1="486" x2="359" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="336" y1="509" x2="382" y2="509" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="363.6" y1="486" x2="363.6" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="336" y1="513.6" x2="382" y2="513.6" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="368.2" y1="486" x2="368.2" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="336" y1="518.2" x2="382" y2="518.2" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="372.8" y1="486" x2="372.8" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="336" y1="522.8" x2="382" y2="522.8" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="377.4" y1="486" x2="377.4" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="336" y1="527.4" x2="382" y2="527.4" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="336" y="486" width="46" height="46" rx="4" fill="none" stroke="#1F3A9E" stroke-opacity="0.35"/>
+    <path d="M336 486 l7 -7 h46 l-7 7 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M382 486 l7 -7 v46 l-7 7 z" fill="#1F3A9E" opacity="0.25"/>
+  </g><g>
+    <rect x="390" y="486" width="46" height="46" rx="4" fill="#3056D3"/>
+    <line x1="394.6" y1="486" x2="394.6" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="390" y1="490.6" x2="436" y2="490.6" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="399.2" y1="486" x2="399.2" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="390" y1="495.2" x2="436" y2="495.2" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="403.8" y1="486" x2="403.8" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="390" y1="499.8" x2="436" y2="499.8" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="408.4" y1="486" x2="408.4" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="390" y1="504.4" x2="436" y2="504.4" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="413" y1="486" x2="413" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="390" y1="509" x2="436" y2="509" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="417.6" y1="486" x2="417.6" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="390" y1="513.6" x2="436" y2="513.6" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="422.2" y1="486" x2="422.2" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="390" y1="518.2" x2="436" y2="518.2" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="426.8" y1="486" x2="426.8" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="390" y1="522.8" x2="436" y2="522.8" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="431.4" y1="486" x2="431.4" y2="532" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="390" y1="527.4" x2="436" y2="527.4" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="390" y="486" width="46" height="46" rx="4" fill="none" stroke="#1F3A9E" stroke-opacity="0.35"/>
+    <path d="M390 486 l7 -7 h46 l-7 7 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M436 486 l7 -7 v46 l-7 7 z" fill="#1F3A9E" opacity="0.25"/>
+  </g><g>
+    <rect x="460" y="508" width="24" height="24" rx="2.88" fill="#F2A93B"/>
+    <rect x="460" y="508" width="24" height="24" rx="2.88" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M460 508 l4 -4 h24 l-4 4 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M484 508 l4 -4 v24 l-4 4 z" fill="#C77A1E" opacity="0.25"/>
+  </g><g>
+    <rect x="490" y="508" width="24" height="24" rx="2.88" fill="#F2A93B"/>
+    <rect x="490" y="508" width="24" height="24" rx="2.88" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M490 508 l4 -4 h24 l-4 4 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M514 508 l4 -4 v24 l-4 4 z" fill="#C77A1E" opacity="0.25"/>
+  </g><g>
+    <rect x="520" y="508" width="24" height="24" rx="2.88" fill="#F2A93B"/>
+    <rect x="520" y="508" width="24" height="24" rx="2.88" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M520 508 l4 -4 h24 l-4 4 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M544 508 l4 -4 v24 l-4 4 z" fill="#C77A1E" opacity="0.25"/>
+  </g><g>
+    <rect x="550" y="508" width="24" height="24" rx="2.88" fill="#F2A93B"/>
+    <rect x="550" y="508" width="24" height="24" rx="2.88" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M550 508 l4 -4 h24 l-4 4 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M574 508 l4 -4 v24 l-4 4 z" fill="#C77A1E" opacity="0.25"/>
+  </g><g>
+    <rect x="580" y="508" width="24" height="24" rx="2.88" fill="#F2A93B"/>
+    <rect x="580" y="508" width="24" height="24" rx="2.88" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M580 508 l4 -4 h24 l-4 4 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M604 508 l4 -4 v24 l-4 4 z" fill="#C77A1E" opacity="0.25"/>
+  </g><text x="126" y="630" font-family="Verdana, Geneva, sans-serif" font-size="16" font-weight="400" fill="#6B675E" text-anchor="start">The zero means “no tens,” but it holds the place open.</text><rect x="650" y="210" width="636" height="120" rx="16" fill="#FFFDF8" stroke="#E6E2D8" stroke-width="1.5" filter="url(#shadow)"/><rect x="650" y="210" width="8" height="120" rx="4" fill="#0B7A55"/><text x="680" y="260" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#191814" text-anchor="start">2,305</text><text x="680" y="298" font-family="Verdana, Geneva, sans-serif" font-size="20" font-weight="400" fill="#6B675E" text-anchor="start">2 thousands + 3 hundreds + 0 tens + 5 ones</text><rect x="650" y="360" width="636" height="120" rx="16" fill="#FFFDF8" stroke="#E6E2D8" stroke-width="1.5" filter="url(#shadow)"/><rect x="650" y="360" width="8" height="120" rx="4" fill="#3056D3"/><text x="680" y="410" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#191814" text-anchor="start">2,305</text><text x="680" y="448" font-family="Verdana, Geneva, sans-serif" font-size="20" font-weight="400" fill="#6B675E" text-anchor="start">23 hundreds + 5 ones</text><rect x="650" y="510" width="636" height="120" rx="16" fill="#FFFDF8" stroke="#E6E2D8" stroke-width="1.5" filter="url(#shadow)"/><rect x="650" y="510" width="8" height="120" rx="4" fill="#7C5CE0"/><text x="680" y="560" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#191814" text-anchor="start">2,305</text><text x="680" y="598" font-family="Verdana, Geneva, sans-serif" font-size="20" font-weight="400" fill="#6B675E" text-anchor="start">230 tens + 5 ones</text><text x="688" y="720" font-family="Verdana, Geneva, sans-serif" font-size="21" font-weight="400" fill="#6B675E" text-anchor="middle">Regrouping trades ten of one unit for one of the next unit. The total value stays 2,305.</text>
+</svg>

@@ -83,11 +83,25 @@
     pillsEl.append(fragment);
   }
 
+  const COURSES = {
+    "Counting & Number Sense": {
+      href: "courses/counting-and-number-sense.html",
+      id: "counting-and-number-sense",
+      modules: 9,
+    },
+    "Place Value": {
+      href: "courses/place-value.html",
+      id: "place-value",
+      modules: 8,
+    },
+  };
+
   function createSubjectCard(level, name, strand) {
-    const isCourse = name === "Counting & Number Sense";
+    const course = COURSES[name];
+    const isCourse = Boolean(course);
     const card = document.createElement(isCourse ? "a" : "button");
     if (isCourse) {
-      card.href = "courses/counting-and-number-sense.html";
+      card.href = course.href;
     } else {
       card.type = "button";
     }
@@ -97,9 +111,9 @@
     card.dataset.search =
       `${name} ${strand} ${level.name} ${level.range}`.toLowerCase();
     card.title = isCourse
-      ? "Open the Counting & Number Sense course"
+      ? `Open the ${name} course`
       : `${name} — course page coming soon`;
-    if (isCourse) card.dataset.course = "counting-and-number-sense";
+    if (isCourse) card.dataset.course = course.id;
 
     const nameEl = document.createElement("span");
     nameEl.className = "subject-name";
@@ -110,7 +124,9 @@
 
     const tag = document.createElement("span");
     tag.className = "subject-tag";
-    tag.textContent = isCourse ? "9 modules · Start now" : strand;
+    tag.textContent = isCourse
+      ? `${course.modules} modules · Start now`
+      : strand;
 
     const arrow = document.createElement("span");
     arrow.className = "subject-arrow";
@@ -124,7 +140,7 @@
       card.classList.add("subject-card-course");
       card.setAttribute(
         "aria-label",
-        "Counting & Number Sense — open the 9-module interactive course"
+        `${name} — open the ${course.modules}-module interactive course`
       );
     } else {
       card.addEventListener("click", () => {

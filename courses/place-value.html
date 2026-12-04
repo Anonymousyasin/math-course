@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Place Value — Interactive Course | MathCourse</title>
+  <meta name="description" content="A free, reading-first course in place value: digits and positions, bundling by ten, tens and ones, hundreds and thousands, expanded form, comparing, regrouping, and real-world magnitude.">
+  <meta property="og:title" content="Place Value — Interactive Course">
+  <meta property="og:description" content="Eight deeply taught modules with worked examples, practice, interactive labs, and a final challenge.">
+  <meta property="og:type" content="article">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b7a55'/%3E%3Ctext x='50' y='73' font-size='64' text-anchor='middle' fill='white' font-family='Georgia,serif'%3E%E2%88%91%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../course.css">
+  <link rel="stylesheet" href="../course-reader.css">
+  <link rel="stylesheet" href="../place-value.css">
+</head>
+<body class="course-page" data-course-title="Place Value" data-progress-key="mathcourse-place-value-progress-v1">
+  <a class="skip-link" href="#course-main">Skip to the course</a>
+
+  <header class="site-header course-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="MathCourse home">
+        <span class="brand-mark" aria-hidden="true">∑</span>
+        <span class="brand-text">MathCourse</span>
+      </a>
+
+      <nav class="course-header-nav" aria-label="Course links">
+        <a href="#overview">Overview</a>
+        <a href="#module-1">Modules</a>
+        <a href="#reference">Glossary</a>
+      </nav>
+
+      <div class="course-progress" role="group" aria-label="Course progress">
+        <svg class="progress-ring" viewBox="0 0 26 26" aria-hidden="true">
+          <circle class="ring-track" cx="13" cy="13" r="11"></circle>
+          <circle class="ring-fill" cx="13" cy="13" r="11"></circle>
+        </svg>
+        <span class="progress-text">0 / 8</span>
+        <span class="visually-hidden" id="progress-label">0 of 8 modules complete</span>
+      </div>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="course-main" tabindex="-1">
+    <noscript>
+      <div class="container noscript-note">
+        <strong>JavaScript is off.</strong> The course overview is readable, but
+        the module reader needs JavaScript for navigation. Enable JavaScript to
+        open the eight lessons.
+      </div>
+    </noscript>
+
+    <section class="overview-view" id="overview" data-view>
+      <div class="container overview-container">
+        <header class="overview-hero">
+          <div>
+            <a class="breadcrumb" href="../index.html#foundations">← Back to the catalog</a>
+            <p class="overview-kicker">Early Foundations · Number</p>
+            <h1 class="overview-title" tabindex="-1">Place Value</h1>
+            <p class="overview-lead">A complete, reading-first course in how position gives digits their value. <strong>Eight modules</strong> take you from ones and tens to thousands, expanded form, comparison, regrouping, and real-world magnitude — with worked examples, practice, and interactive labs throughout.</p>
+            <div class="overview-actions">
+              <a class="btn btn-primary" href="#module-1">Start module 1</a>
+              <button class="btn btn-ghost" id="resume-btn" type="button">Resume course</button>
+            </div>
+            <p class="overview-note">No login. Progress is saved in this browser only.</p>
+          </div>
+          <figure class="overview-figure">
+            <img src="../assets/images/place-value/hero-place-value.svg" data-png="../assets/images/place-value/hero-place-value.png" alt="A place-value chart for 3,482 with thousands, hundreds, tens, and ones columns and base-ten blocks." loading="eager">
+            <figcaption>The 3 in 3,482 means 3,000 because it sits in the thousands place. Move the same digit one column right and its value drops by a factor of ten.</figcaption>
+          </figure>
+        </header>
+
+        <div class="overview-stats">
+          <div class="overview-stat"><strong>8</strong><span>Modules</span></div>
+          <div class="overview-stat"><strong>3</strong><span>Interactive labs</span></div>
+          <div class="overview-stat"><strong>16</strong><span>Check questions</span></div>
+          <div class="overview-stat"><strong>6</strong><span>Final questions</span></div>
+        </div>
+
+        <section class="overview-section" id="outcomes">
+          <h2>What you will learn</h2>
+          <p class="section-intro">Each module builds one place-value idea, shows it with a visual model, and gives you a way to check your reasoning. By the end, you should be able to explain <em>why</em> a digit has the value it does — not just name it.</p>
+          <ul class="outcome-list">
+            <li><span class="outcome-num">01</span><span>Name the ones, tens, hundreds, and thousands places.</span></li>
+            <li><span class="outcome-num">02</span><span>Explain the difference between a digit and its value.</span></li>
+            <li><span class="outcome-num">03</span><span>Bundle and unbundle groups of ten without changing the total.</span></li>
+            <li><span class="outcome-num">04</span><span>Read and write numbers in standard, expanded, and word form.</span></li>
+            <li><span class="outcome-num">05</span><span>Use zero correctly as a placeholder.</span></li>
+            <li><span class="outcome-num">06</span><span>Compare and order whole numbers by place.</span></li>
+            <li><span class="outcome-num">07</span><span>Regroup and rename numbers while keeping their value.</span></li>
+            <li><span class="outcome-num">08</span><span>Apply place value to populations, distances, prices, and data.</span></li>
+          </ul>
+        </section>
+
+        <section class="overview-section" id="course-map">
+          <h2>Course map</h2>
+          <p class="section-intro">Work through the modules in order, or jump to the idea you need. Each module stands on its own, but the sequence builds from a single digit to large numbers and flexible regrouping.</p>
+          <ol class="course-map">
+            <li><a class="map-row" href="#module-1" data-map-module="1"><span class="map-num">01</span><span class="map-copy"><span class="map-title">Every digit has a job</span><span class="map-desc">Position decides whether a digit means 2, 20, 200, or 2,000.</span></span><span class="map-meta"><span>16 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-2" data-map-module="2"><span class="map-num">02</span><span class="map-copy"><span class="map-title">Bundle ten, make a new unit</span><span class="map-desc">Trade ten ones for one ten, and ten tens for one hundred.</span></span><span class="map-meta"><span>18 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-3" data-map-module="3"><span class="map-num">03</span><span class="map-copy"><span class="map-title">Tens and ones</span><span class="map-desc">Read 47 as four tens and seven ones — not four and seven.</span></span><span class="map-meta"><span>16 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-4" data-map-module="4"><span class="map-num">04</span><span class="map-copy"><span class="map-title">Hundreds and thousands</span><span class="map-desc">Commas group places into periods so big numbers stay readable.</span></span><span class="map-meta"><span>18 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-5" data-map-module="5"><span class="map-num">05</span><span class="map-copy"><span class="map-title">Three ways to write a number</span><span class="map-desc">Standard, expanded, and word form name the same quantity.</span></span><span class="map-meta"><span>17 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-6" data-map-module="6"><span class="map-num">06</span><span class="map-copy"><span class="map-title">Compare and order by place</span><span class="map-desc">Compare from the largest place and let the first difference decide.</span></span><span class="map-meta"><span>18 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-7" data-map-module="7"><span class="map-num">07</span><span class="map-copy"><span class="map-title">Regroup, rename, reuse</span><span class="map-desc">Rename 2,305 as 23 hundreds + 5 ones without changing its value.</span></span><span class="map-meta"><span>19 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-8" data-map-module="8"><span class="map-num">08</span><span class="map-copy"><span class="map-title">Place value at work</span><span class="map-desc">Use place value to read populations, distances, prices, and data.</span></span><span class="map-meta"><span>18 min</span><span class="map-status">Complete</span></span></a></li>
+          </ol>
+          <p class="overview-map-footer">When all eight modules are complete, <a href="#final-challenge">take the six-question final challenge</a>.</p>
+        </section>
+
+        <section class="overview-section" id="how-it-works">
+          <h2>How each module works</h2>
+          <p class="section-intro">Every module follows the same rhythm, so the learning becomes predictable and the mathematics stays in focus.</p>
+          <div class="how-grid">
+            <div class="how-step"><strong>Read</strong><span>A clear explanation with a big idea and a worked example.</span></div>
+            <div class="how-step"><strong>See</strong><span>A custom visual that makes the structure visible.</span></div>
+            <div class="how-step"><strong>Try</strong><span>An interactive lab, or a real-world problem that applies the idea.</span></div>
+            <div class="how-step"><strong>Check</strong><span>Retrieval questions, practice, and a teaching note.</span></div>
+          </div>
+          <div class="overview-callout"><strong>How to use this course:</strong> read one section at a time, say the reasoning out loud, and do the practice before checking the answer. The goal is not speed. The goal is a clear explanation.</div>
+        </section>
+
+        <section class="overview-section" id="who">
+          <h2>Who this course is for</h2>
+          <p class="section-prose prose">This course is written for learners roughly ages 6–12, and for the adults who teach them. Younger children can do the concrete parts with an adult; older students can use the modules to repair gaps in place value, expanded form, or regrouping. No prior course is required — only a pencil, paper, and something small to bundle.</p>
+        </section>
+      </div>
+    </section>
+
+    <div class="reader-shell" id="reader-shell" hidden>
+      <div class="container reader-grid">
+        <aside class="reader-sidebar">
+          <a class="sidebar-course-link" href="#overview">← Course overview</a>
+          <p class="sidebar-label">Modules</p>
+          <nav class="module-nav" id="module-nav" aria-label="Course modules"><a href="#module-1" id="nav-module-1"><span class="nav-num">01</span><span class="nav-title">Digits</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-2" id="nav-module-2"><span class="nav-num">02</span><span class="nav-title">Bundling</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-3" id="nav-module-3"><span class="nav-num">03</span><span class="nav-title">Tens &amp; ones</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-4" id="nav-module-4"><span class="nav-num">04</span><span class="nav-title">Big places</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-5" id="nav-module-5"><span class="nav-num">05</span><span class="nav-title">Number forms</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-6" id="nav-module-6"><span class="nav-num">06</span><span class="nav-title">Comparing</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-7" id="nav-module-7"><span class="nav-num">07</span><span class="nav-title">Regrouping</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-8" id="nav-module-8"><span class="nav-num">08</span><span class="nav-title">Real world</span><span class="nav-check" aria-hidden="true">✓</span></a></nav>
+          <a class="sidebar-final" href="#final-challenge"><span>Final challenge</span><span aria-hidden="true">→</span></a>
+          <p class="sidebar-note">Progress saves automatically in this browser.</p>
+        </aside>
+
+        <div class="reader-main">
+<article class="lesson-module" id="module-1" data-module="1" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 01 · Digits and places</p>
+<h1 class="lesson-title">Every digit has a job</h1>
+<p class="lesson-subtitle">Position decides whether a digit means 2, 20, 200, or 2,000.</p>
+<div class="lesson-meta"><span>8 min read</span><span>16 min with lab</span><span>Ages 6–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Name the ones, tens, hundreds, and thousands places</span></li><li><span class="objective-num">2</span><span>Tell the difference between a digit and its value</span></li><li><span class="objective-num">3</span><span>Read the value of any digit in a four-digit number</span></li><li><span class="objective-num">4</span><span>Explain what a zero is doing in a number</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>We only have ten digit symbols: 0, 1, 2, 3, 4, 5, 6, 7, 8, and 9. Yet with those ten symbols we can write every whole number, no matter how large. The trick is not more symbols. The trick is <strong>position</strong>.</p>
+<p>The same digit can mean very different things. The 2 in 2 is two ones. The 2 in 24 is two tens. The 2 in 243 is two hundreds. The 2 in 2,431 is two thousands. Nothing about the shape changed. Only the place changed.</p>
+<p>This is the foundation of all written arithmetic. Addition, subtraction, multiplication, division, decimals, and even computer binary are built on the same idea: a symbol plus a place gives a value.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>Our number system is <strong>base-ten</strong> and <strong>positional</strong>. Each place is worth ten times the place to its right. Moving one column left multiplies a digit's value by ten. Moving one column right divides it by ten.</p>
+<p>So a digit is only half the story. The full value is <strong>digit × place value</strong>. The digit says <em>how many</em>; the place says <em>of what unit</em>.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>A digit is an instruction: <strong>how many of this place?</strong> The place tells you what is being counted — ones, tens, hundreds, thousands, and so on.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Read a number from right to left and the places grow: ones, tens, hundreds, thousands. In 3,482:</p>
+<p>The 2 is in the ones place, so it is worth 2. The 8 is in the tens place, so it is worth 80. The 4 is in the hundreds place, so it is worth 400. The 3 is in the thousands place, so it is worth 3,000.</p>
+<p>Add the values and you return to the number: 3,000 + 400 + 80 + 2 = 3,482. That sum is called <strong>expanded form</strong>. It makes the job of each digit visible.</p>
+<p>Zero has a special job. In 2,407 the zero says there are no tens. It is not nothing. It holds the tens place open so the 4 stays in the hundreds place and the 7 stays in the ones place. Remove the zero and 2,407 becomes 247, which is a completely different number.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: unpack 5,306</h2>
+<div class="worked-example"><p>Take the number 5,306 one place at a time.</p><div class="example-step"><span class="step-num">1</span><div>Write the places above the digits: thousands, hundreds, tens, ones.</div></div><div class="example-step"><span class="step-num">2</span><div>The 5 is in the thousands place, so it is worth 5,000.</div></div><div class="example-step"><span class="step-num">3</span><div>The 3 is in the hundreds place, so it is worth 300.</div></div><div class="example-step"><span class="step-num">4</span><div>The 0 is in the tens place, so there are no tens. It is worth 0, but it holds the place.</div></div><div class="example-step"><span class="step-num">5</span><div>The 6 is in the ones place, so it is worth 6.</div></div><div class="example-step"><span class="step-num">6</span><div>Add: 5,000 + 300 + 0 + 6 = 5,306. Check that the sum matches the original number.</div></div></div><p class="example-result">Expanded form is a self-check. If the parts do not add back to the number, a digit was read in the wrong place.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/place-value/place-value-chart.svg" data-png="../assets/images/place-value/place-value-chart.png" alt="A four-column place-value chart for 3,482 showing 3 thousands, 4 hundreds, 8 tens, and 2 ones, with each digit and its value." loading="lazy">
+              </div>
+              <figcaption>The same digit can be worth 4, 40, 400, or 4,000. In 3,482 the 4 sits in the hundreds column, so its value is 400.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Interactive lab</p>
+<h2>Try it: give every digit a job</h2>
+<p class="section-intro">A four-digit number appears below. Tap any digit to see its place and the value it contributes. Then generate a new number and try again.</p>
+<div class="interactive" id="digit-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path><circle cx="7" cy="7" r="1.5" fill="currentColor"></circle><circle cx="12" cy="12" r="1.5" fill="currentColor"></circle><circle cx="17" cy="17" r="1.5" fill="currentColor"></circle></svg>
+                  Digit explorer
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Tap a digit to see its place and value. Notice that the digit
+                  stays the same shape while its value changes with position.
+                </p>
+                <div class="digit-number" id="digit-number"></div>
+                <p class="digit-readout" id="digit-readout" aria-live="polite">Tap a digit to see its place and its value.</p>
+                <div class="widget-controls">
+                  <button class="btn-small" id="digit-new" type="button">New number</button>
+                </div>
+              </div>
+            </div>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">In 4,728, what is the 7 worth?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That is the digit itself, not its value. Which place is it in?">7</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the 7 is in the hundreds place, so it is worth 700.">700</button>
+                  <button class="option-btn" type="button" data-hint="70 would mean the 7 is in the tens place. Look at the columns again.">70</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">In which number does the 3 mean 30?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="In 3,204 the 3 is in the thousands place, so it means 3,000.">3,204</button>
+                  <button class="option-btn" type="button" data-hint="In 1,300 the 3 is in the hundreds place, so it means 300.">1,300</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — in 2,031 the 3 is in the tens place, so it means 30.">2,031</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Reading digits instead of places.</strong> 243 is not 2 + 4 + 3. It is 200 + 40 + 3.</li>
+<li><strong>Ignoring zero.</strong> In 407, the zero holds the tens place open. Without it, the 4 and 7 would shift into different places.</li>
+<li><strong>Assuming the biggest digit has the biggest value.</strong> In 1,999 the leading 1 is worth 1,000 while each 9 is worth at most 900. Place beats digit size.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<p class="section-intro">Say each answer out loud with the place name.</p>
+<ol class="practice-list"><li><p>What is the 6 worth in 6,152?</p><details class="practice-answer"><summary>Show answer</summary><p>6,000. The 6 is in the thousands place.</p></details></li><li><p>Write 8,045 in expanded form.</p><details class="practice-answer"><summary>Show answer</summary><p>8,000 + 0 + 40 + 5, usually written 8,000 + 40 + 5. The zero shows there are no hundreds.</p></details></li><li><p>Why is 2,407 different from 247?</p><details class="practice-answer"><summary>Show answer</summary><p>In 2,407 the 2 is worth 2,000 and the 4 is worth 400. In 247 the 2 is worth 200 and the 4 is worth 40. The zero keeps the digits in their correct places.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Write a four-digit number and cover one digit at a time. Ask
+                  “what is this digit doing here?” before revealing the value.
+                  Keep the language consistent: digit, place, value.
+                </p>
+                <p>
+                  A place-value mat with columns labeled ones, tens, hundreds,
+                  and thousands makes the position physical. Put a single counter
+                  in each column and name the value it would have.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>A digit's value depends on its place, not just its shape.</li><li>Each place is ten times the place to its right.</li><li>Expanded form shows the value of every digit.</li><li>Zero is a placeholder that keeps the other digits in position.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#overview"><span class="nav-direction">← Course overview</span><span>Start here</span></a>
+<button class="complete-btn" type="button" data-complete="1" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-2"><span class="nav-direction">Next module →</span><span>Bundling</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-2" data-module="2" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 02 · Bundling</p>
+<h1 class="lesson-title">Bundle ten, make a new unit</h1>
+<p class="lesson-subtitle">Trade ten ones for one ten, and ten tens for one hundred.</p>
+<div class="lesson-meta"><span>9 min read</span><span>18 min with lab</span><span>Ages 6–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Explain why ten of one unit becomes one of the next</span></li><li><span class="objective-num">2</span><span>Exchange blocks without changing the total value</span></li><li><span class="objective-num">3</span><span>Build a target number with the fewest blocks</span></li><li><span class="objective-num">4</span><span>Connect bundling to carrying in addition</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Counting one by one works for small piles. It becomes slow and error-prone for large ones. Bundling solves that: group ten singles into a ten, group ten tens into a hundred, and count the groups instead of the singles.</p>
+<p>This is the physical meaning behind our written number system. When you write 243, you are saying “two hundreds, four tens, and three ones.” Bundling is where that sentence comes from.</p>
+<p>It is also the idea behind carrying in addition and borrowing in subtraction. When a sum reaches ten ones, you trade them for a ten and carry it left.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p><strong>Ten of one unit is exactly one of the next unit.</strong> Ten ones make one ten. Ten tens make one hundred. Ten hundreds make one thousand.</p>
+<p>The exchange changes the blocks, never the value. A bundle of ten sticks and one wrapped bundle are the same quantity. That is why regrouping is safe: you are renaming, not adding or removing.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Bundling is <strong>unitizing</strong>: treating a group as one countable thing. Once ten ones become one ten, you can count tens instead of ones.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Start with a pile of ones. Every time you reach ten, wrap them into one ten. Every time you reach ten tens, wrap them into one hundred. The total never changes; only the number of bundles changes.</p>
+<p>Suppose you have 1 hundred, 14 tens, and 3 ones. The value is 100 + 140 + 3 = 243. But 14 tens contains ten tens, which is one more hundred. Trade them: 2 hundreds, 4 tens, 3 ones. Same value, fewer blocks.</p>
+<p>The “fewest blocks” version is called <strong>standard form</strong> for a reason. Each place holds a digit from 0 to 9. Ten or more in one place means the number can be regrouped.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: build 243</h2>
+<div class="worked-example"><p>Build the number with base-ten blocks, then regroup.</p><div class="example-step"><span class="step-num">1</span><div>Read the target: 2 hundreds, 4 tens, 3 ones.</div></div><div class="example-step"><span class="step-num">2</span><div>Place 2 hundred-flats, 4 ten-rods, and 3 one-cubes.</div></div><div class="example-step"><span class="step-num">3</span><div>Total: 200 + 40 + 3 = 243. Check against the target.</div></div><div class="example-step"><span class="step-num">4</span><div>Now try a messier build: 1 hundred, 14 tens, 3 ones. Total: 100 + 140 + 3 = 243.</div></div><div class="example-step"><span class="step-num">5</span><div>Trade ten of the tens for one hundred: 2 hundreds, 4 tens, 3 ones. The value is still 243.</div></div></div><p class="example-result">Both builds are correct. The second uses more blocks. The first is the standard, fewest-blocks form.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/place-value/bundling-ten.svg" data-png="../assets/images/place-value/bundling-ten.png" alt="Ten one-cubes exchanging for one ten-rod, and ten ten-rods exchanging for one hundred-flat." loading="lazy">
+              </div>
+              <figcaption>The blocks change shape, but the total value does not change. Ten ones = one ten; ten tens = one hundred.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Interactive lab</p>
+<h2>Try it: build the target</h2>
+<p class="section-intro">Use the fewest blocks to build the target number. Trade ten ones for one ten, or ten tens for one hundred, without changing the value.</p>
+<div class="interactive" id="place-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"></path></svg>
+                  Base-ten builder
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Build the target with the fewest blocks. If you collect ten of
+                  a smaller unit, trade it for one of the next unit.
+                </p>
+                <div class="place-target">
+                  <span>Build</span>
+                  <strong id="place-target-value">243</strong>
+                </div>
+                <div class="place-blocks" id="place-blocks"></div>
+                <div class="place-equation" id="place-equation"></div>
+                <div class="place-controls">
+                  <div class="place-control">
+                    <span>Hundreds</span>
+                    <span class="stepper">
+                      <button type="button" data-place-sub="h" aria-label="Remove one hundred">−</button>
+                      <button type="button" data-place-add="h" aria-label="Add one hundred">+</button>
+                    </span>
+                  </div>
+                  <div class="place-control">
+                    <span>Tens</span>
+                    <span class="stepper">
+                      <button type="button" data-place-sub="t" aria-label="Remove one ten">−</button>
+                      <button type="button" data-place-add="t" aria-label="Add one ten">+</button>
+                    </span>
+                  </div>
+                  <div class="place-control">
+                    <span>Ones</span>
+                    <span class="stepper">
+                      <button type="button" data-place-sub="o" aria-label="Remove one one">−</button>
+                      <button type="button" data-place-add="o" aria-label="Add one one">+</button>
+                    </span>
+                  </div>
+                </div>
+                <div class="trade-row">
+                  <button class="btn-small" id="trade-ones" type="button" disabled>
+                    Trade 10 ones → 1 ten
+                  </button>
+                  <button class="btn-small" id="trade-tens" type="button" disabled>
+                    Trade 10 tens → 1 hundred
+                  </button>
+                </div>
+                <p class="feedback" id="place-feedback" aria-live="polite"></p>
+                <div class="widget-controls">
+                  <button class="btn-small btn-solid" id="place-check" type="button">
+                    Check my number
+                  </button>
+                  <button class="btn-small" id="place-new" type="button">
+                    New target
+                  </button>
+                </div>
+              </div>
+            </div>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which is another name for 4 tens and 12 ones?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="12 ones is more than ten, so it can be bundled into another ten.">4 tens and 2 ones</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 12 ones is 1 ten and 2 ones, so 4 tens + 12 ones = 5 tens and 2 ones = 52.">5 tens and 2 ones</button>
+                  <button class="option-btn" type="button" data-hint="Bundling ten ones makes a ten, not two tens. Count carefully.">6 tens and 2 ones</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Why does trading 10 ones for 1 ten keep the number the same?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the exchange is equal in value, so only the representation changes.">Because 10 ones and 1 ten have the same value</button>
+                  <button class="option-btn" type="button" data-hint="The total does not shrink. Compare 10 ones with 1 ten before and after.">Because the number gets smaller</button>
+                  <button class="option-btn" type="button" data-hint="A ten is worth more than a one, not less. But ten ones together match it.">Because tens are worth less than ones</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Thinking regrouping adds value.</strong> Trading ten ones for one ten changes the blocks, not the quantity.</li>
+<li><strong>Leaving 13 ones as “13 ones.”</strong> It is correct but not standard. Bundle ten to get 1 ten and 3 ones.</li>
+<li><strong>Bundling nine.</strong> Nine is still nine ones. The bundle happens at ten.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<p class="section-intro">Use objects or draw quick tens and ones.</p>
+<ol class="practice-list"><li><p>You have 3 tens and 14 ones. Regroup and write the standard number.</p><details class="practice-answer"><summary>Show answer</summary><p>14 ones = 1 ten and 4 ones, so you have 4 tens and 4 ones = 44.</p></details></li><li><p>You have 1 hundred, 12 tens, and 5 ones. What is the value? What is the fewest-blocks form?</p><details class="practice-answer"><summary>Show answer</summary><p>100 + 120 + 5 = 225. Trade ten tens for one hundred: 2 hundreds, 2 tens, 5 ones = 225.</p></details></li><li><p>Why is 10 used as the bundle size instead of 7 or 12?</p><details class="practice-answer"><summary>Show answer</summary><p>Any base works, but ten matches our ten digits and the way the number system is built. Base ten is a convention, not a mathematical necessity.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Use straws, beans, or base-ten blocks. Bundle ten with a rubber
+                  band and label the bundle. Say the exchange out loud: “ten
+                  ones becomes one ten.”
+                </p>
+                <p>
+                  Avoid rushing to the written algorithm. The physical exchange
+                  is what makes carrying meaningful later. Ask the child to prove
+                  the value did not change by counting both versions.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Ten of one unit makes one of the next unit.</li><li>Bundling changes the representation, not the value.</li><li>The fewest-blocks form has at most nine in every place.</li><li>Regrouping is the foundation of carrying and borrowing.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-1"><span class="nav-direction">← Previous module</span><span>Digits</span></a>
+<button class="complete-btn" type="button" data-complete="2" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-3"><span class="nav-direction">Next module →</span><span>Tens &amp; ones</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-3" data-module="3" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 03 · Tens and ones</p>
+<h1 class="lesson-title">Tens and ones</h1>
+<p class="lesson-subtitle">Read 47 as four tens and seven ones — not four and seven.</p>
+<div class="lesson-meta"><span>8 min read</span><span>16 min with practice</span><span>Ages 6–10</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Name the tens and ones places in a two-digit number</span></li><li><span class="objective-num">2</span><span>Write two-digit numbers in expanded form</span></li><li><span class="objective-num">3</span><span>Explain what a zero in the ones place means</span></li><li><span class="objective-num">4</span><span>Count a collection by grouping into tens</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Two-digit numbers are the first place where children see the positional system at work. 47 is not “four and seven.” It is four tens and seven ones, or 40 + 7.</p>
+<p>This single idea unlocks mental addition, subtraction, and the meaning of the written algorithm. A child who sees 47 as 40 + 7 can add 20 by adding two tens. A child who sees only the digits has to count from scratch.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>A two-digit number is a compact record of tens and ones. The left digit counts tens; the right digit counts ones. In symbols: <strong>47 = 4 × 10 + 7</strong>.</p>
+<p>The ones place can hold 0 through 9. Once you reach ten ones, they become one ten and the ones place returns to 0. That is why the ones digit never needs to be 10 or more.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>The digit tells you how many. The place tells you whether you mean <strong>tens</strong> or <strong>ones</strong>. 47 and 74 use the same digits and mean different amounts.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>To read a two-digit number, name the tens first: “four tens.” Then the ones: “seven ones.” Then combine: “forty-seven.” The hyphen in the word form joins the tens word and the ones word.</p>
+<p>To build the number, take the tens digit in rods and the ones digit in cubes. For 47: four ten-rods and seven one-cubes. Count the value: 40 + 7 = 47.</p>
+<p>Zero is still a placeholder. In 70 the zero says there are no ones. The 7 is worth 70 because it is in the tens place. 70 is not 7.</p>
+<p>Grouping into tens also makes counting faster. A pile of 34 objects becomes three tens and four ones. You can count three groups of ten and four singles instead of pointing at 34 separate objects.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: read 63</h2>
+<div class="worked-example"><p>Unpack a two-digit number into its parts.</p><div class="example-step"><span class="step-num">1</span><div>The 6 is in the tens place, so it is worth 60.</div></div><div class="example-step"><span class="step-num">2</span><div>The 3 is in the ones place, so it is worth 3.</div></div><div class="example-step"><span class="step-num">3</span><div>Expanded form: 60 + 3 = 63.</div></div><div class="example-step"><span class="step-num">4</span><div>Word form: sixty-three.</div></div><div class="example-step"><span class="step-num">5</span><div>Blocks: six ten-rods and three one-cubes.</div></div></div><p class="example-result">All four representations describe the same quantity: 63, 60 + 3, “sixty-three,” and six rods plus three cubes.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/place-value/tens-and-ones.svg" data-png="../assets/images/place-value/tens-and-ones.png" alt="Four ten-rods and seven one-cubes beside a place-value chart showing 4 in the tens place and 7 in the ones place." loading="lazy">
+              </div>
+              <figcaption>47 is four tens and seven ones. The chart and the blocks say the same thing: 40 + 7 = 47.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Try it</p>
+<h2>Count by grouping</h2>
+<p class="section-intro">No screen needed. Make a pile of small objects and count it the efficient way.</p>
+<ol class="practice-list"><li><p>Grab a handful of beans, coins, or paper clips. Count out groups of ten and put each group in a cup.</p><details class="practice-answer"><summary>Show answer</summary><p>Suppose you make 5 groups of ten with 3 left over. That is 5 tens and 3 ones = 53 objects.</p></details></li><li><p>Count the same pile one by one. Do you get the same total? Which method was faster?</p><details class="practice-answer"><summary>Show answer</summary><p>The totals should match. Grouping is faster and less error-prone because you count a few groups instead of many singles.</p></details></li><li><p>Write your total in expanded form and in words.</p><details class="practice-answer"><summary>Show answer</summary><p>For 53: 50 + 3, “fifty-three.”</p></details></li></ol>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">What number is 8 tens and 5 ones?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That is 5 tens and 8 ones. The tens digit comes first.">58</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 8 tens is 80, plus 5 ones is 85.">85</button>
+                  <button class="option-btn" type="button" data-hint="8 + 5 = 13, but tens and ones do not add like single digits. 8 tens is 80.">13</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">In 70, what does the 0 mean?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — there are 7 tens and 0 ones. The zero holds the ones place.">There are zero ones</button>
+                  <button class="option-btn" type="button" data-hint="The 7 is in the tens place and is worth 70. The zero does not erase it.">The number is really 7</button>
+                  <button class="option-btn" type="button" data-hint="There is nothing to add. The zero marks an empty ones place.">There are ten ones</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Reversing tens and ones.</strong> 47 is not 74. Say the place name with each digit to keep them straight.</li>
+<li><strong>Dropping the zero.</strong> 70 and 7 are different numbers. The zero keeps the 7 in the tens place.</li>
+<li><strong>Counting singles when grouping is easier.</strong> Ten singles become one group. Count groups first, then leftovers.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>Write 92 in expanded form and in words.</p><details class="practice-answer"><summary>Show answer</summary><p>90 + 2, “ninety-two.”</p></details></li><li><p>Which is greater: 4 tens and 9 ones, or 5 tens and 0 ones?</p><details class="practice-answer"><summary>Show answer</summary><p>49 &lt; 50. Five tens is 50, which is greater than 49.</p></details></li><li><p>I have 13 ones and no tens. What is the standard form?</p><details class="practice-answer"><summary>Show answer</summary><p>13 ones = 1 ten and 3 ones = 13.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Use “quick tens” drawings: a vertical line for a ten, a dot for
+                  a one. Have the child draw the number, then say the expanded
+                  form. This connects the picture to the symbols.
+                </p>
+                <p>
+                  When a child writes 47 for “four tens and seven ones,” celebrate
+                  the structure before correcting the order. Then ask which digit
+                  counts tens.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>A two-digit number records tens and ones.</li><li>47 means 40 + 7, not 4 + 7.</li><li>Zero holds an empty place and keeps the other digits' values.</li><li>Grouping into tens makes counting faster and more reliable.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-2"><span class="nav-direction">← Previous module</span><span>Bundling</span></a>
+<button class="complete-btn" type="button" data-complete="3" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-4"><span class="nav-direction">Next module →</span><span>Big places</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-4" data-module="4" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 04 · Big places</p>
+<h1 class="lesson-title">Hundreds and thousands</h1>
+<p class="lesson-subtitle">Commas group places into periods so big numbers stay readable.</p>
+<div class="lesson-meta"><span>9 min read</span><span>18 min with practice</span><span>Ages 6–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Name the hundreds and thousands places</span></li><li><span class="objective-num">2</span><span>Read and place commas correctly</span></li><li><span class="objective-num">3</span><span>Write four-digit numbers in standard form</span></li><li><span class="objective-num">4</span><span>Explain how a period groups three places</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Once numbers pass 999, they need one more place: the thousands. And once they pass 999,999, another comma appears. Commas are not decoration. They mark <strong>periods</strong> — groups of three places — so you can read a long number without losing your place.</p>
+<p>Populations, distances, prices, and data all use these larger numbers. A misplaced comma changes 3,075 into 30,75, which is not even a number. Reading periods fluently is a practical skill, not just a school one.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>Each period has three places: hundreds, tens, and ones. The ones period is the first group on the right. The thousands period is the next group. In 28,450, the thousands period is 28 and the ones period is 450.</p>
+<p>Read the periods like a label: “twenty-eight thousand, four hundred fifty.” The comma marks the boundary between the periods.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>A comma groups <strong>three places</strong>, not two. From the right: ones, tens, hundreds | thousands, ten-thousands, hundred-thousands | millions, …</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Write the digits, then place commas from the right in groups of three. For 28450: group the last three digits (450), then the next group (28), giving 28,450.</p>
+<p>To read it, name each period with its label except the ones period: “28 thousand, 450.” Add the place words inside the period as usual: “28 thousand, four hundred fifty.”</p>
+<p>Within a four-digit number, the thousands digit is the leftmost. In 7,245: 7 thousands, 2 hundreds, 4 tens, 5 ones. Expanded form: 7,000 + 200 + 40 + 5.</p>
+<p>The same placeholder rules apply. In 5,003 the zeros hold the hundreds and tens places open, keeping the 5 in the thousands place and the 3 in the ones place.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: read 28,450</h2>
+<div class="worked-example"><p>Use the comma as a reading map.</p><div class="example-step"><span class="step-num">1</span><div>Split at the comma: 28 | 450.</div></div><div class="example-step"><span class="step-num">2</span><div>The left period is thousands: 28 thousand = 28,000.</div></div><div class="example-step"><span class="step-num">3</span><div>The right period is ones: 450.</div></div><div class="example-step"><span class="step-num">4</span><div>Combine: 28,000 + 450 = 28,450.</div></div><div class="example-step"><span class="step-num">5</span><div>Say it: “twenty-eight thousand, four hundred fifty.”</div></div></div><p class="example-result">The comma tells you where the thousands label applies. Without it, you would have to count places from the right every time.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/place-value/periods.svg" data-png="../assets/images/place-value/periods.png" alt="The number 28,450 grouped into the thousands period 28 and the ones period 450, with the comma highlighted." loading="lazy">
+              </div>
+              <figcaption>28,450 = 28 thousands + 450 ones. The comma marks the boundary between the periods.</figcaption>
+            </figure>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">In 7,245, which digit is in the thousands place?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That is the hundreds digit. Count the places from the right.">2</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the 7 is the leftmost digit, in the thousands place, worth 7,000.">7</button>
+                  <button class="option-btn" type="button" data-hint="That is the tens digit. The thousands place is the fourth place from the right.">4</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which is another name for 3,400?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 34 hundreds = 3,400. Hundreds can be counted past nine when you rename.">34 hundreds</button>
+                  <button class="option-btn" type="button" data-hint="That is 304, not 3,400. The hundreds digit is 4, not 3.">3 hundreds 4 ones</button>
+                  <button class="option-btn" type="button" data-hint="That is 3,040. The tens digit is 4, so 4 tens, not 40 tens.">30 hundreds 4 tens</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Comma every two digits.</strong> Periods are groups of three. 28,450 is correct; 2,84,50 is not standard in English.</li>
+<li><strong>Dropping a zero in the thousands period.</strong> 28 thousand 45 is 28,045, not 28,45.</li>
+<li><strong>Reading 5,003 as “five hundred three.”</strong> The 5 is in the thousands place: five thousand three.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>Write “twelve thousand, six hundred nine” in standard form.</p><details class="practice-answer"><summary>Show answer</summary><p>12,609. The thousands period is 12; the ones period is 609.</p></details></li><li><p>How many hundreds are in 2,800?</p><details class="practice-answer"><summary>Show answer</summary><p>28 hundreds, because 28 × 100 = 2,800.</p></details></li><li><p>Put a comma in 40560 and read it aloud.</p><details class="practice-answer"><summary>Show answer</summary><p>40,560: “forty thousand, five hundred sixty.”</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Write a number on a strip of paper and cut it into periods.
+                  Label each strip (“thousands,” “ones”) and read the number
+                  together. Physically separating the periods makes the comma
+                  meaningful.
+                </p>
+                <p>
+                  Then reverse the task: give the words and have the child write
+                  the digits, inserting the comma. Expect zero errors in the
+                  middle of a number; check the place-value chart together.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Each period groups three places: hundreds, tens, ones.</li><li>Commas mark period boundaries and make large numbers readable.</li><li>The thousands period is the second group from the right.</li><li>Zeros hold empty places so the other digits keep their values.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-3"><span class="nav-direction">← Previous module</span><span>Tens &amp; ones</span></a>
+<button class="complete-btn" type="button" data-complete="4" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-5"><span class="nav-direction">Next module →</span><span>Number forms</span></a>
+</footer>
+</div>
+</article>
+<article class="lesson-module" id="module-5" data-module="5" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 05 · Number forms</p>
+<h1 class="lesson-title">Three ways to write a number</h1>
+<p class="lesson-subtitle">Standard, expanded, and word form name the same quantity.</p>
+<div class="lesson-meta"><span>8 min read</span><span>17 min with practice</span><span>Ages 6–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Write numbers in standard, expanded, and word form</span></li><li><span class="objective-num">2</span><span>Translate between the three forms</span></li><li><span class="objective-num">3</span><span>Handle zeros correctly in every form</span></li><li><span class="objective-num">4</span><span>Choose the form that makes a task easier</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>A number is an idea; the forms are costumes. 2,407, 2,000 + 400 + 7, and “two thousand four hundred seven” all point to the same quantity. Being fluent in all three lets you move between a price tag, a mental calculation, and a spoken instruction without losing the meaning.</p>
+<p>Each form has a job. Standard form is compact for writing and computing. Expanded form exposes place value and supports mental arithmetic. Word form is how numbers appear in speech, contracts, and checks.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p><strong>Standard form</strong> uses the digits in their places: 2,407. <strong>Expanded form</strong> adds the value of each place: 2,000 + 400 + 0 + 7, usually written 2,000 + 400 + 7. <strong>Word form</strong> writes the number in language: two thousand four hundred seven.</p>
+<p>The forms are connected by place value. Every digit becomes a term in expanded form; every period becomes a phrase in word form.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Converting between forms is a <strong>check</strong>. If expanded form does not add back to the standard number, you have misread a place.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>From standard to expanded: read each digit with its place and add the values. In 3,058: 3,000 + 0 + 50 + 8, or 3,000 + 50 + 8.</p>
+<p>From expanded to standard: line up the terms by place and combine. 4,000 + 200 + 6 = 4,206. The missing tens place is filled by zero.</p>
+<p>From standard to word form: read each period, then add the place label. 3,058 is “three thousand, fifty-eight.” Do not say “and” for whole numbers in American English usage; save “and” for decimals.</p>
+<p>Word form has its own traps. “Four hundred six” is 406, not 46 or 4,006. “Five thousand twenty” is 5,020, with zeros in the hundreds and ones places.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 2,407 in three forms</h2>
+<div class="worked-example"><p>Start from the standard form and translate twice.</p><div class="example-step"><span class="step-num">1</span><div>Place values: 2 thousands, 4 hundreds, 0 tens, 7 ones.</div></div><div class="example-step"><span class="step-num">2</span><div>Expanded form: 2,000 + 400 + 0 + 7 = 2,000 + 400 + 7.</div></div><div class="example-step"><span class="step-num">3</span><div>Word form: two thousand, four hundred seven.</div></div><div class="example-step"><span class="step-num">4</span><div>Check: add the expanded parts. 2,000 + 400 + 7 = 2,407. It matches.</div></div><div class="example-step"><span class="step-num">5</span><div>Ask what the zero is doing: it holds the tens place, keeping the 4 in hundreds and the 7 in ones.</div></div></div><p class="example-result">The zero is not optional in any form. In expanded form it can be omitted from the sum, but its place must still be respected.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/place-value/three-forms.svg" data-png="../assets/images/place-value/three-forms.png" alt="Three cards showing 2,407 in standard form, expanded form with a highlighted zero, and word form." loading="lazy">
+              </div>
+              <figcaption>Standard, expanded, and word form for 2,407. The highlighted zero holds the tens place in every representation.</figcaption>
+            </figure>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which number is 6,000 + 80 + 9?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That is 6,000 + 800 + 9. The 8 is in the hundreds place here.">6,809</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 6 thousands, 0 hundreds, 8 tens, and 9 ones make 6,089.">6,089</button>
+                  <button class="option-btn" type="button" data-hint="That is 600 + 80 + 9. The first term has three zeros, so it is thousands.">689</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which is “five thousand two hundred six” in standard form?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That is five hundred twenty-six. “Thousand” means four places, not three.">526</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 5 thousands, 2 hundreds, 0 tens, and 6 ones make 5,206.">5,206</button>
+                  <button class="option-btn" type="button" data-hint="That is five thousand twenty-six. The word “hundred” adds a 2 in the hundreds place.">5,026</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Writing “four hundred six” as 46.</strong> The word “hundred” promises a hundreds digit: 406.</li>
+<li><strong>Dropping zeros when converting.</strong> 5,020 is not 5,200 and not 520. Say the place names aloud.</li>
+<li><strong>Using “and” inside a whole number.</strong> “Two thousand and seven” is common in speech but ambiguous in writing; standard US usage is “two thousand seven.”</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>Write 8,104 in expanded form and in words.</p><details class="practice-answer"><summary>Show answer</summary><p>8,000 + 100 + 4; “eight thousand, one hundred four.”</p></details></li><li><p>Write 300 + 40 + 2 in standard form.</p><details class="practice-answer"><summary>Show answer</summary><p>342.</p></details></li><li><p>Write “nine thousand ninety” in standard form. How many zeros are in the number?</p><details class="practice-answer"><summary>Show answer</summary><p>9,090. There are two zeros: one in the hundreds place and one in the ones place.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Use three columns on paper: standard, expanded, word. Give one
+                  form and have the child fill the other two. The expanded form is
+                  the bridge; always check it by adding.
+                </p>
+                <p>
+                  Read numbers aloud together, especially numbers with zeros.
+                  Pause at the comma and say the period label. Fluency in reading
+                  prevents most word-form errors.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Standard, expanded, and word form all describe the same quantity.</li><li>Expanded form makes every digit's value visible.</li><li>Zeros must be respected in every form.</li><li>Translating between forms is a built-in check.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-4"><span class="nav-direction">← Previous module</span><span>Big places</span></a>
+<button class="complete-btn" type="button" data-complete="5" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-6"><span class="nav-direction">Next module →</span><span>Comparing</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-6" data-module="6" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 06 · Comparing</p>
+<h1 class="lesson-title">Compare and order by place</h1>
+<p class="lesson-subtitle">Compare from the largest place and let the first difference decide.</p>
+<div class="lesson-meta"><span>9 min read</span><span>18 min with lab</span><span>Ages 6–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Compare whole numbers by place value</span></li><li><span class="objective-num">2</span><span>Use the symbols &lt;, &gt;, and = correctly</span></li><li><span class="objective-num">3</span><span>Order three or more numbers</span></li><li><span class="objective-num">4</span><span>Explain a comparison with place-value language</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Comparing numbers is how we make decisions: which price is lower, which route is shorter, which score is higher. Large numbers make guessing unreliable. Place value gives a method that always works, no matter how long the numbers are.</p>
+<p>It also prepares for subtraction. To know how far apart two numbers are, you first need to know which is greater.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>Compare the <strong>largest place first</strong>. If the digits differ, the number with the greater digit is greater. If they match, move one place right and compare again. The first place where the digits differ decides the whole comparison.</p>
+<p>The symbols are shorthand: <strong>&lt;</strong> means less than, <strong>&gt;</strong> means greater than, and <strong>=</strong> means equal. The open side always faces the greater number.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>More digits usually means a greater number — but only when comparing whole numbers without leading zeros. Place-by-place comparison is the reliable method.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Line the numbers up by their commas and compare period by period. For 3,482 and 3,428: both have 3 thousands, both have 4 hundreds. The tens differ: 8 tens versus 2 tens. So 3,482 is greater.</p>
+<p>Do not compare the ones digit first. 3,428 has 8 ones while 3,482 has 2 ones, but 3,482 is still greater. The tens place outranks the ones place.</p>
+<p>To order numbers, compare pairwise or sort by period. Smallest first is ascending; largest first is descending. Writing them in a column aligned by place makes the order easy to see.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: compare 5,091 and 5,190</h2>
+<div class="worked-example"><p>Align by place and scan from the left.</p><div class="example-step"><span class="step-num">1</span><div>Thousands: both have 5. Move right.</div></div><div class="example-step"><span class="step-num">2</span><div>Hundreds: 0 versus 1. They differ.</div></div><div class="example-step"><span class="step-num">3</span><div>1 hundred is greater than 0 hundreds, so 5,190 is greater.</div></div><div class="example-step"><span class="step-num">4</span><div>Write it: 5,091 &lt; 5,190.</div></div><div class="example-step"><span class="step-num">5</span><div>Sanity check: 5,091 is just over 5,000; 5,190 is nearly 5,200. The order makes sense.</div></div></div><p class="example-result">The ones digit is irrelevant here. The first difference was in the hundreds place, so the decision was made there.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/place-value/comparing-place.svg" data-png="../assets/images/place-value/comparing-place.png" alt="Two numbers aligned by place, 3,482 and 3,428, with the tens digits highlighted to show that 8 tens is greater than 2 tens." loading="lazy">
+              </div>
+              <figcaption>3,482 &gt; 3,428 because the first difference is in the tens place: 8 tens beats 2 tens. The thousands and hundreds are equal.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Interactive lab</p>
+<h2>Try it: compare by place</h2>
+<p class="section-intro">Two four-digit numbers appear. Choose the correct symbol. The feedback tells you the first place where the digits differ.</p>
+<div class="interactive" id="compare-place-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"></path></svg>
+                  Place-value comparison
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Compare the largest place first. Do not let a bigger ones
+                  digit fool you.
+                </p>
+                <div class="compare-lab">
+                  <div class="compare-numbers">
+                    <span class="compare-number" id="compare-a">3,482</span>
+                    <span class="compare-symbol" id="compare-place-symbol" role="img" aria-label="comparison symbol not chosen">?</span>
+                    <span class="compare-number" id="compare-b">3,428</span>
+                  </div>
+                  <div class="compare-options" id="compare-place-options">
+                    <button class="option-btn" type="button" data-compare="&lt;" aria-label="Less than">&lt;</button>
+                    <button class="option-btn" type="button" data-compare="=" aria-label="Equal to">=</button>
+                    <button class="option-btn" type="button" data-compare="&gt;" aria-label="Greater than">&gt;</button>
+                  </div>
+                  <p class="feedback" id="compare-place-feedback" aria-live="polite"></p>
+                  <div class="widget-controls">
+                    <button class="btn-small" id="compare-place-new" type="button">New pair</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which is greater: 5,091 or 5,190?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="Compare the hundreds: 0 versus 1. The thousands are equal.">5,091</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — both have 5 thousands, but 5,190 has 1 hundred while 5,091 has 0 hundreds.">5,190</button>
+                  <button class="option-btn" type="button" data-hint="They are not equal: the digits 0 and 1 differ in the hundreds place.">They are equal</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which comparison is true?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="The hundreds differ: 4 versus 5. 3,450 is greater.">3,405 &gt; 3,450</button>
+                  <button class="option-btn" type="button" data-hint="The thousands and hundreds match; the tens are 0 versus 5, so they are not equal.">3,405 = 3,450</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 0 tens is less than 5 tens, so 3,405 &lt; 3,450.">3,405 &lt; 3,450</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Comparing the ones digit first.</strong> The largest place decides. Start at the left.</li>
+<li><strong>Confusing the symbol direction.</strong> The open side faces the greater number: 8 &gt; 3, 3 &lt; 8.</li>
+<li><strong>Judging by digit count alone with leading zeros.</strong> 045 is 45. Normalize the number before comparing lengths.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>Order from least to greatest: 4,098; 4,908; 4,890.</p><details class="practice-answer"><summary>Show answer</summary><p>4,098 &lt; 4,890 &lt; 4,908. Compare hundreds: 0, 8, 9.</p></details></li><li><p>Fill in the symbol: 7,020 ___ 7,002.</p><details class="practice-answer"><summary>Show answer</summary><p>7,020 &gt; 7,002. The tens are 2 versus 0.</p></details></li><li><p>Two numbers have the same thousands, hundreds, and ones digits but different tens. How do you decide?</p><details class="practice-answer"><summary>Show answer</summary><p>Compare the tens digits. The greater tens digit makes the greater number.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Have the child write both numbers on a place-value mat, one
+                  digit per column. Then point to columns from the left and ask
+                  “same or different?” Stop at the first difference.
+                </p>
+                <p>
+                  Avoid the alligator mnemonic as the only explanation. It
+                  remembers the symbol but not the reasoning. Pair it with the
+                  place-value comparison.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Compare from the largest place to the smallest.</li><li>The first place that differs decides the comparison.</li><li>The open side of the symbol faces the greater number.</li><li>Ordering is repeated comparison.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-5"><span class="nav-direction">← Previous module</span><span>Number forms</span></a>
+<button class="complete-btn" type="button" data-complete="6" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-7"><span class="nav-direction">Next module →</span><span>Regrouping</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-7" data-module="7" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 07 · Regrouping</p>
+<h1 class="lesson-title">Regroup, rename, reuse</h1>
+<p class="lesson-subtitle">Rename 2,305 as 23 hundreds + 5 ones without changing its value.</p>
+<div class="lesson-meta"><span>9 min read</span><span>19 min with practice</span><span>Ages 7–12</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Rename a number in more than one way</span></li><li><span class="objective-num">2</span><span>Explain why regrouping preserves value</span></li><li><span class="objective-num">3</span><span>Connect regrouping to addition and subtraction</span></li><li><span class="objective-num">4</span><span>Use equivalent expressions to check work</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Regrouping is the engine of the standard algorithms. When addition gives you 13 ones, you write 3 and carry 1 ten. When subtraction needs more ones, you borrow a ten and trade it for ten ones. Both moves are the same idea: rename a number without changing its value.</p>
+<p>Flexible renaming also builds mental math. 2,305 can be 23 hundreds + 5 ones, or 230 tens + 5 ones. Choosing the convenient name makes a hard calculation easy.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>A number has one value but many names. <strong>Regrouping</strong> trades one unit for ten of the next smaller unit, or ten of a smaller unit for one larger unit. The total is invariant.</p>
+<p>This is why the equals sign matters. 2,305 = 2,000 + 300 + 5 = 23 hundreds + 5 ones = 230 tens + 5 ones. Each expression is a different name for the same quantity.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Regrouping changes the <strong>units</strong>, not the <strong>total</strong>. Always check by converting back to standard form.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>To rename in a larger unit, combine places. 2 thousands + 3 hundreds = 23 hundreds, because each thousand is 10 hundreds. Add the leftover ones: 23 hundreds + 5 ones.</p>
+<p>To rename in a smaller unit, break a larger unit apart. 2 thousands = 20 hundreds, so 2,305 = 20 hundreds + 3 hundreds + 5 ones = 23 hundreds + 5 ones. Similarly, 23 hundreds = 230 tens.</p>
+<p>In subtraction, borrowing is renaming: 52 − 27. Trade 1 ten for 10 ones: 4 tens and 12 ones. Then subtract 2 tens and 7 ones to get 2 tens and 5 ones = 25.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: rename 2,305</h2>
+<div class="worked-example"><p>Find three equivalent names and check each one.</p><div class="example-step"><span class="step-num">1</span><div>Standard: 2,305 = 2,000 + 300 + 0 + 5.</div></div><div class="example-step"><span class="step-num">2</span><div>Hundreds: 2,000 is 20 hundreds, plus 3 hundreds is 23 hundreds. So 2,305 = 23 hundreds + 5 ones.</div></div><div class="example-step"><span class="step-num">3</span><div>Tens: 23 hundreds is 230 tens. So 2,305 = 230 tens + 5 ones.</div></div><div class="example-step"><span class="step-num">4</span><div>Check the hundreds name: 23 × 100 + 5 = 2,300 + 5 = 2,305.</div></div><div class="example-step"><span class="step-num">5</span><div>Check the tens name: 230 × 10 + 5 = 2,300 + 5 = 2,305.</div></div></div><p class="example-result">Every name converts back to 2,305. That is the test of a valid regrouping.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/place-value/regrouping.svg" data-png="../assets/images/place-value/regrouping.png" alt="2,305 shown with base-ten blocks and three equivalent expressions: 2 thousands + 3 hundreds + 5 ones, 23 hundreds + 5 ones, and 230 tens + 5 ones." loading="lazy">
+              </div>
+              <figcaption>2,305 can wear several outfits. The zero in the tens place does not block renaming; it just marks an empty place in standard form.</figcaption>
+            </figure>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which is another name for 4,020?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 40 hundreds is 4,000, plus 20 ones is 4,020.">40 hundreds + 20 ones</button>
+                  <button class="option-btn" type="button" data-hint="That is 400 + 20 = 420. You need 40 hundreds, not 4.">4 hundreds + 20 ones</button>
+                  <button class="option-btn" type="button" data-hint="That is 4,000 + 2 = 4,002. The 20 ones were split incorrectly.">40 hundreds + 2 ones</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">3,000 + 20 + 5 is the same as which number?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That is 3,000 + 200 + 5. The 2 is in the hundreds place here.">3,205</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 3 thousands, 0 hundreds, 2 tens, and 5 ones make 3,025.">3,025</button>
+                  <button class="option-btn" type="button" data-hint="That is 3,000 + 20 + 50. The last term is 5 ones, not 5 tens.">3,070</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Regrouping into the wrong unit.</strong> Ten ones make a ten, not a hundred. Count the zeros in the unit.</li>
+<li><strong>Losing the leftover.</strong> When renaming, keep the remaining ones or tens in the expression.</li>
+<li><strong>Assuming the zero blocks renaming.</strong> 2,305 still has 23 hundreds, even though the tens digit is zero.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>Rename 3,406 as hundreds + ones.</p><details class="practice-answer"><summary>Show answer</summary><p>34 hundreds + 6 ones, since 3,400 = 34 × 100.</p></details></li><li><p>Use regrouping to compute 62 − 38. Show the trade.</p><details class="practice-answer"><summary>Show answer</summary><p>62 = 5 tens + 12 ones. Subtract 3 tens and 8 ones: 2 tens + 4 ones = 24.</p></details></li><li><p>Is 5,070 = 50 hundreds + 70 ones? Check by converting.</p><details class="practice-answer"><summary>Show answer</summary><p>50 × 100 = 5,000 and 70 ones = 70, so the total is 5,070. Yes, the name is valid.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Use the phrase “same value, different name.” Have the child
+                  prove equivalence by converting every name back to standard
+                  form. This turns regrouping from a trick into reasoning.
+                </p>
+                <p>
+                  When teaching borrowing, connect it explicitly to the earlier
+                  bundling work: one ten becomes ten ones, exactly as ten ones
+                  became one ten.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>A number can be renamed in many equivalent ways.</li><li>Regrouping trades units without changing the total.</li><li>Carrying and borrowing are regrouping in the algorithms.</li><li>Converting back to standard form checks a rename.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-6"><span class="nav-direction">← Previous module</span><span>Comparing</span></a>
+<button class="complete-btn" type="button" data-complete="7" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-8"><span class="nav-direction">Next module →</span><span>Real world</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-8" data-module="8" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 08 · Real world</p>
+<h1 class="lesson-title">Place value at work</h1>
+<p class="lesson-subtitle">Use place value to read populations, distances, prices, and data.</p>
+<div class="lesson-meta"><span>8 min read</span><span>18 min with practice</span><span>Ages 6–12</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Read large numbers in real contexts</span></li><li><span class="objective-num">2</span><span>Interpret a digit in the units of the situation</span></li><li><span class="objective-num">3</span><span>Check whether a number is reasonable</span></li><li><span class="objective-num">4</span><span>Avoid misreading zeros and commas</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Place value is not just a school topic. A price of $2,407 is very different from $240. A trail of 3,075 metres is about three kilometres, not thirty. A population of 28,450 is a town; 2,845,000 is a city.</p>
+<p>The digits are the same kind of symbols everywhere. The <strong>unit</strong> tells you what they count: people, metres, dollars, seconds, bytes. Reading the place correctly is how you avoid being off by a factor of ten.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>A digit's value is <strong>digit × place value</strong>, and the place value carries the unit. In 28,450 people, the 2 is in the ten-thousands place, so it means 20,000 people. In $2,407, the 2 means 2,000 dollars.</p>
+<p>Context also gives a reasonableness check. If a calculator says a bicycle costs $24,070, place value tells you to pause: the 0 in the hundreds place and the 7 in the tens place mean the price is twenty-four thousand dollars. That is probably a decimal or comma error.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Read the number, then read the unit. A digit without its place and unit is just a shape.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>When you meet a big number in a text, do three things. First, group it by commas. Second, name each period. Third, attach the unit and imagine the size.</p>
+<p>For 28,450 people: 28 thousand, 450. That is about 28,000 people, a small town. For 3,075 metres: 3 thousand, 75. That is about 3 kilometres, a long walk. For $2,407: 2 thousand, 407 dollars. That is a used car or a big purchase, not a coffee.</p>
+<p>Zeros deserve special care. 3,075 has a zero in the hundreds place, so there are no hundreds. 3,750 has a 7 in the hundreds place. The two numbers differ by 675 even though they use the same digits.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: read a data table</h2>
+<div class="worked-example"><p>A community centre records attendance for four events: 1,240; 980; 2,006; and 1,204.</p><div class="example-step"><span class="step-num">1</span><div>Group and name each: 1,240 is one thousand, two hundred forty; 980 is nine hundred eighty; 2,006 is two thousand six; 1,204 is one thousand, two hundred four.</div></div><div class="example-step"><span class="step-num">2</span><div>Order them by place: 980 &lt; 1,204 &lt; 1,240 &lt; 2,006.</div></div><div class="example-step"><span class="step-num">3</span><div>Notice that 2,006 is greater than 1,240 even though its middle digits are zeros. The thousands digit decides.</div></div><div class="example-step"><span class="step-num">4</span><div>Total attendance: 980 + 1,204 + 1,240 + 2,006. Regroup the ones and tens as needed.</div></div><div class="example-step"><span class="step-num">5</span><div>Check reasonableness: four events of about 1,000–2,000 people should total about 5,000. The exact sum is 5,430.</div></div></div><p class="example-result">Place value turns a list of digits into quantities you can compare, add, and sanity-check.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/place-value/real-world-place.svg" data-png="../assets/images/place-value/real-world-place.png" alt="Three real-world examples showing 28,450 people, 3,075 metres, and $2,407, with the leading digit and its unit value highlighted." loading="lazy">
+              </div>
+              <figcaption>The position tells you the size of the unit. 28,450 people, 3,075 metres, and $2,407 all use the same place-value structure.</figcaption>
+            </figure>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">A town has 28,450 people. What does the 2 mean?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That is the digit's face value. In the ten-thousands place it means much more.">2 people</button>
+                  <button class="option-btn" type="button" data-hint="That would be the 2 in the hundreds place. Count the places from the right.">200 people</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the 2 is in the ten-thousands place, so it means 20,000 people.">20,000 people</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">A trail is 3,075 metres long. What is the 7 worth?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="The 7 is in the tens place. Check the order: thousands, hundreds, tens, ones.">7 metres</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the 7 is in the tens place, so it means 70 metres.">70 metres</button>
+                  <button class="option-btn" type="button" data-hint="That would be the 7 in the hundreds place. Here the hundreds place is 0.">700 metres</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Dropping a zero when copying.</strong> $2,407 becomes $247. Copy in periods and check the comma.</li>
+<li><strong>Ignoring the unit.</strong> 3,075 seconds and 3,075 metres are the same digits with very different meanings.</li>
+<li><strong>Trusting a calculator without a reasonableness check.</strong> Estimate the size first, then compare.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>A stadium has 48,215 seats. What is the 8 worth? What is the 2 worth?</p><details class="practice-answer"><summary>Show answer</summary><p>The 8 is in the thousands place: 8,000 seats. The 2 is in the hundreds place: 200 seats.</p></details></li><li><p>A price is $1,059. Is it closer to $1,000 or $2,000?</p><details class="practice-answer"><summary>Show answer</summary><p>$1,000. The thousands digit is 1 and the remaining 59 is small compared with another thousand.</p></details></li><li><p>A file is 2,040 megabytes. Write it in words and expanded form.</p><details class="practice-answer"><summary>Show answer</summary><p>Two thousand forty megabytes; 2,000 + 40.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Collect real numbers from labels, receipts, and signs. Ask
+                  “what unit is this counting?” and “which digit matters most?”
+                  Context makes place value concrete.
+                </p>
+                <p>
+                  Deliberately introduce a misread number and ask the child to
+                  spot the error. Comparing $2,407 with $247 builds both place
+                  value and skepticism about copied digits.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Place value carries the unit of the situation.</li><li>Commas and zeros protect the meaning of large numbers.</li><li>Estimate first, then check the exact number.</li><li>The same digits can describe very different quantities.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-7"><span class="nav-direction">← Previous module</span><span>Regrouping</span></a>
+<button class="complete-btn" type="button" data-complete="8" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#final-challenge"><span class="nav-direction">Final challenge →</span><span>Show what you know</span></a>
+</footer>
+</div>
+</article>
+<section class="final-card final-view" id="final-challenge" data-view hidden aria-labelledby="final-title" data-success="Place value pro! You can read, write, compare, and regroup whole numbers with confidence.">
+          <p class="section-kicker">Put it all together</p>
+          <h2 id="final-title">Final challenge</h2>
+          <p>
+            Six questions that mix the whole course: digits and places, bundling,
+            number forms, comparing, regrouping, and real-world magnitude.
+            Answer one at a time; every answer comes with an explanation.
+          </p>
+
+          <div class="final-score" aria-live="polite">
+            <strong id="final-score">0 / 6</strong>
+            <span>correct</span>
+            <span class="final-message" id="final-message">
+              Work through the questions — the explanations are part of the
+              learning.
+            </span>
+          </div>
+
+          <div class="check final-quiz" id="final-quiz">
+            <div class="quiz-item">
+              <p class="check-question">
+                Which digit is in the hundreds place in 5,406?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="The 5 is the leftmost digit. Count the places from the right: ones, tens, hundreds, thousands.">5</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 5,406 has 4 hundreds. The places are 5 thousands, 4 hundreds, 0 tens, 6 ones.">4</button>
+                <button class="option-btn" type="button" data-hint="The 0 is in the tens place. The hundreds place is one column to its left.">0</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                What is 3,000 + 500 + 20 + 7 in standard form?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 3 thousands, 5 hundreds, 2 tens, and 7 ones make 3,527.">3,527</button>
+                <button class="option-btn" type="button" data-hint="That is 3,000 + 500 + 70 + 2. The tens and ones are swapped.">3,572</button>
+                <button class="option-btn" type="button" data-hint="That is 3,000 + 200 + 50 + 7. Check which term is hundreds.">3,257</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                Which number is greater: 4,098 or 4,908?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="The thousands are equal, but compare the hundreds: 0 versus 9.">4,098</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — both have 4 thousands, but 4,908 has 9 hundreds while 4,098 has 0 hundreds.">4,908</button>
+                <button class="option-btn" type="button" data-hint="The digits differ in the hundreds place, so they are not equal.">They are equal</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                Which is 2,040 in expanded form?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="That is 2,400. The 4 is in the tens place in 2,040, not the hundreds.">2,000 + 400</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 2,040 is 2 thousands, 0 hundreds, 4 tens, and 0 ones: 2,000 + 40.">2,000 + 40</button>
+                <button class="option-btn" type="button" data-hint="That is 2,004. The 4 is in the ones place there.">2,000 + 4</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                Which number has 6 ten-thousands, 0 thousands, 2 hundreds, 5
+                tens, and 3 ones?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="That is 6 thousands, 2 hundreds, 5 tens, 3 ones. Ten-thousands need five digits.">6,253</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 60,253 has 6 in the ten-thousands place, 0 thousands, 2 hundreds, 5 tens, and 3 ones.">60,253</button>
+                <button class="option-btn" type="button" data-hint="That is 62 thousands and 53 ones. The 2 belongs in the hundreds place.">62,053</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                A stadium has 48,215 seats. What is the 8 worth?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="That is the digit's face value. Its place makes it worth much more.">8</button>
+                <button class="option-btn" type="button" data-hint="That would be the 8 in the hundreds place. Count the places from the right.">800</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the 8 is in the thousands place, so it means 8,000 seats.">8,000</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="widget-controls">
+            <button class="btn-small" id="final-reset" type="button">
+              Reset challenge
+            </button>
+            <a class="btn-small" href="#module-1">Review the modules</a>
+          </div>
+        </section>
+        </div>
+      </div>
+    </div>
+
+<section class="reference-view" id="reference" data-view hidden>
+<div class="container reference-container">
+<header class="reference-header">
+<p class="section-kicker">Reference</p>
+<h1 tabindex="-1">Glossary &amp; research</h1>
+<p>The vocabulary of place value, plus the research and teaching sources behind this course. Use the glossary when a term needs a precise definition; use the research list when you want to read further.</p>
+</header>
+<section class="glossary" id="glossary" aria-labelledby="glossary-title">
+          <p class="section-kicker">Language of place value</p>
+          <h2 class="section-title" id="glossary-title">Glossary</h2>
+          <dl class="glossary-grid">
+            <div class="glossary-item">
+              <dt>Digit</dt>
+              <dd>One of the ten symbols 0–9 used to write numbers.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Place</dt>
+              <dd>The position of a digit in a number: ones, tens, hundreds, thousands, and so on.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Place value</dt>
+              <dd>The value a digit has because of its position: 10 times the place to its right.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Base-ten</dt>
+              <dd>A number system that bundles by ten: ten ones make a ten, ten tens make a hundred.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Standard form</dt>
+              <dd>The compact way to write a number with digits, such as 2,407.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Expanded form</dt>
+              <dd>A sum showing the value of each place, such as 2,000 + 400 + 7.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Word form</dt>
+              <dd>A number written in language, such as two thousand four hundred seven.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Period</dt>
+              <dd>A group of three places separated by commas: ones, thousands, millions, and so on.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Placeholder</dt>
+              <dd>A zero that holds an empty place so the other digits keep their positions.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Bundling</dt>
+              <dd>Grouping ten of one unit into one of the next larger unit.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Regrouping</dt>
+              <dd>Trading units without changing the total value, as in carrying or borrowing.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Renaming</dt>
+              <dd>Writing the same number with a different combination of units, such as 23 hundreds + 5 ones for 2,305.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Unitizing</dt>
+              <dd>Treating a group, such as a bundle of ten, as one countable unit.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Magnitude</dt>
+              <dd>The size of a number — roughly how many, and of what unit.</dd>
+            </div>
+          </dl>
+        </section>
+<section class="references" id="references" aria-labelledby="references-title">
+          <p class="section-kicker">Where these ideas come from</p>
+          <h2 class="section-title" id="references-title">Research notes</h2>
+          <p class="course-intro-note">
+            The course sequence follows established research on how children
+            build place-value understanding. These sources informed the modules,
+            the visual models, and the teaching notes.
+          </p>
+          <ol>
+            <li>
+              Fuson, K. C. (1990). Conceptual structures for multiunit numbers:
+              Implications for learning and teaching multidigit addition and
+              subtraction. <em>Cognition and Instruction, 7</em>(4), 343–403. —
+              Base-ten and place-value development.
+            </li>
+            <li>
+              Ross, S. H. (1989). Parts, wholes, and place value: A developmental
+              view. <em>Arithmetic Teacher, 36</em>(6), 47–51. — A stage model of
+              place-value learning.
+            </li>
+            <li>
+              Clements, D. H., &amp; Sarama, J. (2014).
+              <em>Learning and Teaching Early Math: The Learning Trajectories
+              Approach</em> (2nd ed.). Routledge. — Early number and place-value
+              trajectories.
+            </li>
+            <li>
+              Van de Walle, J. A. (2007).
+              <em>Elementary and Middle School Mathematics: Teaching
+              Developmentally</em> (6th ed.). Pearson. — Bundled materials and
+              written algorithms.
+            </li>
+            <li>
+              National Council of Teachers of Mathematics (2000).
+              <em>Principles and Standards for School Mathematics.</em> NCTM. —
+              Number and operation standards.
+            </li>
+            <li>
+              National Research Council (2001).
+              <em>Adding It Up: Helping Children Learn Mathematics.</em> National
+              Academy Press. — Mathematical proficiency and number sense.
+            </li>
+          </ol>
+        </section>
+</div>
+</section>
+  </main>
+
+  <footer class="course-footer">
+    <div class="container course-footer-inner">
+      <p>MathCourse · Place Value · © <span id="year">2026</span></p>
+      <div class="footer-links">
+        <a href="../index.html#foundations">Back to the catalog</a>
+        <a href="#overview">Course map</a>
+        <a href="#reference">Glossary</a>
+        <a href="#reference">Research</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top" hidden>↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="../course.js"></script>
+  <script src="../place-value.js"></script>
+</body>
+</html>

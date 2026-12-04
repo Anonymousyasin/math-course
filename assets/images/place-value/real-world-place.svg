@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1376 768" width="1376" height="768" role="img" aria-labelledby="title desc">
+  <title id="title">Place value in population, distance, and price</title>
+  <desc id="desc">Three real-world examples show 28,450 people, 3,075 metres, and $2,407, with the leading digit and its unit value highlighted.</desc>
+  <defs>
+    <radialGradient id="bg" cx="38%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="58%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#eee9dd"/>
+    </radialGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffefb"/>
+      <stop offset="100%" stop-color="#f7f2e7"/>
+    </linearGradient>
+    <linearGradient id="greenPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f8b62"/>
+      <stop offset="100%" stop-color="#0b7a55"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#191814" flood-opacity="0.14"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-20%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#191814" flood-opacity="0.12"/>
+    </filter>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#191814" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1376" height="768" fill="url(#bg)"/>
+  <rect width="1376" height="768" fill="url(#dots)"/>
+  <text x="90" y="92" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#0B7A55" text-anchor="start" letter-spacing="2.4">PLACE VALUE AT WORK</text><text x="90" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#191814" text-anchor="start">The position tells you the size of the unit.</text><rect x="90" y="210" width="380" height="390" rx="22" fill="#FFFDF8" stroke="#E6E2D8" stroke-width="1.5" filter="url(#shadow)"/><rect x="90" y="210" width="380" height="12" rx="6" fill="#0B7A55"/><text x="118" y="258" font-family="Verdana, Geneva, sans-serif" font-size="16" font-weight="700" fill="#0B7A55" text-anchor="start" letter-spacing="1.4">POPULATION</text><text x="118" y="360" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#191814" text-anchor="start">28,450</text><text x="118" y="400" font-family="Verdana, Geneva, sans-serif" font-size="19" font-weight="400" fill="#6B675E" text-anchor="start">people</text><rect x="118" y="442" width="324" height="1" fill="#E6E2D8"/><text x="118" y="486" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="400" fill="#6B675E" text-anchor="start">The first digit is worth</text><text x="118" y="532" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" fill="#0B7A55" text-anchor="start">2 ten-thousands</text><text x="118" y="566" font-family="Verdana, Geneva, sans-serif" font-size="15" font-weight="400" fill="#6B675E" text-anchor="start">Position gives the digit its scale.</text><rect x="498" y="210" width="380" height="390" rx="22" fill="#FFFDF8" stroke="#E6E2D8" stroke-width="1.5" filter="url(#shadow)"/><rect x="498" y="210" width="380" height="12" rx="6" fill="#3056D3"/><text x="526" y="258" font-family="Verdana, Geneva, sans-serif" font-size="16" font-weight="700" fill="#3056D3" text-anchor="start" letter-spacing="1.4">DISTANCE</text><text x="526" y="360" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#191814" text-anchor="start">3,075</text><text x="526" y="400" font-family="Verdana, Geneva, sans-serif" font-size="19" font-weight="400" fill="#6B675E" text-anchor="start">metres</text><rect x="526" y="442" width="324" height="1" fill="#E6E2D8"/><text x="526" y="486" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="400" fill="#6B675E" text-anchor="start">The first digit is worth</text><text x="526" y="532" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" fill="#3056D3" text-anchor="start">3 thousands</text><text x="526" y="566" font-family="Verdana, Geneva, sans-serif" font-size="15" font-weight="400" fill="#6B675E" text-anchor="start">Position gives the digit its scale.</text><rect x="906" y="210" width="380" height="390" rx="22" fill="#FFFDF8" stroke="#E6E2D8" stroke-width="1.5" filter="url(#shadow)"/><rect x="906" y="210" width="380" height="12" rx="6" fill="#F2A93B"/><text x="934" y="258" font-family="Verdana, Geneva, sans-serif" font-size="16" font-weight="700" fill="#F2A93B" text-anchor="start" letter-spacing="1.4">PRICE</text><text x="934" y="360" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#191814" text-anchor="start">$2,407</text><text x="934" y="400" font-family="Verdana, Geneva, sans-serif" font-size="19" font-weight="400" fill="#6B675E" text-anchor="start">dollars</text><rect x="934" y="442" width="324" height="1" fill="#E6E2D8"/><text x="934" y="486" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="400" fill="#6B675E" text-anchor="start">The first digit is worth</text><text x="934" y="532" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" fill="#F2A93B" text-anchor="start">2 thousands</text><text x="934" y="566" font-family="Verdana, Geneva, sans-serif" font-size="15" font-weight="400" fill="#6B675E" text-anchor="start">Position gives the digit its scale.</text><rect x="90" y="640" width="1196" height="66" rx="14" fill="url(#greenPanel)" stroke="none" stroke-width="1.5"/><text x="688" y="682" font-family="Verdana, Geneva, sans-serif" font-size="23" font-weight="700" fill="#FFFDF8" text-anchor="middle">A digit is not just a symbol. It is a quantity of a particular unit.</text>
+</svg>

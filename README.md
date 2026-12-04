@@ -4,9 +4,10 @@ A comprehensive, searchable catalog of **486 mathematics subjects** — from ear
 arithmetic to research-level mathematics. Built with plain HTML, CSS, and
 JavaScript, with no build step and no dependencies.
 
-The first full course, **Counting & Number Sense**, is live: a reading-first,
-one-module-at-a-time course with worked examples, labs, checks, teaching notes,
-saved progress, and a final challenge.
+The first two full courses are live: **Counting & Number Sense** and
+**Place Value**. Both are reading-first, one-module-at-a-time courses with
+worked examples, labs, checks, teaching notes, saved progress, and a final
+challenge.
 
 **Live site:** https://mathcourseapp.vercel.app  
 **Source:** https://github.com/Anonymousyasin/math-course  
@@ -61,16 +62,18 @@ arithmetic connects upward to algebra, analysis, topology, and modern research.
 - ⚡ **Zero dependencies** — static HTML, CSS, and vanilla JS
 - 🧭 **Accessible** — semantic sections, keyboard focus states, ARIA labels,
   reduced-motion support
-- 🎓 **First full course** — Counting & Number Sense: a single-module reader
-  with 9 deeply taught modules, 8 interactive labs, 19 check questions, worked
-  examples, practice with answers, teaching notes, a 6-question final
-  challenge, glossary, research notes, and browser-saved progress
+- 🎓 **Two full courses** — Counting & Number Sense (9 modules, 8 labs,
+  19 check questions) and Place Value (8 modules, 3 labs, 16 check questions),
+  each with worked examples, practice with answers, teaching notes, a
+  6-question final challenge, glossary, research notes, and browser-saved
+  progress
 - 🗺️ **Guided navigation** — course map, deep links (`#module-3`), previous and
   next controls, and a resume button that opens the first unfinished module
 
-The Counting & Number Sense card opens the course. Other subject cards are
-placeholders for now: clicking one shows a “coming soon” notice. The catalog is
-the foundation for the remaining course pages, lessons, and exercises.
+The Counting & Number Sense and Place Value cards open their courses. Other
+subject cards are placeholders for now: clicking one shows a “coming soon”
+notice. The catalog is the foundation for the remaining course pages, lessons,
+and exercises.
 
 ### Counting & Number Sense course
 
@@ -93,13 +96,34 @@ time; deep links such as `#module-4` open that module directly.
 Progress is stored under `mathcourse-counting-progress-v1` in `localStorage`.
 The course reuses the catalog’s `mathcourse-theme` preference.
 
+### Place Value course
+
+Open the card on the catalog, or go directly to `courses/place-value.html`.
+Like the Counting course, it shows one module at a time and supports deep links
+such as `#module-5`.
+
+| Module | Interactive |
+| --- | --- |
+| 01 · Every digit has a job | Digit explorer: place and value |
+| 02 · Bundle ten | Base-ten builder with regrouping |
+| 03 · Tens and ones | Hands-on grouping practice |
+| 04 · Hundreds and thousands | Periods and comma reading |
+| 05 · Three ways to write a number | Standard, expanded, word form |
+| 06 · Compare and order by place | Place-value comparison lab |
+| 07 · Regroup, rename, reuse | Equivalent-name practice |
+| 08 · Place value at work | Real-world data reasoning |
+
+Progress is stored under `mathcourse-place-value-progress-v1`. The two courses
+keep separate progress records.
+
 ### Course illustrations
 
-The course ships with ten custom SVG illustrations in
-`assets/images/counting/`. Each `<img>` displays its SVG immediately and probes
-for a matching PNG, so AI-generated replacements can be dropped in without code
-changes or a broken-image flash. Detailed, palette-matched prompts for all ten
-images are in [`IMAGE-PROMPTS.md`](IMAGE-PROMPTS.md).
+The Counting course ships with ten custom SVG illustrations in
+`assets/images/counting/`, and the Place Value course with nine in
+`assets/images/place-value/`. Each `<img>` displays its SVG immediately and
+probes for a matching PNG, so AI-generated replacements can be dropped in
+without code changes or a broken-image flash. Detailed, palette-matched prompts
+for the Counting images are in [`IMAGE-PROMPTS.md`](IMAGE-PROMPTS.md).
 
 ---
 
@@ -141,13 +165,17 @@ math-course/
 ├── data.js             # The full subject catalog (levels → subjects → strands)
 ├── app.js              # Rendering, search/filtering, theme, interactions
 ├── courses/
-│   └── counting-and-number-sense.html
+│   ├── counting-and-number-sense.html
+│   └── place-value.html
 ├── course.css          # Course components: labs, quizzes, controls
 ├── course-reader.css   # Reading edition: single-module layout and typography
 ├── course.js           # Router, progress, labs, quiz engine, image fallback
+├── place-value.css     # Place Value charts, digit explorer, comparison lab
+├── place-value.js      # Place Value labs
 ├── assets/
 │   └── images/
-│       └── counting/   # 10 SVG illustrations (+ generated PNG replacements)
+│       ├── counting/   # 10 SVG illustrations (+ generated PNG replacements)
+│       └── place-value/ # 9 SVG illustrations (+ generated PNG replacements)
 ├── IMAGE-PROMPTS.md    # Brand-consistent prompts for all course images
 └── README.md
 ```
@@ -167,6 +195,7 @@ Counts, filters, and the catalog totals update automatically.
 ## Roadmap
 
 - [x] First complete course page: Counting & Number Sense
+- [x] Second complete course page: Place Value
 - [x] Interactive labs, module checks, and saved progress
 - [ ] Course pages for the remaining 485 subjects
 - [ ] Learning paths across levels

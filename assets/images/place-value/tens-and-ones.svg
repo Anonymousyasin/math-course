@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1376 768" width="1376" height="768" role="img" aria-labelledby="title desc">
+  <title id="title">47 as four tens and seven ones</title>
+  <desc id="desc">Four ten-rods and seven one-cubes, with a place-value chart showing 4 in the tens place and 7 in the ones place.</desc>
+  <defs>
+    <radialGradient id="bg" cx="38%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="58%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#eee9dd"/>
+    </radialGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffefb"/>
+      <stop offset="100%" stop-color="#f7f2e7"/>
+    </linearGradient>
+    <linearGradient id="greenPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f8b62"/>
+      <stop offset="100%" stop-color="#0b7a55"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#191814" flood-opacity="0.14"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-20%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#191814" flood-opacity="0.12"/>
+    </filter>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#191814" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1376" height="768" fill="url(#bg)"/>
+  <rect width="1376" height="768" fill="url(#dots)"/>
+  <text x="90" y="92" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#0B7A55" text-anchor="start" letter-spacing="2.4">TENS AND ONES</text><text x="90" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#191814" text-anchor="start">47 is four tens and seven ones.</text><rect x="90" y="200" width="760" height="470" rx="24" fill="#FFFDF8" stroke="#E6E2D8" stroke-width="1.5" filter="url(#shadow)"/><g>
+    <rect x="140" y="280" width="40" height="180" rx="4" fill="#7C5CE0"/>
+    <rect x="140" y="280" width="40" height="180" rx="4" fill="none" stroke="#5B3FC0" stroke-opacity="0.35"/>
+    <path d="M140 280 l5 -5 h40 l-5 5 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M180 280 l5 -5 v180 l-5 5 z" fill="#5B3FC0" opacity="0.25"/>
+    <line x1="141" y1="298" x2="179" y2="298" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="141" y1="316" x2="179" y2="316" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="141" y1="334" x2="179" y2="334" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="141" y1="352" x2="179" y2="352" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="141" y1="370" x2="179" y2="370" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="141" y1="388" x2="179" y2="388" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="141" y1="406" x2="179" y2="406" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="141" y1="424" x2="179" y2="424" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="141" y1="442" x2="179" y2="442" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/>
+  </g><g>
+    <rect x="198" y="280" width="40" height="180" rx="4" fill="#7C5CE0"/>
+    <rect x="198" y="280" width="40" height="180" rx="4" fill="none" stroke="#5B3FC0" stroke-opacity="0.35"/>
+    <path d="M198 280 l5 -5 h40 l-5 5 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M238 280 l5 -5 v180 l-5 5 z" fill="#5B3FC0" opacity="0.25"/>
+    <line x1="199" y1="298" x2="237" y2="298" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="199" y1="316" x2="237" y2="316" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="199" y1="334" x2="237" y2="334" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="199" y1="352" x2="237" y2="352" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="199" y1="370" x2="237" y2="370" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="199" y1="388" x2="237" y2="388" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="199" y1="406" x2="237" y2="406" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="199" y1="424" x2="237" y2="424" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="199" y1="442" x2="237" y2="442" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/>
+  </g><g>
+    <rect x="256" y="280" width="40" height="180" rx="4" fill="#7C5CE0"/>
+    <rect x="256" y="280" width="40" height="180" rx="4" fill="none" stroke="#5B3FC0" stroke-opacity="0.35"/>
+    <path d="M256 280 l5 -5 h40 l-5 5 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M296 280 l5 -5 v180 l-5 5 z" fill="#5B3FC0" opacity="0.25"/>
+    <line x1="257" y1="298" x2="295" y2="298" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="257" y1="316" x2="295" y2="316" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="257" y1="334" x2="295" y2="334" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="257" y1="352" x2="295" y2="352" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="257" y1="370" x2="295" y2="370" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="257" y1="388" x2="295" y2="388" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="257" y1="406" x2="295" y2="406" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="257" y1="424" x2="295" y2="424" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="257" y1="442" x2="295" y2="442" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/>
+  </g><g>
+    <rect x="314" y="280" width="40" height="180" rx="4" fill="#7C5CE0"/>
+    <rect x="314" y="280" width="40" height="180" rx="4" fill="none" stroke="#5B3FC0" stroke-opacity="0.35"/>
+    <path d="M314 280 l5 -5 h40 l-5 5 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M354 280 l5 -5 v180 l-5 5 z" fill="#5B3FC0" opacity="0.25"/>
+    <line x1="315" y1="298" x2="353" y2="298" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="315" y1="316" x2="353" y2="316" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="315" y1="334" x2="353" y2="334" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="315" y1="352" x2="353" y2="352" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="315" y1="370" x2="353" y2="370" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="315" y1="388" x2="353" y2="388" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="315" y1="406" x2="353" y2="406" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="315" y1="424" x2="353" y2="424" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="315" y1="442" x2="353" y2="442" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/>
+  </g><text x="260" y="520" font-family="Verdana, Geneva, sans-serif" font-size="22" font-weight="700" fill="#5B3FC0" text-anchor="middle">4 tens = 40</text><g>
+    <rect x="440" y="330" width="44" height="44" rx="5.279999999999999" fill="#F2A93B"/>
+    <rect x="440" y="330" width="44" height="44" rx="5.279999999999999" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M440 330 l7 -7 h44 l-7 7 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M484 330 l7 -7 v44 l-7 7 z" fill="#C77A1E" opacity="0.25"/>
+  </g><g>
+    <rect x="496" y="330" width="44" height="44" rx="5.279999999999999" fill="#F2A93B"/>
+    <rect x="496" y="330" width="44" height="44" rx="5.279999999999999" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M496 330 l7 -7 h44 l-7 7 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M540 330 l7 -7 v44 l-7 7 z" fill="#C77A1E" opacity="0.25"/>
+  </g><g>
+    <rect x="552" y="330" width="44" height="44" rx="5.279999999999999" fill="#F2A93B"/>
+    <rect x="552" y="330" width="44" height="44" rx="5.279999999999999" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M552 330 l7 -7 h44 l-7 7 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M596 330 l7 -7 v44 l-7 7 z" fill="#C77A1E" opacity="0.25"/>
+  </g><g>
+    <rect x="608" y="330" width="44" height="44" rx="5.279999999999999" fill="#F2A93B"/>
+    <rect x="608" y="330" width="44" height="44" rx="5.279999999999999" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M608 330 l7 -7 h44 l-7 7 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M652 330 l7 -7 v44 l-7 7 z" fill="#C77A1E" opacity="0.25"/>
+  </g><g>
+    <rect x="440" y="392" width="44" height="44" rx="5.279999999999999" fill="#F2A93B"/>
+    <rect x="440" y="392" width="44" height="44" rx="5.279999999999999" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M440 392 l7 -7 h44 l-7 7 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M484 392 l7 -7 v44 l-7 7 z" fill="#C77A1E" opacity="0.25"/>
+  </g><g>
+    <rect x="496" y="392" width="44" height="44" rx="5.279999999999999" fill="#F2A93B"/>
+    <rect x="496" y="392" width="44" height="44" rx="5.279999999999999" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M496 392 l7 -7 h44 l-7 7 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M540 392 l7 -7 v44 l-7 7 z" fill="#C77A1E" opacity="0.25"/>
+  </g><g>
+    <rect x="552" y="392" width="44" height="44" rx="5.279999999999999" fill="#F2A93B"/>
+    <rect x="552" y="392" width="44" height="44" rx="5.279999999999999" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M552 392 l7 -7 h44 l-7 7 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M596 392 l7 -7 v44 l-7 7 z" fill="#C77A1E" opacity="0.25"/>
+  </g><text x="570" y="520" font-family="Verdana, Geneva, sans-serif" font-size="22" font-weight="700" fill="#C77A1E" text-anchor="middle">7 ones = 7</text><text x="688" y="620" font-family="Verdana, Geneva, sans-serif" font-size="26" font-weight="700" fill="#191814" text-anchor="middle">40 + 7 = 47</text><rect x="890" y="200" width="396" height="470" rx="24" fill="#FFFDF8" stroke="#E6E2D8" stroke-width="1.5" filter="url(#shadow)"/><text x="918" y="250" font-family="Verdana, Geneva, sans-serif" font-size="17" font-weight="700" fill="#6B675E" text-anchor="start" letter-spacing="1.2">PLACE-VALUE CHART</text><text x="1000" y="350" font-family="Verdana, Geneva, sans-serif" font-size="16" font-weight="700" fill="#5B3FC0" text-anchor="middle">TENS</text><text x="1180" y="350" font-family="Verdana, Geneva, sans-serif" font-size="16" font-weight="700" fill="#C77A1E" text-anchor="middle">ONES</text><text x="1000" y="450" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#7C5CE0" text-anchor="middle">4</text><text x="1180" y="450" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#F2A93B" text-anchor="middle">7</text><text x="1000" y="520" font-family="Verdana, Geneva, sans-serif" font-size="28" font-weight="700" fill="#191814" text-anchor="middle">40</text><text x="1180" y="520" font-family="Verdana, Geneva, sans-serif" font-size="28" font-weight="700" fill="#191814" text-anchor="middle">7</text><text x="1088" y="610" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#0B7A55" text-anchor="middle">47</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">Place value: every digit has a job</title>
+  <desc id="desc">A four-column place-value chart for 3,482, with thousands, hundreds, tens, and ones highlighted in different colors.</desc>
+  <defs>
+    <radialGradient id="bg" cx="38%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="58%" stop-color="#faf9f6"/>
+      <stop offset="100%" stop-color="#eee9dd"/>
+    </radialGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffefb"/>
+      <stop offset="100%" stop-color="#f7f2e7"/>
+    </linearGradient>
+    <linearGradient id="greenPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f8b62"/>
+      <stop offset="100%" stop-color="#0b7a55"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#191814" flood-opacity="0.14"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-20%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#191814" flood-opacity="0.12"/>
+    </filter>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#191814" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+  <circle cx="1040" cy="120" r="180" fill="#0B7A55" opacity="0.06"/><circle cx="120" cy="760" r="210" fill="#3056D3" opacity="0.05"/><text x="90" y="110" font-family="Verdana, Geneva, sans-serif" font-size="20" font-weight="700" fill="#0B7A55" text-anchor="start" letter-spacing="2.6">PLACE VALUE</text><text x="90" y="185" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#191814" text-anchor="start">Every digit has a job.</text><text x="90" y="232" font-family="Verdana, Geneva, sans-serif" font-size="23" font-weight="400" fill="#6B675E" text-anchor="start">The position tells you what the digit is worth.</text><rect x="80" y="300" width="1040" height="300" rx="24" fill="#FFFDF8" stroke="#E6E2D8" stroke-width="1.5" filter="url(#shadow)"/><rect x="88" y="316" width="244" height="268" rx="14" fill="#E7F4EE"/><text x="210" y="356" font-family="Verdana, Geneva, sans-serif" font-size="17" font-weight="700" fill="#6B675E" text-anchor="middle" letter-spacing="1.4">THOUSANDS</text><text x="210" y="470" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#0B7A55" text-anchor="middle">3</text><text x="210" y="536" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" fill="#191814" text-anchor="middle">3,000</text><rect x="348" y="316" width="244" height="268" rx="14" fill="#E9EFFF"/><text x="470" y="356" font-family="Verdana, Geneva, sans-serif" font-size="17" font-weight="700" fill="#6B675E" text-anchor="middle" letter-spacing="1.4">HUNDREDS</text><text x="470" y="470" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#3056D3" text-anchor="middle">4</text><text x="470" y="536" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" fill="#191814" text-anchor="middle">400</text><rect x="608" y="316" width="244" height="268" rx="14" fill="#F0EBFF"/><text x="730" y="356" font-family="Verdana, Geneva, sans-serif" font-size="17" font-weight="700" fill="#6B675E" text-anchor="middle" letter-spacing="1.4">TENS</text><text x="730" y="470" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#7C5CE0" text-anchor="middle">8</text><text x="730" y="536" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" fill="#191814" text-anchor="middle">80</text><rect x="868" y="316" width="244" height="268" rx="14" fill="#FDF0D8"/><text x="990" y="356" font-family="Verdana, Geneva, sans-serif" font-size="17" font-weight="700" fill="#6B675E" text-anchor="middle" letter-spacing="1.4">ONES</text><text x="990" y="470" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#F2A93B" text-anchor="middle">2</text><text x="990" y="536" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" fill="#191814" text-anchor="middle">2</text><text x="90" y="680" font-family="Verdana, Geneva, sans-serif" font-size="28" font-weight="700" fill="#191814" text-anchor="start">3,000 + 400 + 80 + 2 = 3,482</text><text x="90" y="720" font-family="Verdana, Geneva, sans-serif" font-size="20" font-weight="400" fill="#6B675E" text-anchor="start">Standard form, expanded form, and word form all name the same quantity.</text><rect x="80" y="765" width="1040" height="90" rx="18" fill="url(#greenPanel)" stroke="none" stroke-width="1.5"/><text x="110" y="820" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" fill="#FFFDF8" text-anchor="start">three thousand, four hundred eighty-two</text><text x="1090" y="820" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#DDF3E9" text-anchor="end" letter-spacing="1.4">WORD FORM</text><g>
+    <rect x="1090" y="262" width="34" height="34" rx="4.08" fill="#F2A93B"/>
+    <rect x="1090" y="262" width="34" height="34" rx="4.08" fill="none" stroke="#C77A1E" stroke-opacity="0.35"/>
+    <path d="M1090 262 l5 -5 h34 l-5 5 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M1124 262 l5 -5 v34 l-5 5 z" fill="#C77A1E" opacity="0.25"/>
+  </g><g>
+    <rect x="1052" y="226" width="26" height="74" rx="4" fill="#7C5CE0"/>
+    <rect x="1052" y="226" width="26" height="74" rx="4" fill="none" stroke="#5B3FC0" stroke-opacity="0.35"/>
+    <path d="M1052 226 l5 -5 h26 l-5 5 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M1078 226 l5 -5 v74 l-5 5 z" fill="#5B3FC0" opacity="0.25"/>
+    <line x1="1053" y1="233.4" x2="1077" y2="233.4" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="1053" y1="240.8" x2="1077" y2="240.8" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="1053" y1="248.2" x2="1077" y2="248.2" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="1053" y1="255.6" x2="1077" y2="255.6" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="1053" y1="263" x2="1077" y2="263" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="1053" y1="270.4" x2="1077" y2="270.4" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="1053" y1="277.8" x2="1077" y2="277.8" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="1053" y1="285.2" x2="1077" y2="285.2" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/><line x1="1053" y1="292.6" x2="1077" y2="292.6" stroke="#5B3FC0" stroke-opacity="0.28" stroke-width="1"/>
+  </g><g>
+    <rect x="980" y="226" width="64" height="64" rx="4" fill="#3056D3"/>
+    <line x1="986.4" y1="226" x2="986.4" y2="290" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="980" y1="232.4" x2="1044" y2="232.4" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="992.8" y1="226" x2="992.8" y2="290" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="980" y1="238.8" x2="1044" y2="238.8" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="999.2" y1="226" x2="999.2" y2="290" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="980" y1="245.2" x2="1044" y2="245.2" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="1005.6" y1="226" x2="1005.6" y2="290" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="980" y1="251.6" x2="1044" y2="251.6" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="1012" y1="226" x2="1012" y2="290" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="980" y1="258" x2="1044" y2="258" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="1018.4" y1="226" x2="1018.4" y2="290" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="980" y1="264.4" x2="1044" y2="264.4" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="1024.8" y1="226" x2="1024.8" y2="290" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="980" y1="270.8" x2="1044" y2="270.8" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="1031.2" y1="226" x2="1031.2" y2="290" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="980" y1="277.2" x2="1044" y2="277.2" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="1037.6" y1="226" x2="1037.6" y2="290" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/><line x1="980" y1="283.6" x2="1044" y2="283.6" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="980" y="226" width="64" height="64" rx="4" fill="none" stroke="#1F3A9E" stroke-opacity="0.35"/>
+    <path d="M980 226 l7 -7 h64 l-7 7 z" fill="#ffffff" opacity="0.22"/>
+    <path d="M1044 226 l7 -7 v64 l-7 7 z" fill="#1F3A9E" opacity="0.25"/>
+  </g>
+</svg>

@@ -99,7 +99,10 @@
   /* Progress                                                           */
   /* ------------------------------------------------------------------ */
 
-  const PROGRESS_KEY = "mathcourse-counting-progress-v1";
+  const courseTitle =
+    document.body.dataset.courseTitle || "Counting & Number Sense";
+  const PROGRESS_KEY =
+    document.body.dataset.progressKey || "mathcourse-counting-progress-v1";
   const moduleEls = $$(".lesson-module[data-module]");
   const moduleTotal = moduleEls.length;
   const completeButtons = $$("[data-complete]");
@@ -186,7 +189,7 @@
   const navLinks = new Map(
     $$(".module-nav a").map((link) => [link.getAttribute("href"), link])
   );
-  const baseTitle = "Counting & Number Sense — Interactive Course | MathCourse";
+  const baseTitle = `${courseTitle} — Interactive Course | MathCourse`;
 
   function parseRoute() {
     const hash = (window.location.hash || "").replace(/^#/, "");
@@ -233,7 +236,7 @@
     let focusTarget = null;
 
     if (route.view === "module") {
-      document.title = `${$(".lesson-title", activeModule)?.textContent} — Counting & Number Sense | MathCourse`;
+      document.title = `${$(".lesson-title", activeModule)?.textContent} — ${courseTitle} | MathCourse`;
       navLinks
         .get(`#module-${route.id}`)
         ?.scrollIntoView({ block: "nearest", inline: "nearest" });
@@ -345,7 +348,8 @@
 
     if (solved === items.length) {
       finalMessage.textContent =
-        "Number sense master! You can count, group, place, compare, and estimate with confidence.";
+        finalView?.dataset.success ||
+        "Course master! You can explain the big ideas and use them with confidence.";
     } else if (solved >= 4) {
       finalMessage.textContent =
         "Strong work. Revisit any module where the idea still feels fuzzy, then try again.";
@@ -577,7 +581,7 @@
   });
 
   subitizeNext?.addEventListener("click", newSubitizeRound);
-  newSubitizeRound();
+  if (subitizeStage) newSubitizeRound();
 
   /* ------------------------------------------------------------------ */
   /* 3. Compare                                                         */
@@ -668,7 +672,7 @@
   });
 
   compareNext?.addEventListener("click", newCompareRound);
-  newCompareRound();
+  if (compareLeft) newCompareRound();
 
   /* ------------------------------------------------------------------ */
   /* 4. Place value builder                                             */
@@ -829,7 +833,7 @@
   });
 
   placeNew?.addEventListener("click", newPlaceRound);
-  newPlaceRound();
+  if (placeLab) newPlaceRound();
 
   /* ------------------------------------------------------------------ */
   /* 5. Number line                                                     */
@@ -902,7 +906,7 @@
   });
 
   lineNew?.addEventListener("click", newLineRound);
-  newLineRound();
+  if (lineTrack) newLineRound();
 
   /* ------------------------------------------------------------------ */
   /* 6. Number bonds / ten-frame                                        */
@@ -1054,7 +1058,7 @@
 
   bondNext?.addEventListener("click", newBondRound);
   bondReset?.addEventListener("click", resetBondFrame);
-  newBondRound();
+  if (bondFrame) newBondRound();
 
   /* ------------------------------------------------------------------ */
   /* 7. Hundreds chart patterns                                         */
@@ -1174,8 +1178,10 @@
     );
   });
 
-  buildHundredsChart();
-  setPatternStep(2);
+  if (hundredsGrid) {
+    buildHundredsChart();
+    setPatternStep(2);
+  }
 
   /* ------------------------------------------------------------------ */
   /* 8. Estimation jar                                                  */
@@ -1283,7 +1289,7 @@
   });
 
   estimateNew?.addEventListener("click", makeJar);
-  makeJar();
+  if (estimateJar) makeJar();
 
   /* ------------------------------------------------------------------ */
   /* Image fallbacks                                                    */
