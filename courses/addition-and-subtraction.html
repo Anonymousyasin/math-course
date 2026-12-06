@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Addition &amp; Subtraction — Interactive Course | MathCourse</title>
+  <meta name="description" content="A free, reading-first course in addition and subtraction: meanings, fact families, make-ten and doubles strategies, place-value methods, carrying, borrowing, and word problems.">
+  <meta property="og:title" content="Addition &amp; Subtraction — Interactive Course">
+  <meta property="og:description" content="Eight deeply taught modules with worked examples, practice, interactive labs, and a final challenge.">
+  <meta property="og:type" content="article">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b7a55'/%3E%3Ctext x='50' y='73' font-size='64' text-anchor='middle' fill='white' font-family='Georgia,serif'%3E%E2%88%91%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../course.css">
+  <link rel="stylesheet" href="../course-reader.css">
+  <link rel="stylesheet" href="../addition-subtraction.css">
+</head>
+<body class="course-page" data-course-title="Addition &amp; Subtraction" data-progress-key="mathcourse-addition-subtraction-progress-v1">
+  <a class="skip-link" href="#course-main">Skip to the course</a>
+
+  <header class="site-header course-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="MathCourse home">
+        <span class="brand-mark" aria-hidden="true">∑</span>
+        <span class="brand-text">MathCourse</span>
+      </a>
+
+      <nav class="course-header-nav" aria-label="Course links">
+        <a href="#overview">Overview</a>
+        <a href="#module-1">Modules</a>
+        <a href="#reference">Glossary</a>
+      </nav>
+
+      <div class="course-progress" role="group" aria-label="Course progress">
+        <svg class="progress-ring" viewBox="0 0 26 26" aria-hidden="true">
+          <circle class="ring-track" cx="13" cy="13" r="11"></circle>
+          <circle class="ring-fill" cx="13" cy="13" r="11"></circle>
+        </svg>
+        <span class="progress-text">0 / 8</span>
+        <span class="visually-hidden" id="progress-label">0 of 8 modules complete</span>
+      </div>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="course-main" tabindex="-1">
+    <noscript>
+      <div class="container noscript-note">
+        <strong>JavaScript is off.</strong> The course overview is readable, but
+        the module reader needs JavaScript for navigation. Enable JavaScript to
+        open the eight lessons.
+      </div>
+    </noscript>
+
+    <section class="overview-view" id="overview" data-view>
+      <div class="container overview-container">
+        <header class="overview-hero">
+          <div>
+            <a class="breadcrumb" href="../index.html#foundations">← Back to the catalog</a>
+            <p class="overview-kicker">Early Foundations · Number</p>
+            <h1 class="overview-title" tabindex="-1">Addition &amp; Subtraction</h1>
+            <p class="overview-lead">A complete, reading-first course in the two inverse operations. <strong>Eight modules</strong> take you from joining and taking away to fact families, mental strategies, place-value methods, carrying, borrowing, and word problems.</p>
+            <div class="overview-actions">
+              <a class="btn btn-primary" href="#module-1">Start module 1</a>
+              <button class="btn btn-ghost" id="resume-btn" type="button">Resume course</button>
+            </div>
+            <p class="overview-note">No login. Progress is saved in this browser only.</p>
+          </div>
+          <figure class="overview-figure">
+            <img src="../assets/images/addition-subtraction/hero-addition-subtraction.svg" data-png="../assets/images/addition-subtraction/hero-addition-subtraction.png" alt="The equation 8 + 5 = 13 shown with a ten-frame holding ten counters and three more, plus the related subtraction facts." loading="eager">
+            <figcaption>Addition puts together. Subtraction takes apart. The same three numbers tell four different stories.</figcaption>
+          </figure>
+        </header>
+
+        <div class="overview-stats">
+          <div class="overview-stat"><strong>8</strong><span>Modules</span></div>
+          <div class="overview-stat"><strong>4</strong><span>Interactive labs</span></div>
+          <div class="overview-stat"><strong>16</strong><span>Check questions</span></div>
+          <div class="overview-stat"><strong>6</strong><span>Final questions</span></div>
+        </div>
+
+        <section class="overview-section" id="outcomes">
+          <h2>What you will learn</h2>
+          <p class="section-intro">Each module builds one operation idea, shows it with a visual model, and gives you a way to check your reasoning. By the end, you should be able to explain <em>why</em> a calculation works, not just produce the answer.</p>
+          <ul class="outcome-list">
+            <li><span class="outcome-num">01</span><span>Explain addition as joining and subtraction as taking away, comparing, or finding a missing part.</span></li>
+            <li><span class="outcome-num">02</span><span>Use fact families to connect addition and subtraction.</span></li>
+            <li><span class="outcome-num">03</span><span>Apply make-ten, doubles, and near-doubles strategies.</span></li>
+            <li><span class="outcome-num">04</span><span>Add and subtract two-digit numbers by place value.</span></li>
+            <li><span class="outcome-num">05</span><span>Regroup (carry and borrow) correctly in column methods.</span></li>
+            <li><span class="outcome-num">06</span><span>Check work with estimates and inverse operations.</span></li>
+            <li><span class="outcome-num">07</span><span>Choose the right operation for a word problem.</span></li>
+            <li><span class="outcome-num">08</span><span>Explain your reasoning with numbers, pictures, and words.</span></li>
+          </ul>
+        </section>
+
+        <section class="overview-section" id="course-map">
+          <h2>Course map</h2>
+          <p class="section-intro">Work through the modules in order, or jump to the idea you need. Each module stands on its own, but the sequence builds from meaning to fluency.</p>
+          <ol class="course-map">
+            <li><a class="map-row" href="#module-1" data-map-module="1"><span class="map-num">01</span><span class="map-copy"><span class="map-title">Join and take away</span><span class="map-desc">What + and − actually mean in a situation.</span></span><span class="map-meta"><span>16 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-2" data-map-module="2"><span class="map-num">02</span><span class="map-copy"><span class="map-title">Fact families</span><span class="map-desc">Three numbers, four equations, one relationship.</span></span><span class="map-meta"><span>16 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-3" data-map-module="3"><span class="map-num">03</span><span class="map-copy"><span class="map-title">Make ten and doubles</span><span class="map-desc">Flexible strategies that make sums easy.</span></span><span class="map-meta"><span>17 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-4" data-map-module="4"><span class="map-num">04</span><span class="map-copy"><span class="map-title">Adding by place value</span><span class="map-desc">Tens with tens, ones with ones.</span></span><span class="map-meta"><span>18 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-5" data-map-module="5"><span class="map-num">05</span><span class="map-copy"><span class="map-title">Subtracting by place value</span><span class="map-desc">Subtract like places and combine the parts.</span></span><span class="map-meta"><span>18 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-6" data-map-module="6"><span class="map-num">06</span><span class="map-copy"><span class="map-title">Carrying</span><span class="map-desc">Regroup ten ones into the next column.</span></span><span class="map-meta"><span>18 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-7" data-map-module="7"><span class="map-num">07</span><span class="map-copy"><span class="map-title">Borrowing</span><span class="map-desc">Regroup one ten into ten ones.</span></span><span class="map-meta"><span>18 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-8" data-map-module="8"><span class="map-num">08</span><span class="map-copy"><span class="map-title">Word problems</span><span class="map-desc">Choose the operation the story is asking for.</span></span><span class="map-meta"><span>17 min</span><span class="map-status">Complete</span></span></a></li>
+          </ol>
+          <p class="overview-map-footer">When all eight modules are complete, <a href="#final-challenge">take the six-question final challenge</a>.</p>
+        </section>
+
+        <section class="overview-section" id="how-it-works">
+          <h2>How each module works</h2>
+          <p class="section-intro">Every module follows the same rhythm, so the learning becomes predictable and the mathematics stays in focus.</p>
+          <div class="how-grid">
+            <div class="how-step"><strong>Read</strong><span>A clear explanation with a big idea and a worked example.</span></div>
+            <div class="how-step"><strong>See</strong><span>A custom visual that makes the structure visible.</span></div>
+            <div class="how-step"><strong>Try</strong><span>An interactive lab, or a real-world problem that applies the idea.</span></div>
+            <div class="how-step"><strong>Check</strong><span>Retrieval questions, practice, and a teaching note.</span></div>
+          </div>
+          <div class="overview-callout"><strong>How to use this course:</strong> read one section at a time, say the reasoning out loud, and do the practice before checking the answer. The goal is not speed. The goal is a clear explanation.</div>
+        </section>
+
+        <section class="overview-section" id="who">
+          <h2>Who this course is for</h2>
+          <p class="section-prose prose">This course is written for learners roughly ages 6–12, and for the adults who teach them. Younger children can do the concrete parts with an adult; older students can use the modules to repair gaps in fact fluency, regrouping, or word-problem reasoning. No prior course is required — only a pencil, paper, and something small to count.</p>
+        </section>
+      </div>
+    </section>
+
+    <div class="reader-shell" id="reader-shell" hidden>
+      <div class="container reader-grid">
+        <aside class="reader-sidebar">
+          <a class="sidebar-course-link" href="#overview">← Course overview</a>
+          <p class="sidebar-label">Modules</p>
+          <nav class="module-nav" id="module-nav" aria-label="Course modules"><a href="#module-1" id="nav-module-1"><span class="nav-num">01</span><span class="nav-title">Join &amp; take</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-2" id="nav-module-2"><span class="nav-num">02</span><span class="nav-title">Families</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-3" id="nav-module-3"><span class="nav-num">03</span><span class="nav-title">Strategies</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-4" id="nav-module-4"><span class="nav-num">04</span><span class="nav-title">Adding</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-5" id="nav-module-5"><span class="nav-num">05</span><span class="nav-title">Subtracting</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-6" id="nav-module-6"><span class="nav-num">06</span><span class="nav-title">Carrying</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-7" id="nav-module-7"><span class="nav-num">07</span><span class="nav-title">Borrowing</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-8" id="nav-module-8"><span class="nav-num">08</span><span class="nav-title">Word problems</span><span class="nav-check" aria-hidden="true">✓</span></a></nav>
+          <a class="sidebar-final" href="#final-challenge"><span>Final challenge</span><span aria-hidden="true">→</span></a>
+          <p class="sidebar-note">Progress saves automatically in this browser.</p>
+        </aside>
+
+        <div class="reader-main">
+<article class="lesson-module" id="module-1" data-module="1" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 01 · Meanings</p>
+<h1 class="lesson-title">Join and take away</h1>
+<p class="lesson-subtitle">Addition puts together. Subtraction takes apart, compares, or finds a missing part.</p>
+<div class="lesson-meta"><span>8 min read</span><span>16 min with practice</span><span>Ages 6–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Model addition as joining and as part–part–whole</span></li><li><span class="objective-num">2</span><span>Model subtraction as take away, compare, and missing part</span></li><li><span class="objective-num">3</span><span>Choose an operation that matches a story</span></li><li><span class="objective-num">4</span><span>Explain why addition and subtraction undo each other</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Addition and subtraction are the first operations most children meet, but they are not just buttons on a calculator. They are ways of describing what happens to quantities: things come together, things go away, two groups are compared, or a part is missing from a whole.</p>
+<p>Every later operation depends on these two. Multiplication is repeated addition; division is repeated subtraction. Equations, algebra, and even calculus use the same inverse relationship in more advanced forms.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p><strong>Addition</strong> combines two or more quantities into one total. <strong>Subtraction</strong> undoes that combination: it removes one part, compares two quantities, or finds the part that is missing.</p>
+<p>They are <strong>inverse operations</strong>. If 7 + 5 = 12, then 12 − 5 = 7 and 12 − 7 = 5. Addition builds the whole; subtraction recovers a part.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Subtraction is not only “take away.” It also answers <strong>“how many more?”</strong> and <strong>“what is missing?”</strong> The model should match the story.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Use a part–part–whole picture. Two parts combine into a whole. Addition asks for the whole; subtraction gives the whole and one part, and asks for the other.</p>
+<p>In a <strong>joining</strong> story, groups combine: “Mia had 7 stickers and got 5 more.” The whole is unknown, so add: 7 + 5 = 12.</p>
+<p>In a <strong>take-away</strong> story, something leaves: “Mia had 12 stickers and gave away 5.” The remaining part is unknown, so subtract: 12 − 5 = 7.</p>
+<p>In a <strong>comparison</strong> story, two groups are put side by side: “Mia has 12 and Ana has 8.” The difference is unknown: 12 − 8 = 4.</p>
+<p>In a <strong>missing-part</strong> story, the whole and one part are known: “12 stickers total, 8 are red.” The other part is 12 − 8 = 4.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 7 + 5 = 12</h2>
+<div class="worked-example"><p>Start with counters, then tell every story the same numbers allow.</p><div class="example-step"><span class="step-num">1</span><div>Lay out 7 counters, then 5 more. Count the total: 12. This is joining.</div></div><div class="example-step"><span class="step-num">2</span><div>Cover the 5. What remains? 7. So 12 − 5 = 7. This is taking away.</div></div><div class="example-step"><span class="step-num">3</span><div>Cover the 7. What remains? 5. So 12 − 7 = 5.</div></div><div class="example-step"><span class="step-num">4</span><div>Arrange the counters as two rows, 7 and 5. How many more in the first row? 2. That is comparing 7 and 5.</div></div><div class="example-step"><span class="step-num">5</span><div>Say the whole and one part: “12 total, 7 here.” The missing part is 5.</div></div></div><p class="example-result">One set of numbers, four stories. The operation is chosen by what is unknown, not by the words “more” or “left.”</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/addition-subtraction/joining-taking-away.svg" data-png="../assets/images/addition-subtraction/joining-taking-away.png" alt="Left: 7 counters plus 5 counters join to make 12. Right: 5 of 12 counters are crossed out, leaving 7." loading="lazy">
+              </div>
+              <figcaption>Joining builds 12 from 7 and 5. Taking away removes 5 from 12 and leaves 7. The same numbers, read in opposite directions.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Try it</p>
+<h2>Act out all four stories</h2>
+<p class="section-intro">Use 12 small objects and a sheet of paper as a “cover.”</p>
+<ol class="practice-list"><li><p>Join: put out 7 objects, then 5 more. How many in all?</p><details class="practice-answer"><summary>Show answer</summary><p>12. This is the <strong>whole</strong>: 7 + 5 = 12.</p></details></li><li><p>Take away: start with 12, cover and remove 5. How many remain?</p><details class="practice-answer"><summary>Show answer</summary><p>7. You knew the whole and one part, and found the other: 12 − 5 = 7.</p></details></li><li><p>Compare: make a row of 9 and a row of 4. How many more in the first row?</p><details class="practice-answer"><summary>Show answer</summary><p>5 more, because 9 − 4 = 5. Match pairs and count the leftovers.</p></details></li><li><p>Missing part: 10 objects total, 6 are under the paper. How many are hidden?</p><details class="practice-answer"><summary>Show answer</summary><p>4, because 10 − 6 = 4.</p></details></li></ol>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Mia has 9 marbles. Ana has 4. How many more does Mia have?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="Adding the two groups would give the total, not the difference.">9 + 4 = 13</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — comparing two groups means subtracting: 9 − 4 = 5 more.">9 − 4 = 5</button>
+                  <button class="option-btn" type="button" data-hint="That is the smaller group, not the difference between the groups.">9 − 4 = 4</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">There are 10 stickers. 6 are red and the rest are blue. How many are blue?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the whole is 10 and one part is 6, so the other part is 10 − 6 = 4.">10 − 6 = 4</button>
+                  <button class="option-btn" type="button" data-hint="6 is the red part you already know. You are looking for the other part.">6</button>
+                  <button class="option-btn" type="button" data-hint="Adding would make 16 stickers, but the whole is only 10.">10 + 6 = 16</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Choosing the operation from one word.</strong> “More” can mean add (more arrived) or subtract (how many more). Ask what is unknown.</li>
+<li><strong>Writing the parts in the wrong order when subtracting.</strong> Start from the whole: 12 − 5, not 5 − 12.</li>
+<li><strong>Thinking 7 + 5 and 5 + 7 are different totals.</strong> Addition is commutative; the order of addends does not change the sum.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>“Leo had 8 cards and won 3 more.” Which operation, and what is the result?</p><details class="practice-answer"><summary>Show answer</summary><p>Add, because a group joins another: 8 + 3 = 11 cards.</p></details></li><li><p>“A jar holds 15 cookies. 9 are eaten.” Which operation, and what remains?</p><details class="practice-answer"><summary>Show answer</summary><p>Subtract, because a part is removed: 15 − 9 = 6 cookies.</p></details></li><li><p>Write a comparison story for 14 − 6 = 8.</p><details class="practice-answer"><summary>Show answer</summary><p>For example: “There are 14 birds on a wire and 6 on the grass. How many more are on the wire?”</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Start with real objects and stories before symbols. Ask
+                  “what do we already know?” and “what are we trying to find?”
+                  before naming an operation.
+                </p>
+                <p>
+                  Avoid teaching that “more” always means add. Comparison
+                  problems use “more” and require subtraction. The reliable
+                  question is which quantity is unknown.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Addition joins parts into a whole.</li><li>Subtraction can take away, compare, or find a missing part.</li><li>Addition and subtraction undo each other.</li><li>Choose the operation from what is unknown, not from a single keyword.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#overview"><span class="nav-direction">← Course overview</span><span>Start here</span></a>
+<button class="complete-btn" type="button" data-complete="1" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-2"><span class="nav-direction">Next module →</span><span>Fact families</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-2" data-module="2" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 02 · Fact families</p>
+<h1 class="lesson-title">Three numbers, four facts</h1>
+<p class="lesson-subtitle">If you know one addition fact, you know a whole family.</p>
+<div class="lesson-meta"><span>8 min read</span><span>16 min with lab</span><span>Ages 6–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Identify the three numbers in a fact family</span></li><li><span class="objective-num">2</span><span>Write all four related equations</span></li><li><span class="objective-num">3</span><span>Use addition to check subtraction</span></li><li><span class="objective-num">4</span><span>Explain the part–part–whole structure</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Fact families turn four separate facts into one connected idea. If a child knows 6 + 7 = 13, they can reach 13 − 7 and 13 − 6 without memorizing them separately. That is fewer facts to remember and more meaning per fact.</p>
+<p>The same structure returns later as inverse functions, solving equations (“undo both sides”), and checking work.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>Three numbers form a <strong>fact family</strong> when two parts combine into a whole. For 6, 7, and 13:</p>
+<p>6 + 7 = 13 &nbsp;&nbsp; 7 + 6 = 13 &nbsp;&nbsp; 13 − 6 = 7 &nbsp;&nbsp; 13 − 7 = 6</p>
+<p>The two additions build the whole. The two subtractions remove one part and leave the other. The numbers never change identity: 13 is always the whole, 6 and 7 are always the parts.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>A fact family is a <strong>number bond</strong> written four ways. If an equation uses a number from outside the family, it is not in the family.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>First find the whole. It is the largest number, and it appears alone on one side of each subtraction and on the answer side of each addition. The other two numbers are the parts.</p>
+<p>Then write the four equations systematically: part + part = whole, part + part = whole (swapped), whole − part = part, whole − part = part.</p>
+<p>Fact families also give a checking strategy. To check 13 − 7 = 6, add 6 + 7. If you get 13, the subtraction is correct.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: the family of 4, 8, 12</h2>
+<div class="worked-example"><p>Build the family from a number bond.</p><div class="example-step"><span class="step-num">1</span><div>Identify the whole: 12. The parts: 4 and 8.</div></div><div class="example-step"><span class="step-num">2</span><div>Addition: 4 + 8 = 12.</div></div><div class="example-step"><span class="step-num">3</span><div>Addition, swapped: 8 + 4 = 12.</div></div><div class="example-step"><span class="step-num">4</span><div>Subtraction: 12 − 4 = 8.</div></div><div class="example-step"><span class="step-num">5</span><div>Subtraction: 12 − 8 = 4.</div></div><div class="example-step"><span class="step-num">6</span><div>Check: 8 + 4 = 12, so 12 − 8 = 4 is correct.</div></div></div><p class="example-result">If 12 − 4 gave anything other than 8, the fact would be wrong or the three numbers would not belong to one family.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/addition-subtraction/fact-families.svg" data-png="../assets/images/addition-subtraction/fact-families.png" alt="A number bond with whole 13 and parts 6 and 7, beside the four equations 6 + 7 = 13, 7 + 6 = 13, 13 − 6 = 7, and 13 − 7 = 6." loading="lazy">
+              </div>
+              <figcaption>The whole 13 sits at the top of the bond. The parts 6 and 7 sit below. Every equation in the family uses exactly these three numbers.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Interactive lab</p>
+<h2>Try it: which fact belongs?</h2>
+<p class="section-intro">Three numbers appear. Choose the equation that belongs to their fact family. When you are right, all four facts are listed.</p>
+<div class="interactive" id="fact-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="6" r="2.5"></circle><circle cx="6" cy="17" r="2.5"></circle><circle cx="18" cy="17" r="2.5"></circle><path d="M12 8.5 7.4 14.8M12 8.5l4.6 6.3M8.5 17h7"></path></svg>
+                  Fact-family finder
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Find the whole, then check each equation against the parts.
+                </p>
+                <div class="fact-stage">
+                  <div class="fact-numbers" id="fact-numbers"></div>
+                  <p class="fact-question" id="fact-question">Which equation belongs to this fact family?</p>
+                  <div class="fact-options" id="fact-options"></div>
+                  <ul class="fact-family-list" id="fact-family-list"></ul>
+                  <p class="feedback" id="fact-feedback" aria-live="polite"></p>
+                  <div class="widget-controls">
+                    <button class="btn-small" id="fact-new" type="button">New family</button>
+                    <span class="score-pill" id="fact-score">0 correct</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which equation is in the family of 5, 6, 11?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="5 + 6 makes 11, not 1. Check the total.">5 + 6 = 1</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 11 is the whole; 5 and 6 are the parts. 11 − 6 = 5 belongs to the family.">11 − 6 = 5</button>
+                  <button class="option-btn" type="button" data-hint="11 is the whole, so it cannot be a part being added to 5.">11 + 5 = 6</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">You know 9 + 4 = 13. Which subtraction fact follows immediately?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="Subtraction should start from the whole, 13.">9 − 4 = 13</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — removing one part from the whole leaves the other: 13 − 4 = 9.">13 − 4 = 9</button>
+                  <button class="option-btn" type="button" data-hint="That is another addition fact, not a subtraction fact.">4 + 9 = 13</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Putting a part in the whole position.</strong> 6 − 7 = 13 reverses the roles. The whole goes first in subtraction.</li>
+<li><strong>Mixing numbers from different families.</strong> 6, 7, and 14 do not form a family because 6 + 7 is 13, not 14.</li>
+<li><strong>Memorizing four separate facts.</strong> Learn the bond first, then derive the four equations.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>Write all four facts for 7, 8, 15.</p><details class="practice-answer"><summary>Show answer</summary><p>7 + 8 = 15; 8 + 7 = 15; 15 − 7 = 8; 15 − 8 = 7.</p></details></li><li><p>Which number does not belong: 3, 9, 12? What should it be?</p><details class="practice-answer"><summary>Show answer</summary><p>They all belong: 3 + 9 = 12. If the set were 3, 9, 11, then 11 would not belong because 3 + 9 = 12.</p></details></li><li><p>Use a fact family to check 16 − 9 = 7.</p><details class="practice-answer"><summary>Show answer</summary><p>Add 7 + 9 = 16. Since the sum is the original whole, the subtraction is correct.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Draw a triangle: the whole at the top, the two parts at the
+                  bottom corners. Cover one corner and ask what is hidden. This
+                  makes all four facts one visual object.
+                </p>
+                <p>
+                  When a child gives a wrong fact, ask them to place the three
+                  numbers on the triangle before correcting. Usually the error is
+                  a role mix-up, not an arithmetic mistake.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>A fact family uses one whole and two parts.</li><li>Every family gives two additions and two subtractions.</li><li>Addition checks subtraction, and subtraction checks addition.</li><li>Learning the bond is stronger than memorizing four facts.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-1"><span class="nav-direction">← Previous module</span><span>Join &amp; take</span></a>
+<button class="complete-btn" type="button" data-complete="2" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-3"><span class="nav-direction">Next module →</span><span>Strategies</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-3" data-module="3" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 03 · Strategies</p>
+<h1 class="lesson-title">Make ten and doubles</h1>
+<p class="lesson-subtitle">Flexible thinking beats memorizing: turn a hard sum into an easy one.</p>
+<div class="lesson-meta"><span>9 min read</span><span>17 min with lab</span><span>Ages 6–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Use the make-ten strategy to add across ten</span></li><li><span class="objective-num">2</span><span>Use doubles and near doubles</span></li><li><span class="objective-num">3</span><span>Explain why a strategy keeps the same total</span></li><li><span class="objective-num">4</span><span>Choose a strategy that fits the numbers</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Children who only memorize facts run out of memory when numbers get larger. Children who have strategies can rebuild any fact they forget. Strategies also prepare for mental math with bigger numbers and for algebraic thinking: rename an expression into an easier equivalent one.
+
+</p>
+<p>The two most useful early addition strategies are <strong>make ten</strong> and <strong>doubles</strong>. Both replace a hard sum with an easy one that has the same value.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p><strong>Make ten:</strong> split one addend so the other reaches 10. For 8 + 5: split 5 into 2 and 3, because 8 + 2 = 10, then 10 + 3 = 13.</p>
+<p><strong>Doubles:</strong> 6 + 6 = 12. <strong>Near doubles:</strong> if 6 + 6 = 12, then 6 + 7 is one more: 13.</p>
+<p>Both strategies rely on the same principle: you may rename the parts as long as the total stays the same.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Ten is a friendly number. Getting to ten turns the problem into “10 plus something,” which is easy to read off.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>For make ten, ask: “how much does the first number need to reach ten?” In 7 + 6, 7 needs 3. Split 6 into 3 and 3. Then 7 + 3 = 10, and 10 + 3 = 13.</p>
+<p>For doubles, look for two addends that are equal or almost equal. 7 + 7 = 14. 7 + 8 is one more than a double: 14 + 1 = 15.</p>
+<p>For ten-frame pictures, fill the frame to ten first, then count what remains outside. The picture mirrors the strategy exactly.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 9 + 6</h2>
+<div class="worked-example"><p>Solve it two ways and check that both agree.</p><div class="example-step"><span class="step-num">1</span><div>Make ten: 9 needs 1. Split 6 into 1 and 5.</div></div><div class="example-step"><span class="step-num">2</span><div>9 + 1 = 10, then 10 + 5 = 15.</div></div><div class="example-step"><span class="step-num">3</span><div>Near double: 9 + 6 is 9 + 9 minus 3, or 6 + 6 plus 3.</div></div><div class="example-step"><span class="step-num">4</span><div>6 + 6 = 12, and 12 + 3 = 15.</div></div><div class="example-step"><span class="step-num">5</span><div>Both strategies give 15. The renaming did not change the value.</div></div></div><p class="example-result">When two strategies agree, that is a strong check. When they disagree, one was misapplied.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/addition-subtraction/make-ten-doubles.svg" data-png="../assets/images/addition-subtraction/make-ten-doubles.png" alt="8 + 5 renamed as 8 + 2 + 3, then 10 + 3 = 13, with a ten-frame; below, the double 6 + 6 = 12 and the near double 6 + 7 = 13." loading="lazy">
+              </div>
+              <figcaption>Split 5 into 2 and 3 so the 8 can become 10. The double 6 + 6 makes the near double 6 + 7 easy.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Interactive lab</p>
+<h2>Try it: fill the frame to ten</h2>
+<p class="section-intro">The frame already holds some counters. Tap empty cells to move counters in until the frame is full. Then read the easy sum.</p>
+<div class="interactive" id="make-ten-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 12h18M9 5v14M15 5v14"></path></svg>
+                  Make-ten frame
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Tap a cell to move one counter from the second addend into the
+                  frame. Stop when the frame shows ten.
+                </p>
+                <p class="make-ten-problem" id="make-ten-problem">8 + 5</p>
+                <div class="make-ten-stage">
+                  <div class="tenframe make-ten-frame" id="make-ten-frame" aria-hidden="true">
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                    <span class="tenframe-cell"><span class="dot"></span></span>
+                  </div>
+                  <p class="make-ten-prompt" id="make-ten-prompt">Tap 2 more counters to make 10.</p>
+                </div>
+                <p class="feedback" id="make-ten-feedback" aria-live="polite"></p>
+                <div class="widget-controls">
+                  <button class="btn-small" id="make-ten-new" type="button">New sum</button>
+                </div>
+              </div>
+            </div>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Use make ten: 9 + 4 = ?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 9 + 1 = 10, and 4 splits into 1 + 3, so 10 + 3 = 13.">13</button>
+                  <button class="option-btn" type="button" data-hint="4 splits into 1 and 3, but the remaining 3 still needs to be added to 10.">10</button>
+                  <button class="option-btn" type="button" data-hint="That is 9 + 4 + 1. Check how much was added after reaching ten.">14</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">If 8 + 8 = 16, what is 8 + 9?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="8 + 9 is one more than the double 8 + 8, not one less.">15</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 8 + 9 is one more than 8 + 8, so 17.">17</button>
+                  <button class="option-btn" type="button" data-hint="That adds 2 to the double. 9 is only 1 more than 8.">18</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Splitting the wrong addend.</strong> To make ten with 8, split the <em>other</em> addend, not the 8.</li>
+<li><strong>Forgetting the leftover.</strong> After reaching 10, you still add what remains from the split.
+</li>
+<li><strong>Using a near double in the wrong direction.</strong> 6 + 7 is one more than 6 + 6, but one less than 7 + 7.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>Use make ten: 7 + 8. Show the split.</p><details class="practice-answer"><summary>Show answer</summary><p>7 needs 3, so 8 splits into 3 and 5: 7 + 3 = 10, then 10 + 5 = 15.</p></details></li><li><p>Use a double: 9 + 9. Then use it to find 9 + 10.</p><details class="practice-answer"><summary>Show answer</summary><p>9 + 9 = 18, so 9 + 10 = 19.</p></details></li><li><p>Which strategy is easier for 5 + 6, and why?</p><details class="practice-answer"><summary>Show answer</summary><p>Near double: 5 + 5 = 10, so 5 + 6 = 11. Make ten also works: 5 needs 5, so 6 splits into 5 and 1, giving 10 + 1 = 11.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Ask the child to explain the split before computing. “Why did
+                  you break 5 into 2 and 3?” If they can say “because 8 and 2
+                  make 10,” the strategy is understood, not just performed.
+                </p>
+                <p>
+                  Accept different valid strategies. Making ten and near doubles
+                  can both solve 8 + 5; comparing them builds flexibility.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Strategies rename a sum without changing its value.</li><li>Make ten uses the friendliness of 10.</li><li>Doubles and near doubles turn one known fact into two.
+</li><li>Explaining the split is as important as the answer.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-2"><span class="nav-direction">← Previous module</span><span>Families</span></a>
+<button class="complete-btn" type="button" data-complete="3" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-4"><span class="nav-direction">Next module →</span><span>Adding</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-4" data-module="4" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 04 · Adding</p>
+<h1 class="lesson-title">Adding by place value</h1>
+<p class="lesson-subtitle">Line up tens with tens and ones with ones, then combine.</p>
+<div class="lesson-meta"><span>9 min read</span><span>18 min with practice</span><span>Ages 7–12</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Decompose two-digit numbers into tens and ones</span></li><li><span class="objective-num">2</span><span>Add like places before combining</span></li><li><span class="objective-num">3</span><span>Recognize when ones exceed nine</span></li><li><span class="objective-num">4</span><span>Check a sum with expanded form</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Adding by place value is the bridge between mental strategies and the written algorithm. It explains <em>why</em> column addition works, not just how to do it. Once you see 34 as 30 + 4 and 25 as 20 + 5, the sum 59 is almost automatic.</p>
+<p>It also makes carrying predictable: when the ones add to more than nine, you have a bundle ready to move.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>Every number can be written in expanded form. Adding two numbers means adding their matching parts: tens + tens, ones + ones, then combining.</p>
+<p>34 + 25 = (30 + 4) + (20 + 5) = (30 + 20) + (4 + 5) = 50 + 9 = 59.</p>
+<p>This works because addition is associative and commutative: you may regroup and reorder addends without changing the total.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Add <strong>like places</strong>. A ten and a one are different units, just like 3 metres and 4 seconds cannot be added into 7 of anything.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Write each number as tens + ones. Add the tens, add the ones, then add the two results. If the ones sum is ten or more, split it into a ten and some ones before combining.</p>
+<p>For 47 + 25: tens 40 + 20 = 60; ones 7 + 5 = 12. Then 60 + 12 = 72. The 12 ones are one ten and two ones, which is why the written algorithm carries a 1 into the tens column.</p>
+<p>The column format is just this process written vertically. Line up the ones digits under each other and the tens digits under each other.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 47 + 25</h2>
+<div class="worked-example"><p>Add by place, then connect to the column method.</p><div class="example-step"><span class="step-num">1</span><div>Expand: 47 = 40 + 7 and 25 = 20 + 5.</div></div><div class="example-step"><span class="step-num">2</span><div>Add tens: 40 + 20 = 60.</div></div><div class="example-step"><span class="step-num">3</span><div>Add ones: 7 + 5 = 12.</div></div><div class="example-step"><span class="step-num">4</span><div>Combine: 60 + 12 = 72.</div></div><div class="example-step"><span class="step-num">5</span><div>Regroup the ones: 12 = 10 + 2, so the sum is 70 + 2 = 72. In columns, that 10 is the carried 1.</div></div></div><p class="example-result">The place-value method and the column method are the same reasoning in different layouts.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/addition-subtraction/adding-by-place.svg" data-png="../assets/images/addition-subtraction/adding-by-place.png" alt="The column addition 34 + 25 = 59, with 30 + 20 = 50 in the tens and 4 + 5 = 9 in the ones." loading="lazy">
+              </div>
+              <figcaption>Line up the places before adding. The tens column adds tens; the ones column adds ones.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Try it</p>
+<h2>Split, add, combine</h2>
+<p class="section-intro">Use expanded form on paper. Say each step aloud.</p>
+<ol class="practice-list"><li><p>36 + 42</p><details class="practice-answer"><summary>Show answer</summary><p>30 + 40 = 70; 6 + 2 = 8; 70 + 8 = 78.</p></details></li><li><p>58 + 27</p><details class="practice-answer"><summary>Show answer</summary><p>50 + 20 = 70; 8 + 7 = 15; 70 + 15 = 85.</p></details></li><li><p>Why can you add the tens separately from the ones?</p><details class="practice-answer"><summary>Show answer</summary><p>Because addition can be regrouped and reordered without changing the total: (50 + 8) + (20 + 7) = (50 + 20) + (8 + 7).</p></details></li></ol>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">What is 45 + 32 by place value?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That adds ones to ones but mixes up the tens. Try 40 + 30 and 5 + 2.">45 + 32 = 86</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 40 + 30 = 70 and 5 + 2 = 7, so 70 + 7 = 77.">77</button>
+                  <button class="option-btn" type="button" data-hint="That is 4 + 5 + 3 + 2, which ignores place entirely.">14</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">In 47 + 25, the ones add to 12. What does the 1 in 12 become?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 12 ones is 1 ten and 2 ones. The ten joins the tens column.">One ten, carried to the tens place</button>
+                  <button class="option-btn" type="button" data-hint="A hundred needs ten tens. 12 ones is only one ten.">One hundred</button>
+                  <button class="option-btn" type="button" data-hint="The 1 is not discarded. Its value has to go somewhere.">Nothing; it is dropped</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Misaligned columns.</strong> Write the ones under the ones. 45 + 3 is 48, not 75.</li>
+<li><strong>Adding a ten to a one.</strong> 30 + 4 is 34: the parts keep their place.
+</li>
+<li><strong>Ignoring an overflow in the ones.</strong> If the ones exceed 9, regroup before writing the answer.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>64 + 28 using expanded form.</p><details class="practice-answer"><summary>Show answer</summary><p>60 + 20 = 80; 4 + 8 = 12; 80 + 12 = 92.</p></details></li><li><p>Which is greater: 39 + 41 or 40 + 40?</p><details class="practice-answer"><summary>Show answer</summary><p>They are equal: 39 + 41 = 80 and 40 + 40 = 80. One addend loses 1 while the other gains 1.</p></details></li><li><p>Explain why 27 + 15 and 20 + 10 + 7 + 5 are the same.</p><details class="practice-answer"><summary>Show answer</summary><p>Expanded form is just a regrouping of the same addends. The total does not change.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Use place-value mats or base-ten blocks for the first few
+                  examples. Say “three tens plus two tens is five tens” while
+                  pointing at the blocks. Then move to expanded form on paper.
+                </p>
+                <p>
+                  When a child adds 45 + 32 and gets 86, ask them to read each
+                  digit with its place. The error usually becomes obvious.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Add like places: tens with tens, ones with ones.</li><li>Expanded form explains the column algorithm.</li><li>When ones exceed nine, regroup a ten.</li><li>Place-value parts keep their units.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-3"><span class="nav-direction">← Previous module</span><span>Strategies</span></a>
+<button class="complete-btn" type="button" data-complete="4" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-5"><span class="nav-direction">Next module →</span><span>Subtracting</span></a>
+</footer>
+</div>
+</article>
+<article class="lesson-module" id="module-5" data-module="5" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 05 · Subtracting</p>
+<h1 class="lesson-title">Subtracting by place value</h1>
+<p class="lesson-subtitle">Tens from tens, ones from ones, then combine the parts.</p>
+<div class="lesson-meta"><span>9 min read</span><span>18 min with practice</span><span>Ages 7–12</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Decompose numbers to subtract by place</span></li><li><span class="objective-num">2</span><span>Keep the whole first when subtracting</span></li><li><span class="objective-num">3</span><span>Recognize when a place is too small</span></li><li><span class="objective-num">4</span><span>Check a difference by adding back</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Subtraction by place value mirrors addition by place value, but with one extra rule: you must start from the whole. It makes the written algorithm understandable and prepares you for borrowing, where a place is not large enough.
+
+</p>
+<p>It also supports mental subtraction: 68 − 25 is easy when you see 60 − 20 and 8 − 5.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>Expand both numbers, subtract matching places, then combine. 68 − 25 = (60 + 8) − (20 + 5) = (60 − 20) + (8 − 5) = 40 + 3 = 43.</p>
+<p>The method works only while every top digit is at least as large as the digit below it. When it is not, you need to regroup: that is borrowing.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Subtraction is not commutative. The whole comes first. 68 − 25 is not 25 − 68.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Write the number you start with (the whole) first. Expand it. Expand the part you are removing. Subtract tens from tens and ones from ones. Combine the results.
+
+</p>
+<p>If a ones digit is too small, as in 52 − 27, you cannot do 2 − 7 with whole-number counters. Regroup one ten into ten ones: 52 becomes 4 tens and 12 ones. Then 12 − 7 = 5 and 40 − 20 = 20, giving 25.</p>
+<p>Always check by adding the difference back to the part: 25 + 27 = 52.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 86 − 43</h2>
+<div class="worked-example"><p>Subtract by place and check the answer.</p><div class="example-step"><span class="step-num">1</span><div>Expand: 86 = 80 + 6 and 43 = 40 + 3.</div></div><div class="example-step"><span class="step-num">2</span><div>Subtract tens: 80 − 40 = 40.</div></div><div class="example-step"><span class="step-num">3</span><div>Subtract ones: 6 − 3 = 3.</div></div><div class="example-step"><span class="step-num">4</span><div>Combine: 40 + 3 = 43.</div></div><div class="example-step"><span class="step-num">5</span><div>Check: 43 + 43 = 86. Correct.</div></div></div><p class="example-result">The check uses the inverse operation, which is the most reliable test for a subtraction.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/addition-subtraction/subtracting-by-place.svg" data-png="../assets/images/addition-subtraction/subtracting-by-place.png" alt="The column subtraction 68 − 25 = 43, with 60 − 20 = 40 and 8 − 5 = 3." loading="lazy">
+              </div>
+              <figcaption>Subtract like places and combine. Both top digits are large enough here, so no regrouping is needed.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Try it</p>
+<h2>Subtract, then add back</h2>
+<p class="section-intro">Use expanded form, and check every answer with addition.</p>
+<ol class="practice-list"><li><p>74 − 32</p><details class="practice-answer"><summary>Show answer</summary><p>70 − 30 = 40; 4 − 2 = 2; total 42. Check: 42 + 32 = 74.</p></details></li><li><p>95 − 61</p><details class="practice-answer"><summary>Show answer</summary><p>90 − 60 = 30; 5 − 1 = 4; total 34. Check: 34 + 61 = 95.</p></details></li><li><p>Try 52 − 27. What goes wrong in the ones place, and what could you do?</p><details class="practice-answer"><summary>Show answer</summary><p>2 − 7 is negative. Regroup a ten: 52 = 4 tens + 12 ones. Then 12 − 7 = 5 and 40 − 20 = 20, so the answer is 25.</p></details></li></ol>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">What is 76 − 34 by place value?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 70 − 30 = 40 and 6 − 4 = 2, so 42.">42</button>
+                  <button class="option-btn" type="button" data-hint="That flips the order: 34 − 76 is negative. Subtraction starts from the whole.">−42</button>
+                  <button class="option-btn" type="button" data-hint="That adds the numbers instead of subtracting.">110</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Why can you not simply do 2 − 7 in 52 − 27?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 2 ones cannot cover 7 ones, so you regroup a ten into ten ones first.">Because 2 ones is smaller than 7 ones</button>
+                  <button class="option-btn" type="button" data-hint="Both numbers are positive. The issue is within the ones place.">Because the numbers are negative</button>
+                  <button class="option-btn" type="button" data-hint="Place order matters for which digit is on top, but the direct problem is the size of the ones digit.">Because 7 is an odd number</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Subtracting the smaller digit from the larger in each column.</strong> That silently flips the order and gives a wrong answer.</li>
+<li><strong>Forgetting to reduce the tens after borrowing.</strong> If a ten becomes ten ones, the tens digit drops by one.</li>
+<li><strong>Skipping the check.</strong> Adding the difference back catches most errors in seconds.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>63 − 21</p><details class="practice-answer"><summary>Show answer</summary><p>42. Check: 42 + 21 = 63.</p></details></li><li><p>80 − 26</p><details class="practice-answer"><summary>Show answer</summary><p>Regroup: 7 tens + 10 ones. 10 − 6 = 4 and 70 − 20 = 50, so 54. Check: 54 + 26 = 80.</p></details></li><li><p>A class has 32 students. 18 are girls. How many are boys?</p><details class="practice-answer"><summary>Show answer</summary><p>32 − 18 = 14 boys. Check: 14 + 18 = 32.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Keep base-ten blocks nearby. If a child writes 7 − 2 in a
+                  column where the top digit is 2, ask them to build the number
+                  and try the exchange physically.
+                </p>
+                <p>
+                  The phrase “start from the whole” prevents a large share of
+                  errors. Have them say it before writing the first digit.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Subtract like places, starting from the whole.</li><li>A place that is too small must be regrouped.</li><li>Adding the difference back checks the work.</li><li>Subtraction is not commutative.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-4"><span class="nav-direction">← Previous module</span><span>Adding</span></a>
+<button class="complete-btn" type="button" data-complete="5" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-6"><span class="nav-direction">Next module →</span><span>Carrying</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-6" data-module="6" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 06 · Carrying</p>
+<h1 class="lesson-title">Carrying: the ones overflow</h1>
+<p class="lesson-subtitle">When a column adds to ten or more, regroup a ten and carry it left.</p>
+<div class="lesson-meta"><span>9 min read</span><span>18 min with lab</span><span>Ages 7–12</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Explain why carrying is regrouping</span></li><li><span class="objective-num">2</span><span>Carry correctly from ones to tens</span></li><li><span class="objective-num">3</span><span>Keep the column layout aligned</span></li><li><span class="objective-num">4</span><span>Check a sum with an estimate</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>The written addition algorithm is fast, but only if the carried digit means something. Carrying is not a magic mark above the tens column: it is the ten you bundled when the ones went past nine.</p>
+<p>Understanding it prevents the classic errors of forgetting the carry or carrying to the wrong column.
+
+</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>Each column may hold only one digit, 0 through 9. If a column sums to 12, you write 2 and carry 1 ten to the next column on the left. You have exchanged ten units for one unit of the next size.
+
+</p>
+<p>47 + 25: 7 + 5 = 12, write 2 ones, carry 1 ten. Then 4 + 2 + 1 = 7 tens. The answer is 72.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Carrying is <strong>bundling</strong>: ten ones become one ten, ten tens become one hundred. The carry records the bundle.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Line up the digits by place. Add the ones column. If the total is 10 or more, write the ones digit and carry the tens digit to the top of the next column. Add the tens column, including any carry. Repeat for hundreds.
+
+</p>
+<p>Keep the carry small and above the column it belongs to. Crossing out and rewriting digits is fine, but a clear record prevents mistakes.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 47 + 25</h2>
+<div class="worked-example"><p>Follow the carry column by column.</p><div class="example-step"><span class="step-num">1</span><div>Ones: 7 + 5 = 12. Write 2 in the ones place.</div></div><div class="example-step"><span class="step-num">2</span><div>12 is 1 ten + 2 ones. Carry the 1 to the tens column.</div></div><div class="example-step"><span class="step-num">3</span><div>Tens: 4 + 2 + 1 (the carry) = 7. Write 7.</div></div><div class="example-step"><span class="step-num">4</span><div>Result: 72.</div></div><div class="example-step"><span class="step-num">5</span><div>Estimate: 47 is about 50 and 25 is about 25, so the sum should be about 75. 72 is reasonable.</div></div></div><p class="example-result">The carry is a ten, so it belongs in the tens column. Writing it above the ones column is a common careless error.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/addition-subtraction/carrying.svg" data-png="../assets/images/addition-subtraction/carrying.png" alt="The column addition 47 + 25 = 72. The ones add to 12, so 1 ten is carried above the tens column." loading="lazy">
+              </div>
+              <figcaption>7 + 5 = 12: write 2 ones, carry 1 ten. Then 4 + 2 + 1 = 7 tens.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Interactive lab</p>
+<h2>Try it: carry step by step</h2>
+<p class="section-intro">A two-digit addition appears. Press the button to work one column at a time and watch the carry appear.</p>
+<div class="interactive" id="carry-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"></path><path d="m16 14 4 4-4 4" transform="translate(0 -4)"></path></svg>
+                  Column addition
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Work from the ones column left. When the ones reach ten or
+                  more, regroup before adding the tens.
+                </p>
+                <div class="column-math" id="carry-board"></div>
+                <p class="feedback" id="carry-feedback" aria-live="polite"></p>
+                <div class="widget-controls">
+                  <button class="btn-small btn-solid" id="carry-step" type="button">Add the ones</button>
+                  <button class="btn-small" id="carry-new" type="button">New problem</button>
+                </div>
+              </div>
+            </div>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">In 38 + 46, the ones add to 14. What do you write, and what do you carry?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — write 4 ones and carry 1 ten, then add the tens: 3 + 4 + 1 = 8, giving 84.">Write 4, carry 1 ten</button>
+                  <button class="option-btn" type="button" data-hint="14 has 1 ten and 4 ones. The 1 moves left; the 4 stays.">Write 1, carry 4 tens</button>
+                  <button class="option-btn" type="button" data-hint="You cannot write two digits in the ones column. Regroup first.">Write 14, carry nothing</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which estimate best checks 47 + 25 = 72?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="Rounding both to the nearest ten gives about 50 + 30 = 80, not 60.">About 60</button>
+                  <button class="option-btn" type="button" data-hint="That is far too large; the largest possible sum here is under 100.">About 700</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 47 is near 50 and 25 is near 30, so the sum is near 80, and 72 is plausible.">About 80</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Forgetting the carry.</strong> After regrouping, the ten must be added to the next column.</li>
+<li><strong>Carrying to the ones column.</strong> The carry moves left, to the next larger place.</li>
+<li><strong>Writing a two-digit total in one column.</strong> Write the ones digit and carry the rest.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>56 + 39</p><details class="practice-answer"><summary>Show answer</summary><p>6 + 9 = 15: write 5, carry 1. Tens: 5 + 3 + 1 = 9. Answer: 95.</p></details></li><li><p>24 + 47 + 18</p><details class="practice-answer"><summary>Show answer</summary><p>Ones: 4 + 7 + 8 = 19: write 9, carry 1. Tens: 2 + 4 + 1 + 1 = 9. Answer: 89.</p></details></li><li><p>Explain why carrying does not change the value of the sum.</p><details class="practice-answer"><summary>Show answer</summary><p>Ten ones and one ten are equal, so moving the ten to the tens column just renames the same quantity.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Do the first examples with base-ten blocks: physically bundle
+                  ten ones into a ten and move it to the tens column. Then make
+                  the same move on paper, in the same order.
+                </p>
+                <p>
+                  If a child forgets carries, have them say “write the ones,
+                  carry the tens” while pointing. Consistent language helps more
+                  than repeated corrections.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Carrying is bundling ten units into one larger unit.</li><li>Write the ones digit and carry the remaining tens.</li><li>Add the carry in the next column to the left.</li><li>Estimate first so the exact answer can be checked.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-5"><span class="nav-direction">← Previous module</span><span>Subtracting</span></a>
+<button class="complete-btn" type="button" data-complete="6" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-7"><span class="nav-direction">Next module →</span><span>Borrowing</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-7" data-module="7" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 07 · Borrowing</p>
+<h1 class="lesson-title">Borrowing: the ones are too small</h1>
+<p class="lesson-subtitle">Regroup one ten into ten ones so every column can be subtracted.</p>
+<div class="lesson-meta"><span>9 min read</span><span>18 min with lab</span><span>Ages 7–12</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Explain borrowing as renaming</span></li><li><span class="objective-num">2</span><span>Regroup a ten into ten ones correctly</span></li><li><span class="objective-num">3</span><span>Keep the total value unchanged</span></li><li><span class="objective-num">4</span><span>Connect borrowing to the place-value model</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Borrowing is the step where many students stop understanding and start following rules. It deserves the same explanation as carrying: you are renaming, not stealing. One ten becomes ten ones, and the total stays the same.</p>
+<p>The same idea appears later with fractions (“borrow one whole”) and with negative numbers.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>You may not subtract a larger digit from a smaller one in a column. Regroup first: take one unit from the next place on the left and exchange it for ten of the current unit.
+
+</p>
+<p>52 − 27: 52 = 5 tens + 2 ones = 4 tens + 12 ones. Now 12 − 7 = 5 and 4 − 2 = 2, so the difference is 25.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Borrowing changes the <strong>name</strong>, not the value: 5 tens + 2 ones and 4 tens + 12 ones are both 52.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Line up by place. If the ones digit on top is smaller than the ones digit below, borrow one ten from the tens column: reduce the tens digit by 1 and add 10 to the ones digit. Then subtract the ones.
+
+</p>
+<p>Continue left. In a number with a zero in the tens place, such as 300 − 158, you may need to regroup across more than one column: 300 = 2 hundreds + 9 tens + 10 ones.</p>
+<p>Check with addition: difference + part = whole.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 52 − 27</h2>
+<div class="worked-example"><p>Regroup once, then subtract.</p><div class="example-step"><span class="step-num">1</span><div>Ones: 2 − 7 is not possible with whole counters.</div></div><div class="example-step"><span class="step-num">2</span><div>Borrow 1 ten: 5 tens + 2 ones becomes 4 tens + 12 ones.</div></div><div class="example-step"><span class="step-num">3</span><div>Ones: 12 − 7 = 5.</div></div><div class="example-step"><span class="step-num">4</span><div>Tens: 4 − 2 = 2.</div></div><div class="example-step"><span class="step-num">5</span><div>Difference: 25. Check: 25 + 27 = 52.</div></div></div><p class="example-result">The check is essential: it proves the regroup preserved the total.
+
+</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/addition-subtraction/borrowing.svg" data-png="../assets/images/addition-subtraction/borrowing.png" alt="The column subtraction 52 − 27 = 25. One ten is borrowed so the ones become 12 and the tens become 4." loading="lazy">
+              </div>
+              <figcaption>52 is renamed as 4 tens and 12 ones. The value is still 52, but now the ones can be subtracted.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Interactive lab</p>
+<h2>Try it: borrow step by step</h2>
+<p class="section-intro">A two-digit subtraction appears where the ones are too small. Press the button to regroup, then finish the subtraction.</p>
+<div class="interactive" id="borrow-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 6H10M20 12H4M20 18h7"></path><path d="m7 9-3 3 3 3" transform="translate(0 3)"></path></svg>
+                  Column subtraction
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  If the top ones digit is too small, regroup one ten before
+                  subtracting.
+                </p>
+                <div class="column-math" id="borrow-board"></div>
+                <p class="feedback" id="borrow-feedback" aria-live="polite"></p>
+                <div class="widget-controls">
+                  <button class="btn-small btn-solid" id="borrow-step" type="button">Regroup 1 ten</button>
+                  <button class="btn-small" id="borrow-new" type="button">New problem</button>
+                </div>
+              </div>
+            </div>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">For 63 − 28, what is 63 renamed as before subtracting?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That keeps 3 ones, which is still too small to subtract 8.">6 tens + 3 ones</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — borrow one ten: 5 tens + 13 ones. The total is still 63.">5 tens + 13 ones</button>
+                  <button class="option-btn" type="button" data-hint="That changed the value to 53. Borrowing must preserve the total.">5 tens + 3 ones</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">What is the best check for 52 − 27 = 25?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="52 + 27 does not check a difference; it makes a new sum.">52 + 27 = 79</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — difference + part = whole: 25 + 27 = 52.">25 + 27 = 52</button>
+                  <button class="option-btn" type="button" data-hint="27 − 25 = 2 tells you the gap between the part and the difference, not whether the whole is right.">27 − 25 = 2</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Forgetting to reduce the tens digit.</strong> Borrowing is an exchange: the ten leaves the tens column.
+</li>
+<li><strong>Borrowing without needing to.</strong> If the top digit is already large enough, subtract directly.</li>
+<li><strong>Giving up at a zero.</strong> Regroup across zeros one column at a time.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>71 − 46</p><details class="practice-answer"><summary>Show answer</summary><p>71 = 6 tens + 11 ones. 11 − 6 = 5 and 60 − 40 = 20, so 25. Check: 25 + 46 = 71.</p></details></li><li><p>90 − 38</p><details class="practice-answer"><summary>Show answer</summary><p>90 = 8 tens + 10 ones. 10 − 8 = 2 and 80 − 30 = 50, so 52. Check: 52 + 38 = 90.</p></details></li><li><p>305 − 158</p><details class="practice-answer"><summary>Show answer</summary><p>305 = 2 hundreds + 9 tens + 15 ones. 15 − 8 = 7; 9 − 5 = 4; 2 − 1 = 1. Answer: 147. Check: 147 + 158 = 305.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Use the word “exchange” alongside “borrow.” Exchange is more
+                  accurate: a ten is traded for ten ones. Have the child show the
+                  total before and after the trade.
+                </p>
+                <p>
+                  If they get stuck on zeros, start with 20 − 3, then 200 − 30,
+                  then 300 − 158. The pattern of crossing a zero is the same.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Borrowing is renaming one ten as ten ones.</li><li>The total value does not change.</li><li>Reduce the tens digit after borrowing.</li><li>Check with difference + part = whole.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-6"><span class="nav-direction">← Previous module</span><span>Carrying</span></a>
+<button class="complete-btn" type="button" data-complete="7" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-8"><span class="nav-direction">Next module →</span><span>Word problems</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-8" data-module="8" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 08 · Word problems</p>
+<h1 class="lesson-title">Which operation is the story asking for?</h1>
+<p class="lesson-subtitle">Join, compare, or find a missing part before you calculate.</p>
+<div class="lesson-meta"><span>8 min read</span><span>17 min with practice</span><span>Ages 6–12</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Identify what is known and unknown in a story</span></li><li><span class="objective-num">2</span><span>Match a story to a model</span></li><li><span class="objective-num">3</span><span>Choose addition or subtraction deliberately</span></li><li><span class="objective-num">4</span><span>Check the answer against the story</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Word problems are where arithmetic meets the world. The numbers are usually easy; the hard part is deciding what they mean. Students who rush to add every number they see need a reliable routine, not more worksheets.
+
+</p>
+<p>The same reasoning transfers to algebra, where the story becomes an equation with an unknown.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>Every addition/subtraction story is one of three structures: <strong>join</strong> (parts combine), <strong>separate</strong> (a part leaves), or <strong>compare</strong> (two quantities are measured against each other). A missing part can appear in any of them.
+
+</p>
+<p>Find the whole and the parts first. If the whole is missing, add. If a part is missing, subtract.
+
+</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Sketch the story as a number bond before choosing an operation. The operation is determined by <strong>which box is empty</strong>.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Step 1: retell the story in your own words. Step 2: name the quantities and their units. Step 3: decide what is known and what is asked. Step 4: draw a bond or bar model. Step 5: compute. Step 6: check that the answer makes sense in the story.
+
+</p>
+<p>Watch for comparison language. “Mia has 5 more than Ana” tells you the difference, not the total. “How many more?” asks for the difference, so subtract.
+
+</p>
+<p>Also watch for misleading words. “Left” usually means subtraction, but “how many are left to finish?” can be a missing-part problem that is still subtraction. The model, not the keyword, decides.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: three stories, one set of numbers</h2>
+<div class="worked-example"><p>Use 12 and 8 to tell three different stories.</p><div class="example-step"><span class="step-num">1</span><div>Join: “Mia has 12 stickers and gets 8 more.” Whole missing → 12 + 8 = 20.</div></div><div class="example-step"><span class="step-num">2</span><div>Compare: “Mia has 12 and Ana has 8.” Difference missing → 12 − 8 = 4.</div></div><div class="example-step"><span class="step-num">3</span><div>Missing part: “12 stickers total, 8 are red.” Other part missing → 12 − 8 = 4.</div></div><div class="example-step"><span class="step-num">4</span><div>Check each answer against its story: 20 stickers in all, 4 more for Mia, 4 not red.</div></div></div><p class="example-result">The numbers were identical. The stories, and therefore the operations, were not.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/addition-subtraction/word-problems.svg" data-png="../assets/images/addition-subtraction/word-problems.png" alt="Three cards: a joining problem modeled by 12 + 8 = 20, a comparing problem modeled by 12 − 8 = 4, and a missing-part problem modeled by 8 + ? = 12." loading="lazy">
+              </div>
+              <figcaption>Join → add. Remove, compare, or find a missing part → subtract. The structure of the story chooses the operation.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Try it</p>
+<h2>Sort by structure</h2>
+<p class="section-intro">For each story, name the structure and the operation before solving.</p>
+<ol class="practice-list"><li><p>“There are 14 birds and 9 fly away.”</p><details class="practice-answer"><summary>Show answer</summary><p>Separate. A part leaves: 14 − 9 = 5 birds remain.</p></details></li><li><p>“A box has 25 crayons. Another box has 18.”</p><details class="practice-answer"><summary>Show answer</summary><p>Could be join (total 43) or compare (7 more). The question decides; here you would ask which is intended.</p></details></li><li><p>“Sam read 18 pages. The book has 30.”</p><details class="practice-answer"><summary>Show answer</summary><p>Missing part: 30 − 18 = 12 pages left.</p></details></li></ol>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">A jar has 24 cookies. 15 are eaten. How many remain?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — a part is removed, so subtract: 24 − 15 = 9.">24 − 15 = 9</button>
+                  <button class="option-btn" type="button" data-hint="Adding would give the total if more cookies arrived. Here they are eaten.">24 + 15 = 39</button>
+                  <button class="option-btn" type="button" data-hint="15 is the part eaten, not the part remaining.">15</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Mia has 12 stickers, Ana has 8. How many more does Mia have?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="“More” here asks for the difference, not a combined total.">12 + 8 = 20</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — this is a comparison, so subtract: 12 − 8 = 4.">12 − 8 = 4</button>
+                  <button class="option-btn" type="button" data-hint="8 is only Ana's amount. The question is how many more Mia has.">8</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Using keywords only.</strong> “More” can signal addition or comparison. Model the story.
+</li>
+<li><strong>Answering a different question.</strong> Underline what is asked before computing.</li>
+<li><strong>Ignoring units.</strong> 9 could mean cookies, pages, or people. The unit is part of the answer.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>A team scored 45 points. Another scored 38. What is the difference?</p><details class="practice-answer"><summary>Show answer</summary><p>Compare: 45 − 38 = 7 points.</p></details></li><li><p>There were 29 people on a bus. 12 got off. How many stayed?</p><details class="practice-answer"><summary>Show answer</summary><p>Separate: 29 − 12 = 17 people.</p></details></li><li><p>I have 16 stamps. I need 40 to fill the album page. How many more do I need?</p><details class="practice-answer"><summary>Show answer</summary><p>Missing part: 40 − 16 = 24 stamps.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Ask “what is the whole, and what are the parts?” before any
+                  arithmetic. Have the child draw a simple bond or bar model and
+                  label it with units.
+                </p>
+                <p>
+                  Compare stories that use the same numbers but different
+                  questions. This builds the habit of reading for structure
+                  instead of scanning for keywords.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Model the story before choosing an operation.</li><li>The whole and the parts determine the operation.</li><li>Comparison problems use subtraction even when they say “more.”</li><li>Check the answer against the story and its units.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-7"><span class="nav-direction">← Previous module</span><span>Borrowing</span></a>
+<button class="complete-btn" type="button" data-complete="8" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#final-challenge"><span class="nav-direction">Final challenge →</span><span>Show what you know</span></a>
+</footer>
+</div>
+</article>
+<section class="final-card final-view" id="final-challenge" data-view hidden aria-labelledby="final-title" data-success="Operation master! You can add and subtract with meaning, place value, and confidence.">
+          <p class="section-kicker">Put it all together</p>
+          <h2 id="final-title">Final challenge</h2>
+          <p>
+            Six questions that mix the whole course: meanings, fact families,
+            strategies, place-value methods, carrying, borrowing, and word
+            problems. Answer one at a time; every answer comes with an
+            explanation.
+          </p>
+
+          <div class="final-score" aria-live="polite">
+            <strong id="final-score">0 / 6</strong>
+            <span>correct</span>
+            <span class="final-message" id="final-message">
+              Work through the questions — the explanations are part of the
+              learning.
+            </span>
+          </div>
+
+          <div class="check final-quiz" id="final-quiz">
+            <div class="quiz-item">
+              <p class="check-question">
+                Which equation belongs to the fact family of 7, 9, and 16?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="16 is the whole, so it belongs on the answer side of an addition, not as a part.">16 + 7 = 9</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 16 is the whole; removing 9 leaves 7.">16 − 9 = 7</button>
+                <button class="option-btn" type="button" data-hint="7 + 9 makes 16, not 17.">7 + 9 = 17</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                Use make ten: 8 + 7 = ?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="8 needs 2 to reach ten; the leftover from 7 is 5.">13</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 8 + 2 = 10, and 7 splits into 2 + 5, so 10 + 5 = 15.">15</button>
+                <button class="option-btn" type="button" data-hint="That is 8 + 7 + 1. Check how much remains after reaching ten.">16</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                What is 46 + 38?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="6 + 8 = 14: write 4 and carry 1. Then 4 + 3 + 1 = 8.">74</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 6 + 8 = 14 (write 4, carry 1), then 4 + 3 + 1 = 8, giving 84.">84</button>
+                <button class="option-btn" type="button" data-hint="That drops the carried ten. The ones total was 14, not 4.">83</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                What is 72 − 35?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="Borrow a ten: 72 becomes 6 tens + 12 ones. Then 12 − 5 = 7.">47</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 72 = 6 tens + 12 ones. 12 − 5 = 7 and 6 − 3 = 3, so 37.">37</button>
+                <button class="option-btn" type="button" data-hint="That flips the digits in each column. Always subtract the lower digit from the upper one.">43</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                A shelf holds 53 books. 28 are taken. How many remain?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="Adding gives the total if more books arrived. Here books are removed.">53 + 28 = 81</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — a part is removed: 53 − 28 = 25, and 25 + 28 = 53 checks it.">53 − 28 = 25</button>
+                <button class="option-btn" type="button" data-hint="28 is the part taken, not the part remaining.">28</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                Which is the most reasonable estimate for 61 − 29?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="61 is about 60, not about 3. Round before subtracting.">3</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 61 is about 60 and 29 is about 30, so the difference is about 30.">30</button>
+                <button class="option-btn" type="button" data-hint="That is ten times too large. Both numbers are two-digit.">300</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="widget-controls">
+            <button class="btn-small" id="final-reset" type="button">
+              Reset challenge
+            </button>
+            <a class="btn-small" href="#module-1">Review the modules</a>
+          </div>
+        </section>
+        </div>
+      </div>
+    </div>
+
+<section class="reference-view" id="reference" data-view hidden>
+<div class="container reference-container">
+<header class="reference-header">
+<p class="section-kicker">Reference</p>
+<h1 tabindex="-1">Glossary &amp; research</h1>
+<p>The vocabulary of addition and subtraction, plus the research and teaching sources behind this course. Use the glossary when a term needs a precise definition; use the research list when you want to read further.</p>
+</header>
+<section class="glossary" id="glossary" aria-labelledby="glossary-title">
+          <p class="section-kicker">Language of operations</p>
+          <h2 class="section-title" id="glossary-title">Glossary</h2>
+          <dl class="glossary-grid">
+            <div class="glossary-item">
+              <dt>Sum</dt>
+              <dd>The result of an addition.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Addend</dt>
+              <dd>One of the numbers being added.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Difference</dt>
+              <dd>The result of a subtraction.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Whole</dt>
+              <dd>The total quantity in a part–part–whole relationship.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Part</dt>
+              <dd>One of the pieces that combine to make the whole.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Inverse operations</dt>
+              <dd>Operations that undo each other, such as addition and subtraction.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Fact family</dt>
+              <dd>Two addition and two subtraction equations that use the same three numbers.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Number bond</dt>
+              <dd>A part–part–whole diagram showing two parts that combine into a whole.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Make ten</dt>
+              <dd>A strategy that splits one addend so the other reaches 10.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Doubles</dt>
+              <dd>A sum with two equal addends, such as 6 + 6 = 12.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Regrouping</dt>
+              <dd>Exchanging ten of one unit for one of the next larger unit without changing the total.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Carrying</dt>
+              <dd>Regrouping in addition: ten ones become one ten, written above the next column.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Borrowing</dt>
+              <dd>Regrouping in subtraction: one ten becomes ten ones.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Expanded form</dt>
+              <dd>Writing a number as the sum of the values of its places, such as 47 = 40 + 7.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Commutative property</dt>
+              <dd>For addition, a + b = b + a. The order of addends does not change the sum.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Associative property</dt>
+              <dd>For addition, (a + b) + c = a + (b + c). Grouping does not change the sum.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Estimate</dt>
+              <dd>A nearby number used to judge whether an exact answer is reasonable.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Benchmark</dt>
+              <dd>A friendly reference number, such as 10 or 100, used for mental math and estimation.</dd>
+            </div>
+          </dl>
+        </section>
+<section class="references" id="references" aria-labelledby="references-title">
+          <p class="section-kicker">Where these ideas come from</p>
+          <h2 class="section-title" id="references-title">Research notes</h2>
+          <p class="course-intro-note">
+            The course sequence follows established research on how children
+            build addition and subtraction understanding. These sources informed
+            the modules, the visual models, and the teaching notes.
+          </p>
+          <ol>
+            <li>
+              Carpenter, T. P., &amp; Moser, J. M. (1984). The acquisition of
+              addition and subtraction concepts in grades one through three.
+              <em>Journal for Research in Mathematics Education, 15</em>(3),
+              179–202. — Semantic structures of word problems.
+            </li>
+            <li>
+              Fuson, K. C. (1992). Research on whole number addition and
+              subtraction. In D. A. Grouws (Ed.),
+              <em>Handbook of Research on Mathematics Teaching and Learning</em>
+              (pp. 243–275). Macmillan. — Strategies, models, and fluency.
+            </li>
+            <li>
+              Van de Walle, J. A. (2007).
+              <em>Elementary and Middle School Mathematics: Teaching
+              Developmentally</em> (6th ed.). Pearson. — Part–part–whole
+              reasoning and base-ten methods.
+            </li>
+            <li>
+              Clements, D. H., &amp; Sarama, J. (2014).
+              <em>Learning and Teaching Early Math: The Learning Trajectories
+              Approach</em> (2nd ed.). Routledge. — Early arithmetic
+              trajectories.
+            </li>
+            <li>
+              National Council of Teachers of Mathematics (2000).
+              <em>Principles and Standards for School Mathematics.</em> NCTM. —
+              Number and operation standards.
+            </li>
+            <li>
+              National Research Council (2001).
+              <em>Adding It Up: Helping Children Learn Mathematics.</em> National
+              Academy Press. — Conceptual understanding, fluency, and
+              strategic competence.
+            </li>
+          </ol>
+        </section>
+</div>
+</section>
+  </main>
+
+  <footer class="course-footer">
+    <div class="container course-footer-inner">
+      <p>MathCourse · Addition &amp; Subtraction · © <span id="year">2026</span></p>
+      <div class="footer-links">
+        <a href="../index.html#foundations">Back to the catalog</a>
+        <a href="#overview">Course map</a>
+        <a href="#reference">Glossary</a>
+        <a href="#reference">Research</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top" hidden>↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="../course.js"></script>
+  <script src="../addition-subtraction.js"></script>
+</body>
+</html>

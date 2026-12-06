@@ -4,10 +4,10 @@ A comprehensive, searchable catalog of **486 mathematics subjects** — from ear
 arithmetic to research-level mathematics. Built with plain HTML, CSS, and
 JavaScript, with no build step and no dependencies.
 
-The first two full courses are live: **Counting & Number Sense** and
-**Place Value**. Both are reading-first, one-module-at-a-time courses with
-worked examples, labs, checks, teaching notes, saved progress, and a final
-challenge.
+The first three full courses are live: **Counting & Number Sense**,
+**Place Value**, and **Addition & Subtraction**. Each is a reading-first,
+one-module-at-a-time course with worked examples, labs, checks, teaching notes,
+saved progress, and a final challenge.
 
 **Live site:** https://mathcourseapp.vercel.app  
 **Source:** https://github.com/Anonymousyasin/math-course  
@@ -62,18 +62,18 @@ arithmetic connects upward to algebra, analysis, topology, and modern research.
 - ⚡ **Zero dependencies** — static HTML, CSS, and vanilla JS
 - 🧭 **Accessible** — semantic sections, keyboard focus states, ARIA labels,
   reduced-motion support
-- 🎓 **Two full courses** — Counting & Number Sense (9 modules, 8 labs,
-  19 check questions) and Place Value (8 modules, 3 labs, 16 check questions),
-  each with worked examples, practice with answers, teaching notes, a
-  6-question final challenge, glossary, research notes, and browser-saved
-  progress
+- 🎓 **Three full courses** — Counting & Number Sense (9 modules, 8 labs,
+  19 check questions), Place Value (8 modules, 3 labs, 16 check questions), and
+  Addition & Subtraction (8 modules, 4 labs, 16 check questions), each with
+  worked examples, practice with answers, teaching notes, a 6-question final
+  challenge, glossary, research notes, and browser-saved progress
 - 🗺️ **Guided navigation** — course map, deep links (`#module-3`), previous and
   next controls, and a resume button that opens the first unfinished module
 
-The Counting & Number Sense and Place Value cards open their courses. Other
-subject cards are placeholders for now: clicking one shows a “coming soon”
-notice. The catalog is the foundation for the remaining course pages, lessons,
-and exercises.
+The Counting & Number Sense, Place Value, and Addition & Subtraction cards open
+their courses. Other subject cards are placeholders for now: clicking one shows
+a “coming soon” notice. The catalog is the foundation for the remaining course
+pages, lessons, and exercises.
 
 ### Counting & Number Sense course
 
@@ -113,17 +113,38 @@ such as `#module-5`.
 | 07 · Regroup, rename, reuse | Equivalent-name practice |
 | 08 · Place value at work | Real-world data reasoning |
 
-Progress is stored under `mathcourse-place-value-progress-v1`. The two courses
-keep separate progress records.
+Progress is stored under `mathcourse-place-value-progress-v1`. The courses keep
+separate progress records.
+
+### Addition & Subtraction course
+
+Open the card on the catalog, or go directly to
+`courses/addition-and-subtraction.html`. It supports deep links such as
+`#module-4`.
+
+| Module | Interactive |
+| --- | --- |
+| 01 · Join and take away | Act-out practice with counters |
+| 02 · Fact families | Fact-family finder |
+| 03 · Make ten and doubles | Tap-to-fill ten-frame |
+| 04 · Adding by place value | Expanded-form practice |
+| 05 · Subtracting by place value | Expanded-form practice |
+| 06 · Carrying | Step-by-step column addition |
+| 07 · Borrowing | Step-by-step column subtraction |
+| 08 · Word problems | Structure-sorting practice |
+
+Progress is stored under `mathcourse-addition-subtraction-progress-v1`.
 
 ### Course illustrations
 
 The Counting course ships with ten custom SVG illustrations in
-`assets/images/counting/`, and the Place Value course with nine in
-`assets/images/place-value/`. Each `<img>` displays its SVG immediately and
-probes for a matching PNG, so AI-generated replacements can be dropped in
-without code changes or a broken-image flash. Detailed, palette-matched prompts
-for the Counting images are in [`IMAGE-PROMPTS.md`](IMAGE-PROMPTS.md).
+`assets/images/counting/`, the Place Value course with nine in
+`assets/images/place-value/`, and the Addition & Subtraction course with nine
+in `assets/images/addition-subtraction/`. Each `<img>` displays its SVG
+immediately and probes for a matching PNG, so AI-generated replacements can be
+dropped in without code changes or a broken-image flash. Detailed,
+palette-matched prompts for the Counting images are in
+[`IMAGE-PROMPTS.md`](IMAGE-PROMPTS.md).
 
 ---
 
@@ -166,16 +187,20 @@ math-course/
 ├── app.js              # Rendering, search/filtering, theme, interactions
 ├── courses/
 │   ├── counting-and-number-sense.html
-│   └── place-value.html
+│   ├── place-value.html
+│   └── addition-and-subtraction.html
 ├── course.css          # Course components: labs, quizzes, controls
 ├── course-reader.css   # Reading edition: single-module layout and typography
 ├── course.js           # Router, progress, labs, quiz engine, image fallback
 ├── place-value.css     # Place Value charts, digit explorer, comparison lab
 ├── place-value.js      # Place Value labs
+├── addition-subtraction.css  # Fact families, column math, ten-frame lab
+├── addition-subtraction.js   # Addition & Subtraction labs
 ├── assets/
 │   └── images/
 │       ├── counting/   # 10 SVG illustrations (+ generated PNG replacements)
-│       └── place-value/ # 9 SVG illustrations (+ generated PNG replacements)
+│       ├── place-value/ # 9 SVG illustrations (+ generated PNG replacements)
+│       └── addition-subtraction/ # 9 SVG illustrations (+ PNG replacements)
 ├── IMAGE-PROMPTS.md    # Brand-consistent prompts for all course images
 └── README.md
 ```
@@ -196,6 +221,7 @@ Counts, filters, and the catalog totals update automatically.
 
 - [x] First complete course page: Counting & Number Sense
 - [x] Second complete course page: Place Value
+- [x] Third complete course page: Addition & Subtraction
 - [x] Interactive labs, module checks, and saved progress
 - [ ] Course pages for the remaining 485 subjects
 - [ ] Learning paths across levels

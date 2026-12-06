@@ -1,0 +1,228 @@
+/* ==========================================================================
+   Addition & Subtraction — course-specific components
+   ========================================================================== */
+
+/* Fact family ------------------------------------------------------------- */
+
+.fact-stage {
+  display: grid;
+  gap: 16px;
+}
+
+.fact-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.fact-number {
+  display: grid;
+  place-items: center;
+  width: clamp(64px, 16vw, 88px);
+  aspect-ratio: 1;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 5vw, 2.2rem);
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+}
+
+.fact-number.whole {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+  color: var(--accent);
+}
+
+.fact-question {
+  margin: 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+.fact-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.fact-options .option-btn {
+  justify-content: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.fact-family-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fact-family-list li {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-2);
+  font-weight: 700;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.fact-family-list:empty {
+  display: none;
+}
+
+/* Make-ten frame ---------------------------------------------------------- */
+
+.make-ten-stage {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+}
+
+.make-ten-problem {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 6vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.make-ten-frame .tenframe-cell {
+  cursor: pointer;
+}
+
+.make-ten-frame .tenframe-cell.fixed {
+  cursor: default;
+}
+
+.make-ten-frame .tenframe-cell.fixed .dot,
+.make-ten-frame .tenframe-cell.moved .dot {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.make-ten-frame .tenframe-cell .dot {
+  opacity: 0;
+  transform: scale(0.4);
+  transition: opacity 140ms ease, transform 140ms ease;
+}
+
+.make-ten-frame .tenframe-cell.moved .dot {
+  background: var(--accent);
+}
+
+.make-ten-left {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Column math ------------------------------------------------------------- */
+
+.column-math {
+  overflow-x: auto;
+  padding: 10px 4px;
+}
+
+.column-grid {
+  display: grid;
+  grid-template-columns: 44px repeat(3, minmax(44px, 64px));
+  justify-content: center;
+  gap: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.column-cell {
+  display: grid;
+  place-items: center;
+  min-height: 42px;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.column-head {
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.column-label {
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.column-term {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.column-sum {
+  border-top: 2px solid var(--border-strong);
+  border-radius: 0;
+}
+
+.column-carry {
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.column-carry.is-active {
+  animation: carry-pop 240ms ease;
+}
+
+.column-cell.is-new {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.column-cell.is-crossed {
+  color: var(--faint);
+  text-decoration: line-through;
+}
+
+@keyframes carry-pop {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.column-note {
+  margin: 8px 0 0;
+  color: var(--faint);
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+@media (max-width: 560px) {
+  .fact-options,
+  .fact-family-list {
+    grid-template-columns: 1fr;
+  }
+
+  .column-grid {
+    grid-template-columns: 30px repeat(3, minmax(38px, 52px));
+    gap: 4px;
+  }
+
+  .column-cell {
+    min-height: 36px;
+    font-size: 1.2rem;
+  }
+}

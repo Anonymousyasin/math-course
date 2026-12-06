@@ -94,6 +94,11 @@
       id: "place-value",
       modules: 8,
     },
+    "Addition & Subtraction": {
+      href: "courses/addition-and-subtraction.html",
+      id: "addition-and-subtraction",
+      modules: 8,
+    },
   };
 
   function createSubjectCard(level, name, strand) {
