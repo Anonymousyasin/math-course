@@ -1,0 +1,131 @@
+/*
+ * Concept registry data for the mathematical knowledge graph.
+ *
+ * Every concept has a stable id, a subject (matched to data.js where
+ * possible), a level, a topic, and prerequisite concept ids. Adding a
+ * concept is a data change only.
+ */
+(function (global) {
+  "use strict";
+
+  const c = (id, name, subject, level, topic, description, prereqs = [], related = []) => ({
+    id: `concept:${id}`,
+    name,
+    subject,
+    level,
+    topic,
+    description,
+    prerequisites: prereqs.map((p) => `concept:${p}`),
+    related: related.map((p) => `concept:${p}`),
+  });
+
+  global.MC_CONCEPTS = [
+    /* Early Foundations ------------------------------------------------ */
+    c("counting", "Counting", "Counting & Number Sense", "foundations", "Number", "One-to-one matching and cardinality."),
+    c("pattern", "Patterns", "Patterns & Sequences", "foundations", "Algebra", "Recognizing and extending regular structure.", ["counting"]),
+    c("place-value", "Place value", "Place Value", "foundations", "Number", "A digit's value depends on its position.", ["counting"]),
+    c("addition", "Addition", "Addition & Subtraction", "foundations", "Operations", "Joining quantities into a total.", ["counting"]),
+    c("subtraction", "Subtraction", "Addition & Subtraction", "foundations", "Operations", "Removing, comparing, or finding a missing part.", ["addition"]),
+    c("multiplication", "Multiplication", "Multiplication & Division", "foundations", "Operations", "Combining equal groups.", ["addition", "place-value"]),
+    c("division", "Division", "Multiplication & Division", "foundations", "Operations", "Splitting into equal groups or finding group count.", ["multiplication", "subtraction"]),
+    c("fact-family", "Fact families", "Multiplication & Division", "foundations", "Operations", "Related multiplication and division facts.", ["multiplication", "division"]),
+    c("even-odd", "Even and odd", "Even, Odd & Prime Numbers", "foundations", "Number", "Parity of whole numbers.", ["counting"]),
+    c("fraction", "Fractions", "Fractions: Concepts & Equivalence", "foundations", "Number", "Parts of a whole written as a/b.", ["division"]),
+    c("equivalent-fraction", "Equivalent fractions", "Fractions: Concepts & Equivalence", "foundations", "Number", "Different fractions naming the same value.", ["fraction"]),
+    c("ratio", "Ratio", "Ratio & Proportion (Introduction)", "foundations", "Number", "A comparison of two quantities by division.", ["fraction"]),
+    c("decimal", "Decimals", "Decimals & Decimal Place Value", "foundations", "Number", "Base-ten fractions written with a point.", ["place-value", "fraction"]),
+    c("percent", "Percent", "Introduction to Percentages", "foundations", "Number", "A ratio out of 100.", ["decimal", "ratio"]),
+    c("negative-number", "Negative numbers", "Integers & Negative Numbers", "foundations", "Number", "Numbers below zero on the number line.", ["subtraction"]),
+    c("order-of-operations", "Order of operations", "Order of Operations", "foundations", "Algebra", "A convention for evaluating mixed expressions.", ["addition", "multiplication"]),
+    c("factor", "Factors", "Factors & Multiples", "foundations", "Number", "Numbers that divide a given number exactly.", ["multiplication"]),
+    c("multiple", "Multiples", "Factors & Multiples", "foundations", "Number", "Products of a number with whole numbers.", ["multiplication"]),
+    c("prime", "Prime numbers", "Even, Odd & Prime Numbers", "foundations", "Number", "Numbers greater than one with exactly two divisors.", ["factor"]),
+    c("measurement", "Measurement", "Measurement & Unit Conversion", "foundations", "Measurement", "Assigning numbers with units to quantities.", ["place-value"]),
+    c("shape", "Plane shapes", "Plane Shapes & Their Properties", "foundations", "Geometry", "Polygons and their attributes.", ["counting"]),
+    c("triangle", "Triangles", "Plane Shapes & Their Properties", "foundations", "Geometry", "Three-sided polygons and their angle sum.", ["shape", "angle"]),
+    c("angle", "Angles", "Lines, Angles & Turns", "foundations", "Geometry", "Measure of a turn between two rays.", ["shape"]),
+    c("perimeter", "Perimeter", "Perimeter", "foundations", "Geometry", "Distance around a shape.", ["addition", "shape"]),
+    c("area", "Area", "Area (Introduction)", "foundations", "Geometry", "Number of unit squares inside a shape.", ["multiplication", "shape"]),
+    c("symmetry", "Symmetry", "Symmetry in Geometry", "foundations", "Geometry", "Invariance under reflection or rotation.", ["shape"]),
+    c("coordinate-plane", "Coordinate plane", "Coordinate Grids (Introduction)", "foundations", "Geometry", "Points named by ordered pairs.", ["negative-number", "shape"]),
+    c("data-chart", "Tables and charts", "Tables, Charts & Graphs", "foundations", "Data", "Organizing data for comparison.", ["counting"]),
+    c("probability-intro", "Chance", "Introduction to Chance", "foundations", "Data", "Likelihood described with fractions.", ["fraction"]),
+
+    /* Middle school ---------------------------------------------------- */
+    c("integer", "Integers", "Integers & Negative Numbers", "middle-school", "Number", "Whole numbers and their opposites.", ["negative-number"]),
+    c("rational-number", "Rational numbers", "Rational Numbers", "middle-school", "Number", "Quotients of integers.", ["integer", "fraction"]),
+    c("exponent", "Exponents", "Pre-Algebra", "middle-school", "Algebra", "Repeated multiplication written compactly.", ["multiplication"]),
+    c("scientific-notation", "Scientific notation", "Pre-Algebra", "middle-school", "Number", "Powers of ten for very large or small numbers.", ["exponent", "decimal"]),
+    c("proportional-reasoning", "Proportional reasoning", "Ratio & Proportion (Introduction)", "middle-school", "Number", "Scaling two quantities together.", ["ratio", "equivalent-fraction"]),
+    c("percent-change", "Percent change", "Introduction to Percentages", "middle-school", "Number", "Increase or decrease measured against a base.", ["percent", "proportional-reasoning"]),
+    c("variable", "Variables", "Variables & Unknowns", "middle-school", "Algebra", "Letters standing for numbers.", ["pattern"]),
+    c("expression", "Algebraic expressions", "Algebraic Expressions", "middle-school", "Algebra", "Combinations of numbers, variables, and operations.", ["variable", "order-of-operations"]),
+    c("equation", "Equations", "Pre-Algebra", "middle-school", "Algebra", "Statements that two expressions are equal.", ["expression"]),
+    c("like-terms", "Like terms", "Algebraic Expressions", "middle-school", "Algebra", "Terms with the same variable part.", ["expression"]),
+    c("inverse-operations", "Inverse operations", "Pre-Algebra", "middle-school", "Algebra", "Operations that undo each other.", ["addition", "subtraction"]),
+    c("linear-equation", "Linear equations", "Algebra I", "middle-school", "Algebra", "Equations whose graph is a line.", ["equation", "inverse-operations"]),
+    c("inequality", "Inequalities", "Algebra I", "middle-school", "Algebra", "Statements comparing expressions with <, >, ≤, ≥.", ["linear-equation"]),
+    c("slope", "Slope", "Algebra I", "middle-school", "Algebra", "Rate of change of a line.", ["coordinate-plane", "ratio"]),
+    c("linear-function", "Linear functions", "Algebra I", "middle-school", "Algebra", "Functions with constant rate of change.", ["linear-equation", "slope"]),
+    c("system-equations", "Systems of equations", "Algebra I", "middle-school", "Algebra", "Several equations solved together.", ["linear-equation"]),
+    c("pythagorean-theorem", "Pythagorean theorem", "Geometry", "middle-school", "Geometry", "a² + b² = c² in right triangles.", ["area", "triangle"]),
+    c("circle-geometry", "Circle geometry", "Geometry", "middle-school", "Geometry", "Circumference, area, and angles in circles.", ["shape", "measurement", "ratio"]),
+    c("probability", "Probability", "Probability & Statistics", "middle-school", "Data", "Measuring chance in a sample space.", ["probability-intro", "fraction"]),
+    c("statistics", "Statistics", "Probability & Statistics", "middle-school", "Data", "Summarizing and interpreting data.", ["data-chart", "fraction"]),
+
+    /* High school ------------------------------------------------------ */
+    c("polynomial", "Polynomials", "Algebra II", "high-school", "Algebra", "Sums of terms with whole-number powers.", ["exponent", "expression"]),
+    c("factorization", "Factorization", "Algebra II", "high-school", "Algebra", "Rewriting an expression as a product.", ["factor", "polynomial"]),
+    c("quadratic", "Quadratics", "Algebra II", "high-school", "Algebra", "Degree-two equations and their parabolas.", ["polynomial", "factorization"]),
+    c("function", "Functions", "Algebra II", "high-school", "Algebra", "Rules mapping inputs to outputs.", ["equation", "coordinate-plane"]),
+    c("exponential-function", "Exponential functions", "Algebra II", "high-school", "Algebra", "Functions with a constant multiplicative rate.", ["exponent", "function"]),
+    c("logarithm", "Logarithms", "Algebra II", "high-school", "Algebra", "Inverses of exponential functions.", ["exponential-function"]),
+    c("trigonometry", "Trigonometry", "Trigonometry", "high-school", "Geometry", "Ratios in triangles and the unit circle.", ["angle", "triangle", "ratio"]),
+    c("sequence", "Sequences", "Precalculus", "high-school", "Analysis", "Ordered lists of numbers.", ["function", "pattern"]),
+    c("series", "Series", "Precalculus", "high-school", "Analysis", "Sums of sequences.", ["sequence", "addition"]),
+    c("limit", "Limits", "Calculus I", "high-school", "Analysis", "Values approached arbitrarily closely.", ["sequence", "function"]),
+    c("derivative", "Derivatives", "Calculus I", "high-school", "Analysis", "Instantaneous rate of change.", ["limit", "slope"]),
+    c("integral", "Integrals", "Calculus II", "high-school", "Analysis", "Accumulation of infinitely many small parts.", ["derivative", "area"]),
+    c("matrix", "Matrices", "Linear Algebra", "high-school", "Algebra", "Rectangular arrays of numbers.", ["multiplication", "addition"]),
+    c("vector", "Vectors", "Linear Algebra", "high-school", "Geometry", "Quantities with magnitude and direction.", ["coordinate-plane", "trigonometry"]),
+    c("complex-number", "Complex numbers", "Algebra II", "high-school", "Number", "Numbers of the form a + bi.", ["negative-number", "coordinate-plane", "polynomial"]),
+    c("set", "Sets", "Set Theory", "high-school", "Foundations", "Collections of distinct objects.", ["counting"]),
+    c("subset", "Subsets", "Set Theory", "high-school", "Foundations", "Sets whose elements all belong to another set.", ["set"]),
+    c("combinatorics", "Combinatorics", "Discrete Mathematics", "high-school", "Discrete", "Counting arrangements and selections.", ["multiplication", "subset"]),
+
+    /* Undergraduate ---------------------------------------------------- */
+    c("continuity", "Continuity", "Real Analysis", "undergraduate", "Analysis", "A function without breaks: the limit equals the value.", ["limit"]),
+    c("real-analysis", "Real analysis", "Real Analysis", "undergraduate", "Analysis", "Rigorous study of limits, continuity, and the real numbers.", ["limit", "series", "pythagorean-theorem"]),
+    c("metric-space", "Metric spaces", "Real Analysis", "undergraduate", "Analysis", "Sets with a distance function.", ["real-analysis"]),
+    c("topology", "Topology", "Topology", "undergraduate", "Geometry", "Structure of open sets and continuity.", ["metric-space", "set"]),
+    c("group", "Groups", "Group Theory (Introduction)", "undergraduate", "Algebra", "Sets with an associative invertible operation.", ["symmetry", "multiplication"]),
+    c("ring", "Rings", "Abstract Algebra", "undergraduate", "Algebra", "Algebraic structures with two operations.", ["group", "addition"]),
+    c("field", "Fields", "Abstract Algebra", "undergraduate", "Algebra", "Rings where every nonzero element is invertible.", ["ring", "division"]),
+    c("vector-space", "Vector spaces", "Linear Algebra", "undergraduate", "Algebra", "Sets closed under addition and scaling.", ["matrix", "addition"]),
+    c("determinant", "Determinants", "Linear Algebra", "undergraduate", "Algebra", "A scalar measuring volume scaling.", ["matrix"]),
+    c("eigenvalue", "Eigenvalues", "Linear Algebra", "undergraduate", "Algebra", "Vectors preserved up to scale by a map.", ["determinant", "vector-space"]),
+    c("probability-theory", "Probability theory", "Probability Theory", "undergraduate", "Probability", "Axiomatic study of random phenomena.", ["probability", "set"]),
+    c("random-variable", "Random variables", "Probability Theory", "undergraduate", "Probability", "Functions assigning numbers to outcomes.", ["probability-theory"]),
+    c("expected-value", "Expected value", "Probability Theory", "undergraduate", "Probability", "Probability-weighted average.", ["random-variable", "series"]),
+    c("differential-equation", "Differential equations", "Differential Equations", "undergraduate", "Analysis", "Equations involving derivatives.", ["derivative", "integral"]),
+    c("complex-analysis", "Complex analysis", "Complex Analysis", "undergraduate", "Analysis", "Calculus over the complex numbers.", ["complex-number", "limit"]),
+    c("numerical-methods", "Numerical methods", "Numerical Analysis", "undergraduate", "Applied", "Approximating mathematical answers computationally.", ["derivative", "matrix"]),
+    c("statistics-inference", "Statistical inference", "Probability & Statistics", "undergraduate", "Data", "Drawing conclusions from samples.", ["statistics", "probability"]),
+
+    /* Graduate and research --------------------------------------------- */
+    c("measure-theory", "Measure theory", "Measure & Integration", "graduate", "Analysis", "A rigorous foundation for integration.", ["real-analysis"]),
+    c("functional-analysis", "Functional analysis", "Functional Analysis", "graduate", "Analysis", "Vector spaces of functions with limits.", ["measure-theory", "vector-space"]),
+    c("manifold", "Manifolds", "Topology", "graduate", "Geometry", "Spaces locally resembling Euclidean space.", ["topology", "real-analysis"]),
+    c("algebraic-topology", "Algebraic topology", "Algebraic Topology", "graduate", "Geometry", "Algebraic invariants of topological spaces.", ["topology", "group"]),
+    c("ring-theory", "Ring theory", "Abstract Algebra", "graduate", "Algebra", "Structure theory of rings and ideals.", ["ring"]),
+    c("galois-theory", "Galois theory", "Abstract Algebra", "graduate", "Algebra", "Field extensions and symmetry.", ["field", "group"]),
+    c("algebraic-geometry", "Algebraic geometry", "Derived Algebraic Geometry", "graduate", "Geometry", "Geometry defined by polynomial equations.", ["ring-theory", "topology"]),
+    c("riemannian-geometry", "Riemannian geometry", "Riemannian Geometry", "graduate", "Geometry", "Manifolds with a metric.", ["manifold"]),
+    c("pde", "Partial differential equations", "Partial Differential Equations", "graduate", "Analysis", "Equations with partial derivatives.", ["differential-equation", "functional-analysis"]),
+    c("stochastic-process", "Stochastic processes", "Stochastic Processes", "graduate", "Probability", "Random systems evolving over time.", ["probability-theory"]),
+    c("category-theory", "Category theory", "Category Theory", "graduate", "Foundations", "Abstract structure of mathematical objects and maps.", ["set", "group"]),
+    c("homotopy-theory", "Homotopy theory", "Homotopy Theory", "research", "Geometry", "Spaces studied up to continuous deformation.", ["algebraic-topology"]),
+    c("zeta-function", "Riemann zeta function", "Analytic Number Theory", "research", "Number", "The function encoding prime distribution.", ["complex-analysis", "prime"]),
+    c("scheme-theory", "Schemes", "Derived Algebraic Geometry", "research", "Geometry", "The modern foundation of algebraic geometry.", ["algebraic-geometry", "ring-theory"]),
+  ];
+})(typeof window !== "undefined" ? window : globalThis);

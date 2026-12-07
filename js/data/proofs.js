@@ -1,0 +1,180 @@
+/*
+ * Proof exercises. Each exercise is data: steps plus tasks. The proof engine
+ * checks them; no task logic lives here.
+ */
+(function (global) {
+  "use strict";
+  const P = global.MC.Proof;
+
+  P.define({
+    id: "proof:sqrt2-irrational",
+    title: "√2 is irrational",
+    subject: "Real analysis",
+    method: "contradiction",
+    concepts: ["concept:irrational-number", "concept:proof-by-contradiction", "concept:parity"],
+    statement: "Prove that √2 is irrational.",
+    steps: [
+      { id: "s1", text: "Assume √2 is rational: √2 = p/q with integers p, q, q ≠ 0, and p/q in lowest terms.", role: "assumption" },
+      { id: "s2", text: "Squaring gives 2 = p²/q², so p² = 2q².", role: "step" },
+      { id: "s3", text: "Then p² is even, so p is even. Write p = 2k.", role: "step" },
+      { id: "s4", text: "Substituting gives 4k² = 2q², so q² = 2k².", role: "step" },
+      { id: "s5", text: "Then q² is even, so q is even.", role: "step" },
+      { id: "s6", text: "But p and q are both even, contradicting that p/q is in lowest terms.", role: "contradiction" },
+      { id: "s7", text: "Therefore √2 is irrational.", role: "conclusion" },
+    ],
+    tasks: [
+      {
+        type: "complete-step",
+        prompt: "Step s3 says: p² is even, so p is even. Justify that step.",
+        answer: "If p were odd, p = 2k + 1, so p² = 4k² + 4k + 1 would be odd. Since p² is even, p must be even.",
+        accepted: [
+          "the square of an odd number is odd, so p cannot be odd",
+          "odd squared is odd, therefore p is even",
+        ],
+        hints: [
+          "Try the contrapositive: what if p were odd?",
+          "An odd number has the form 2k + 1.",
+          "Square 2k + 1 and look at the parity of the result.",
+        ],
+        explanation:
+          "The contrapositive of “p² even ⇒ p even” is “p odd ⇒ p² odd,” which is easy to check by expanding (2k+1)².",
+        difficulty: "advanced",
+      },
+      {
+        type: "order-steps",
+        prompt: "Put the core of the proof in a valid order.",
+        answer: ["s1", "s2", "s3", "s4", "s5", "s6"],
+        hints: [
+          "Start by assuming what you want to disprove.",
+          "Each step should use the previous one.",
+          "The contradiction comes last.",
+        ],
+        explanation:
+          "Assume a lowest-terms fraction, square, derive that both parts are even, and contradict lowest terms.",
+      },
+    ],
+  });
+
+  P.define({
+    id: "proof:sum-first-n",
+    title: "1 + ⋯ + n = n(n+1)/2",
+    subject: "Discrete mathematics",
+    method: "induction",
+    concepts: ["concept:induction", "concept:algebraic-manipulation"],
+    statement: "Prove that 1 + 2 + ⋯ + n = n(n+1)/2 for every n ≥ 1.",
+    steps: [
+      { id: "i1", text: "Base case n = 1: the left side is 1 and the right side is 1(2)/2 = 1.", role: "base" },
+      { id: "i2", text: "Inductive hypothesis: assume 1 + ⋯ + n = n(n+1)/2 for some n ≥ 1.", role: "hypothesis" },
+      { id: "i3", text: "Then 1 + ⋯ + n + (n+1) = n(n+1)/2 + (n+1).", role: "step" },
+      { id: "i4", text: "This simplifies to (n+1)(n+2)/2, which is the formula with n+1 in place of n.", role: "step" },
+      { id: "i5", text: "By induction, the formula holds for all n ≥ 1.", role: "conclusion" },
+    ],
+    tasks: [
+      {
+        type: "complete-step",
+        prompt: "Complete the algebra in step i4: n(n+1)/2 + (n+1) = ?",
+        answer: "(n+1)(n+2)/2",
+        previous: "n(n+1)/2 + (n+1)",
+        verify: "algebra",
+        accepted: ["((n+1)(n+2))/2", "(n+1)*(n+2)/2"],
+        hints: [
+          "Factor out (n+1).",
+          "n/2 + 1 = (n+2)/2.",
+          "Multiply the two parts back out to check.",
+        ],
+        explanation:
+          "n(n+1)/2 + (n+1) = (n+1)(n/2 + 1) = (n+1)(n+2)/2.",
+        difficulty: "advanced",
+      },
+      {
+        type: "complete-step",
+        prompt: "What is the base case, and why is it needed?",
+        answer: "At n = 1 both sides equal 1, so the statement holds; induction needs a starting point.",
+        accepted: ["n=1 gives 1 = 1", "the base case anchors the induction"],
+        hints: [
+          "Substitute n = 1 into both sides.",
+          "Induction propagates truth from one case to the next.",
+          "Without a true starting case, the chain has no anchor.",
+        ],
+        explanation:
+          "With the base case true and the inductive step valid, every case follows.",
+        difficulty: "intermediate",
+      },
+    ],
+  });
+
+  P.define({
+    id: "proof:infinitely-many-primes",
+    title: "Infinitely many primes",
+    subject: "Number theory",
+    method: "contradiction",
+    concepts: ["concept:prime", "concept:proof-by-contradiction"],
+    statement: "Prove that there are infinitely many prime numbers.",
+    steps: [
+      { id: "p1", text: "Suppose, for contradiction, that there are finitely many primes: p₁, …, pₙ.", role: "assumption" },
+      { id: "p2", text: "Consider N = p₁p₂⋯pₙ + 1.", role: "construction" },
+      { id: "p3", text: "For each pᵢ, N leaves remainder 1, so no pᵢ divides N.", role: "step" },
+      { id: "p4", text: "But N > 1 has a prime factor by the fundamental theorem of arithmetic.", role: "step" },
+      { id: "p5", text: "That prime factor is not in the list, contradicting completeness.", role: "contradiction" },
+      { id: "p6", text: "Therefore there are infinitely many primes.", role: "conclusion" },
+    ],
+    tasks: [
+      {
+        type: "order-steps",
+        prompt: "Order the proof correctly.",
+        answer: ["p1", "p2", "p3", "p4", "p5", "p6"],
+        explanation:
+          "Assume finiteness, build N, show no listed prime divides it, yet it must have a prime factor, and reach a contradiction.",
+      },
+      {
+        type: "complete-step",
+        prompt: "Why does no pᵢ divide N = p₁⋯pₙ + 1?",
+        answer: "Because N leaves remainder 1 when divided by any pᵢ; a divisor would have to divide 1 as well.",
+        accepted: [
+          "N is one more than a multiple of each prime, so the remainder is 1",
+          "if a prime divided both the product and N it would divide 1",
+        ],
+        hints: [
+          "The product p₁⋯pₙ is divisible by every pᵢ.",
+          "N is that product plus one.",
+          "A number that divides N and the product would divide their difference, 1.",
+        ],
+        explanation:
+          "Common divisors are preserved under subtraction, and no prime divides 1.",
+        difficulty: "advanced",
+      },
+    ],
+  });
+
+  P.define({
+    id: "proof:flawed-cancellation",
+    title: "Find the error: 1 = 2",
+    subject: "Algebra",
+    method: "direct",
+    concepts: ["concept:algebraic-manipulation", "concept:counterexample"],
+    statement: "The following “proof” claims that 1 = 2. Identify the invalid step.",
+    steps: [
+      { id: "f1", text: "Let a = b.", role: "assumption" },
+      { id: "f2", text: "Multiply both sides by a: a² = ab.", role: "step" },
+      { id: "f3", text: "Subtract b²: a² − b² = ab − b².", role: "step" },
+      { id: "f4", text: "Factor: (a − b)(a + b) = b(a − b).", role: "step" },
+      { id: "f5", text: "Divide both sides by (a − b): a + b = b.", role: "step" },
+      { id: "f6", text: "Since a = b, 2b = b, so 2 = 1.", role: "conclusion" },
+    ],
+    tasks: [
+      {
+        type: "identify-error",
+        prompt: "Which step is invalid?",
+        answer: "f5",
+        hints: [
+          "Which step divides by an expression?",
+          "What is the value of a − b given a = b?",
+          "Division by zero is never allowed.",
+        ],
+        explanation:
+          "In step f5 we divide by a − b, but a = b means a − b = 0. Division by zero is invalid, so the conclusion does not follow.",
+        difficulty: "intermediate",
+      },
+    ],
+  });
+})(typeof window !== "undefined" ? window : globalThis);

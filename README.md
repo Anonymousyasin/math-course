@@ -10,8 +10,16 @@ Each is a reading-first, one-module-at-a-time course with worked examples, labs,
 checks, teaching notes, saved progress, and a final challenge.
 
 **Live site:** https://mathcourseapp.vercel.app  
+**Study hub:** https://mathcourseapp.vercel.app/study.html  
 **Source:** https://github.com/Anonymousyasin/math-course  
 **Local:** `http://localhost:8000`
+
+The **Study Hub** (`study.html`) turns the course catalog into a personal
+learning environment: adaptive practice with mastery tracking, spaced
+revision, a mistake notebook, proof exercises, a research notebook, and an
+interactive knowledge graph of the curriculum. It is local-first and needs no
+account. See [`docs/STUDY-HUB.md`](docs/STUDY-HUB.md) and
+[`docs/UPGRADE-PLAN.md`](docs/UPGRADE-PLAN.md).
 
 ---
 
@@ -169,6 +177,30 @@ palette-matched prompts for the Counting images are in
 
 ---
 
+## Study Hub
+
+Open `study.html` (or the **Study hub** link in the catalog header). The hub
+includes:
+
+- **Adaptive problem engine** — 27 parameterized question families across
+  arithmetic, fractions, decimals, percent, algebra, geometry, calculus, set
+  theory, logic, linear algebra, and probability. Every generated question is
+  validated and independently verified where possible.
+- **Assessment & mastery** — per-topic mastery from weighted accuracy,
+  difficulty, hints, repetition, and retention; never from speed.
+- **Spaced repetition** — scheduled reviews with a daily revision queue.
+- **Mistake notebook** — wrong answers with error categories, occurrence
+  counts, explanations, and retry links.
+- **Research infrastructure** — a LaTeX-subset → MathML renderer, a statement
+  registry (definitions through open problems), proof exercises with honest
+  verification labels, and a research notebook.
+- **Knowledge graph** — curriculum → level → subject → module/topic → concept,
+  with prerequisite/dependent chains and learning-path generation.
+
+Data is stored in `localStorage` under `mathcourse.v2.*`. Existing course
+progress keys are imported on first run and never modified. Backups, JSON
+export/import, and restore are available on the **Data** tab.
+
 ## Run locally
 
 ```bash
@@ -206,6 +238,18 @@ math-course/
 ├── style.css           # Design system, responsive layout, dark mode
 ├── data.js             # The full subject catalog (levels → subjects → strands)
 ├── app.js              # Rendering, search/filtering, theme, interactions
+├── study.html          # Study hub (practice, review, notebook, graph, library)
+├── study.css           # Study hub layout and components
+├── js/
+│   ├── core/           # Schema, local storage + migrations, event bus
+│   ├── content/        # MathML renderer, statements, proofs, notebook
+│   ├── data/           # Concepts, graph links, statements, proofs
+│   ├── engines/        # Question generators, problem engine, assessment
+│   ├── graph/          # Graph model, algorithms, canvas view
+│   └── ui/             # Study hub views and DOM helpers
+├── docs/
+│   ├── UPGRADE-PLAN.md # Architecture and scope
+│   └── STUDY-HUB.md    # User and developer guide
 ├── courses/
 │   ├── counting-and-number-sense.html
 │   ├── place-value.html
@@ -249,7 +293,8 @@ Counts, filters, and the catalog totals update automatically.
 - [x] Third complete course page: Addition & Subtraction
 - [x] Fourth complete course page: Multiplication & Division
 - [x] Interactive labs, module checks, and saved progress
-- [ ] Course pages for the remaining 485 subjects
+- [x] Study hub: adaptive practice, mastery, revision, notebook, knowledge graph
+- [ ] Course pages for the remaining subjects
 - [ ] Learning paths across levels
 - [ ] Lessons, worked examples, and practice exercises for every course
 - [ ] Exam-prep tracks (JEE, SAT, A-Level, Olympiad)
