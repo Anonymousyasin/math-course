@@ -99,6 +99,11 @@
       id: "addition-and-subtraction",
       modules: 8,
     },
+    "Multiplication & Division": {
+      href: "courses/multiplication-and-division.html",
+      id: "multiplication-and-division",
+      modules: 8,
+    },
   };
 
   function createSubjectCard(level, name, strand) {

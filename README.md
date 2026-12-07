@@ -4,10 +4,10 @@ A comprehensive, searchable catalog of **486 mathematics subjects** — from ear
 arithmetic to research-level mathematics. Built with plain HTML, CSS, and
 JavaScript, with no build step and no dependencies.
 
-The first three full courses are live: **Counting & Number Sense**,
-**Place Value**, and **Addition & Subtraction**. Each is a reading-first,
-one-module-at-a-time course with worked examples, labs, checks, teaching notes,
-saved progress, and a final challenge.
+The first four full courses are live: **Counting & Number Sense**,
+**Place Value**, **Addition & Subtraction**, and **Multiplication & Division**.
+Each is a reading-first, one-module-at-a-time course with worked examples, labs,
+checks, teaching notes, saved progress, and a final challenge.
 
 **Live site:** https://mathcourseapp.vercel.app  
 **Source:** https://github.com/Anonymousyasin/math-course  
@@ -62,16 +62,17 @@ arithmetic connects upward to algebra, analysis, topology, and modern research.
 - ⚡ **Zero dependencies** — static HTML, CSS, and vanilla JS
 - 🧭 **Accessible** — semantic sections, keyboard focus states, ARIA labels,
   reduced-motion support
-- 🎓 **Three full courses** — Counting & Number Sense (9 modules, 8 labs,
-  19 check questions), Place Value (8 modules, 3 labs, 16 check questions), and
-  Addition & Subtraction (8 modules, 4 labs, 16 check questions), each with
+- 🎓 **Four full courses** — Counting & Number Sense (9 modules, 8 labs,
+  19 check questions), Place Value (8 modules, 3 labs, 16 check questions),
+  Addition & Subtraction (8 modules, 4 labs, 16 check questions), and
+  Multiplication & Division (8 modules, 4 labs, 16 check questions), each with
   worked examples, practice with answers, teaching notes, a 6-question final
   challenge, glossary, research notes, and browser-saved progress
 - 🗺️ **Guided navigation** — course map, deep links (`#module-3`), previous and
   next controls, and a resume button that opens the first unfinished module
 
-The Counting & Number Sense, Place Value, and Addition & Subtraction cards open
-their courses. Other subject cards are placeholders for now: clicking one shows
+The Counting & Number Sense, Place Value, Addition & Subtraction, and
+Multiplication & Division cards open their courses. Other subject cards are placeholders for now: clicking one shows
 a “coming soon” notice. The catalog is the foundation for the remaining course
 pages, lessons, and exercises.
 
@@ -135,12 +136,32 @@ Open the card on the catalog, or go directly to
 
 Progress is stored under `mathcourse-addition-subtraction-progress-v1`.
 
+### Multiplication & Division course
+
+Open the card on the catalog, or go directly to
+`courses/multiplication-and-division.html`. It supports deep links such as
+`#module-3`.
+
+| Module | Interactive |
+| --- | --- |
+| 01 · Equal groups | Groups-and-size builder |
+| 02 · Arrays | Row/column array builder |
+| 03 · Times tables | Derive-from-pattern practice |
+| 04 · Sharing and grouping | Story sorting practice |
+| 05 · Fact families | ×/÷ fact-family finder |
+| 06 · Multiplying by place | Expanded-form practice |
+| 07 · Remainders | Group-making remainder lab |
+| 08 · Word problems | Structure-sorting practice |
+
+Progress is stored under `mathcourse-multiplication-division-progress-v1`.
+
 ### Course illustrations
 
 The Counting course ships with ten custom SVG illustrations in
 `assets/images/counting/`, the Place Value course with nine in
-`assets/images/place-value/`, and the Addition & Subtraction course with nine
-in `assets/images/addition-subtraction/`. Each `<img>` displays its SVG
+`assets/images/place-value/`, the Addition & Subtraction course with nine in
+`assets/images/addition-subtraction/`, and the Multiplication & Division course
+with nine in `assets/images/multiplication-division/`. Each `<img>` displays its SVG
 immediately and probes for a matching PNG, so AI-generated replacements can be
 dropped in without code changes or a broken-image flash. Detailed,
 palette-matched prompts for the Counting images are in
@@ -188,7 +209,8 @@ math-course/
 ├── courses/
 │   ├── counting-and-number-sense.html
 │   ├── place-value.html
-│   └── addition-and-subtraction.html
+│   ├── addition-and-subtraction.html
+│   └── multiplication-and-division.html
 ├── course.css          # Course components: labs, quizzes, controls
 ├── course-reader.css   # Reading edition: single-module layout and typography
 ├── course.js           # Router, progress, labs, quiz engine, image fallback
@@ -196,11 +218,14 @@ math-course/
 ├── place-value.js      # Place Value labs
 ├── addition-subtraction.css  # Fact families, column math, ten-frame lab
 ├── addition-subtraction.js   # Addition & Subtraction labs
+├── multiplication-division.css # Array/remainder labs, fact families
+├── multiplication-division.js  # Multiplication & Division labs
 ├── assets/
 │   └── images/
 │       ├── counting/   # 10 SVG illustrations (+ generated PNG replacements)
 │       ├── place-value/ # 9 SVG illustrations (+ generated PNG replacements)
-│       └── addition-subtraction/ # 9 SVG illustrations (+ PNG replacements)
+│       ├── addition-subtraction/ # 9 SVG illustrations (+ PNG replacements)
+│       └── multiplication-division/ # 9 SVG illustrations (+ PNG replacements)
 ├── IMAGE-PROMPTS.md    # Brand-consistent prompts for all course images
 └── README.md
 ```
@@ -222,6 +247,7 @@ Counts, filters, and the catalog totals update automatically.
 - [x] First complete course page: Counting & Number Sense
 - [x] Second complete course page: Place Value
 - [x] Third complete course page: Addition & Subtraction
+- [x] Fourth complete course page: Multiplication & Division
 - [x] Interactive labs, module checks, and saved progress
 - [ ] Course pages for the remaining 485 subjects
 - [ ] Learning paths across levels

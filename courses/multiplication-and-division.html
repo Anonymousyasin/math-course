@@ -1,0 +1,1469 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Multiplication &amp; Division — Interactive Course | MathCourse</title>
+  <meta name="description" content="A free, reading-first course in multiplication and division: equal groups, arrays, times tables, sharing and grouping, fact families, multiplying by place value, remainders, and word problems.">
+  <meta property="og:title" content="Multiplication &amp; Division — Interactive Course">
+  <meta property="og:description" content="Eight deeply taught modules with worked examples, practice, interactive labs, and a final challenge.">
+  <meta property="og:type" content="article">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b7a55'/%3E%3Ctext x='50' y='73' font-size='64' text-anchor='middle' fill='white' font-family='Georgia,serif'%3E%E2%88%91%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../course.css">
+  <link rel="stylesheet" href="../course-reader.css">
+  <link rel="stylesheet" href="../multiplication-division.css">
+</head>
+<body class="course-page" data-course-title="Multiplication &amp; Division" data-progress-key="mathcourse-multiplication-division-progress-v1">
+  <a class="skip-link" href="#course-main">Skip to the course</a>
+
+  <header class="site-header course-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="MathCourse home">
+        <span class="brand-mark" aria-hidden="true">∑</span>
+        <span class="brand-text">MathCourse</span>
+      </a>
+
+      <nav class="course-header-nav" aria-label="Course links">
+        <a href="#overview">Overview</a>
+        <a href="#module-1">Modules</a>
+        <a href="#reference">Glossary</a>
+      </nav>
+
+      <div class="course-progress" role="group" aria-label="Course progress">
+        <svg class="progress-ring" viewBox="0 0 26 26" aria-hidden="true">
+          <circle class="ring-track" cx="13" cy="13" r="11"></circle>
+          <circle class="ring-fill" cx="13" cy="13" r="11"></circle>
+        </svg>
+        <span class="progress-text">0 / 8</span>
+        <span class="visually-hidden" id="progress-label">0 of 8 modules complete</span>
+      </div>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="course-main" tabindex="-1">
+    <noscript>
+      <div class="container noscript-note">
+        <strong>JavaScript is off.</strong> The course overview is readable, but
+        the module reader needs JavaScript for navigation. Enable JavaScript to
+        open the eight lessons.
+      </div>
+    </noscript>
+
+    <section class="overview-view" id="overview" data-view>
+      <div class="container overview-container">
+        <header class="overview-hero">
+          <div>
+            <a class="breadcrumb" href="../index.html#foundations">← Back to the catalog</a>
+            <p class="overview-kicker">Early Foundations · Number</p>
+            <h1 class="overview-title" tabindex="-1">Multiplication &amp; Division</h1>
+            <p class="overview-lead">A complete, reading-first course in equal groups and their inverse. <strong>Eight modules</strong> take you from repeated addition to arrays, times tables, sharing, fact families, multi-digit multiplication, remainders, and word problems.</p>
+            <div class="overview-actions">
+              <a class="btn btn-primary" href="#module-1">Start module 1</a>
+              <button class="btn btn-ghost" id="resume-btn" type="button">Resume course</button>
+            </div>
+            <p class="overview-note">No login. Progress is saved in this browser only.</p>
+          </div>
+          <figure class="overview-figure">
+            <img src="../assets/images/multiplication-division/hero-multiplication-division.svg" data-png="../assets/images/multiplication-division/hero-multiplication-division.png" alt="Three groups of four dots making twelve, with the equations 3 × 4 = 12 and 12 ÷ 3 = 4." loading="eager">
+            <figcaption>Three groups of four make twelve. Twelve shared into three groups gives four each. The same picture runs in both directions.</figcaption>
+          </figure>
+        </header>
+
+        <div class="overview-stats">
+          <div class="overview-stat"><strong>8</strong><span>Modules</span></div>
+          <div class="overview-stat"><strong>4</strong><span>Interactive labs</span></div>
+          <div class="overview-stat"><strong>16</strong><span>Check questions</span></div>
+          <div class="overview-stat"><strong>6</strong><span>Final questions</span></div>
+        </div>
+
+        <section class="overview-section" id="outcomes">
+          <h2>What you will learn</h2>
+          <p class="section-intro">Each module builds one idea about equal groups, shows it with a visual model, and gives you a way to check your reasoning. By the end, you should be able to explain <em>why</em> a product or quotient works, not just recall it.</p>
+          <ul class="outcome-list">
+            <li><span class="outcome-num">01</span><span>Read multiplication as equal groups and repeated addition.</span></li>
+            <li><span class="outcome-num">02</span><span>Use arrays to see rows, columns, and commutativity.</span></li>
+            <li><span class="outcome-num">03</span><span>Build times-table facts from patterns and doubles.</span></li>
+            <li><span class="outcome-num">04</span><span>Distinguish sharing from grouping in division.</span></li>
+            <li><span class="outcome-num">05</span><span>Connect multiplication and division in fact families.</span></li>
+            <li><span class="outcome-num">06</span><span>Multiply multi-digit numbers using place value.</span></li>
+            <li><span class="outcome-num">07</span><span>Divide with remainders and interpret what they mean.</span></li>
+            <li><span class="outcome-num">08</span><span>Choose operations for real-world word problems.</span></li>
+          </ul>
+        </section>
+
+        <section class="overview-section" id="course-map">
+          <h2>Course map</h2>
+          <p class="section-intro">Work through the modules in order, or jump to the idea you need. Each module stands on its own, but the sequence builds from one picture to fluent reasoning.</p>
+          <ol class="course-map">
+            <li><a class="map-row" href="#module-1" data-map-module="1"><span class="map-num">01</span><span class="map-copy"><span class="map-title">Equal groups</span><span class="map-desc">Multiplication is repeated addition of equal groups.</span></span><span class="map-meta"><span>16 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-2" data-map-module="2"><span class="map-num">02</span><span class="map-copy"><span class="map-title">Arrays</span><span class="map-desc">Rows and columns, and why order does not matter.</span></span><span class="map-meta"><span>16 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-3" data-map-module="3"><span class="map-num">03</span><span class="map-copy"><span class="map-title">Times tables</span><span class="map-desc">Build facts from doubles and patterns.</span></span><span class="map-meta"><span>17 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-4" data-map-module="4"><span class="map-num">04</span><span class="map-copy"><span class="map-title">Sharing and grouping</span><span class="map-desc">Two questions that both use division.</span></span><span class="map-meta"><span>17 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-5" data-map-module="5"><span class="map-num">05</span><span class="map-copy"><span class="map-title">Fact families</span><span class="map-desc">Multiplication and division undo each other.</span></span><span class="map-meta"><span>17 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-6" data-map-module="6"><span class="map-num">06</span><span class="map-copy"><span class="map-title">Multiplying by place</span><span class="map-desc">34 × 3 is 30 × 3 plus 4 × 3.</span></span><span class="map-meta"><span>18 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-7" data-map-module="7"><span class="map-num">07</span><span class="map-copy"><span class="map-title">Remainders</span><span class="map-desc">What to do when a division does not come out even.</span></span><span class="map-meta"><span>18 min</span><span class="map-status">Complete</span></span></a></li>
+            <li><a class="map-row" href="#module-8" data-map-module="8"><span class="map-num">08</span><span class="map-copy"><span class="map-title">Word problems</span><span class="map-desc">Same numbers, different questions.</span></span><span class="map-meta"><span>17 min</span><span class="map-status">Complete</span></span></a></li>
+          </ol>
+          <p class="overview-map-footer">When all eight modules are complete, <a href="#final-challenge">take the six-question final challenge</a>.</p>
+        </section>
+
+        <section class="overview-section" id="how-it-works">
+          <h2>How each module works</h2>
+          <p class="section-intro">Every module follows the same rhythm, so the learning becomes predictable and the mathematics stays in focus.</p>
+          <div class="how-grid">
+            <div class="how-step"><strong>Read</strong><span>A clear explanation with a big idea and a worked example.</span></div>
+            <div class="how-step"><strong>See</strong><span>A custom visual that makes the structure visible.</span></div>
+            <div class="how-step"><strong>Try</strong><span>An interactive lab, or a real-world problem that applies the idea.</span></div>
+            <div class="how-step"><strong>Check</strong><span>Retrieval questions, practice, and a teaching note.</span></div>
+          </div>
+          <div class="overview-callout"><strong>How to use this course:</strong> read one section at a time, say the reasoning out loud, and do the practice before checking the answer. The goal is not speed. The goal is a clear explanation.</div>
+        </section>
+
+        <section class="overview-section" id="who">
+          <h2>Who this course is for</h2>
+          <p class="section-prose prose">This course is written for learners roughly ages 7–12, and for the adults who teach them. Younger children can do the concrete parts with an adult; older students can use the modules to repair gaps in times-table fluency, division meanings, or multi-digit multiplication. No prior course is required — only a pencil, paper, and something small to group.</p>
+        </section>
+      </div>
+    </section>
+
+    <div class="reader-shell" id="reader-shell" hidden>
+      <div class="container reader-grid">
+        <aside class="reader-sidebar">
+          <a class="sidebar-course-link" href="#overview">← Course overview</a>
+          <p class="sidebar-label">Modules</p>
+          <nav class="module-nav" id="module-nav" aria-label="Course modules"><a href="#module-1" id="nav-module-1"><span class="nav-num">01</span><span class="nav-title">Groups</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-2" id="nav-module-2"><span class="nav-num">02</span><span class="nav-title">Arrays</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-3" id="nav-module-3"><span class="nav-num">03</span><span class="nav-title">Tables</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-4" id="nav-module-4"><span class="nav-num">04</span><span class="nav-title">Sharing</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-5" id="nav-module-5"><span class="nav-num">05</span><span class="nav-title">Families</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-6" id="nav-module-6"><span class="nav-num">06</span><span class="nav-title">Multiplying</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-7" id="nav-module-7"><span class="nav-num">07</span><span class="nav-title">Remainders</span><span class="nav-check" aria-hidden="true">✓</span></a><a href="#module-8" id="nav-module-8"><span class="nav-num">08</span><span class="nav-title">Word problems</span><span class="nav-check" aria-hidden="true">✓</span></a></nav>
+          <a class="sidebar-final" href="#final-challenge"><span>Final challenge</span><span aria-hidden="true">→</span></a>
+          <p class="sidebar-note">Progress saves automatically in this browser.</p>
+        </aside>
+
+        <div class="reader-main">
+<article class="lesson-module" id="module-1" data-module="1" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 01 · Equal groups</p>
+<h1 class="lesson-title">Multiplication is repeated addition</h1>
+<p class="lesson-subtitle">Four groups of three is the same as 3 + 3 + 3 + 3, and we write it 4 × 3.</p>
+<div class="lesson-meta"><span>8 min read</span><span>16 min with lab</span><span>Ages 7–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Read × as “groups of”</span></li><li><span class="objective-num">2</span><span>Rewrite repeated addition as multiplication</span></li><li><span class="objective-num">3</span><span>Build a product with counters</span></li><li><span class="objective-num">4</span><span>Explain the difference between 4 × 3 and 4 + 3</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Addition combines unequal groups just fine: 7 + 5 works whatever the groups look like. Multiplication is what we use when the groups are <strong>equal</strong>: 4 plates with 3 cookies each, 6 rows of chairs, 8 packets of 10 stickers. It is a shortcut with structure.</p>
+<p>Every later idea in this course — arrays, times tables, division, fractions of a quantity, area, ratios — starts from this picture of equal groups.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p><strong>Multiplication</strong> counts equal groups. The first factor tells how many groups; the second tells how many in each group. The product is the total.</p>
+<p>4 × 3 means “4 groups of 3,” which is 3 + 3 + 3 + 3 = 12. It does <em>not</em> mean 4 + 3 = 7. The × sign repeats the group, while + combines two different amounts once.</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Say it as a sentence: <strong>“___ groups of ___”</strong>. If the groups are not equal, multiplication does not apply.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Start with objects. Make 4 groups of 3 counters. Count the total by skip counting: 3, 6, 9, 12. Write the repeated addition: 3 + 3 + 3 + 3 = 12. Then write the multiplication: 4 × 3 = 12.</p>
+<p>The two factors can swap: 3 groups of 4 also makes 12. That is the commutative property, and it is why the order of factors does not change the product.</p>
+<p>Be careful with the language. “4 times 3” is ambiguous in English; “4 groups of 3” is not. Use the group language until the symbols are secure.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 5 packets of 6 stickers</h2>
+<div class="worked-example"><p>Translate a situation into a product.</p><div class="example-step"><span class="step-num">1</span><div>Identify the equal groups: 5 packets, 6 stickers in each.</div></div><div class="example-step"><span class="step-num">2</span><div>Write repeated addition: 6 + 6 + 6 + 6 + 6.</div></div><div class="example-step"><span class="step-num">3</span><div>Count by sixes: 6, 12, 18, 24, 30.</div></div><div class="example-step"><span class="step-num">4</span><div>Write multiplication: 5 × 6 = 30.</div></div><div class="example-step"><span class="step-num">5</span><div>Swap and check: 6 × 5 is 6 groups of 5, also 30.</div></div></div><p class="example-result">The product is the total number of stickers. The factors describe the structure of the groups.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/multiplication-division/equal-groups.svg" data-png="../assets/images/multiplication-division/equal-groups.png" alt="Four boxes each holding three dots, with the repeated addition 3 + 3 + 3 + 3 = 12 and the product 4 × 3 = 12." loading="lazy">
+              </div>
+              <figcaption>Four groups of three. Repeated addition and multiplication describe exactly the same total.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Interactive lab</p>
+<h2>Try it: build the target</h2>
+<p class="section-intro">A target number appears. Adjust the number of groups and the size of each group until the total matches. There may be more than one way.</p>
+<div class="interactive" id="equal-groups-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="6" cy="6" r="2"></circle><circle cx="12" cy="6" r="2"></circle><circle cx="18" cy="6" r="2"></circle><circle cx="6" cy="12" r="2"></circle><circle cx="12" cy="12" r="2"></circle><circle cx="18" cy="12" r="2"></circle><circle cx="6" cy="18" r="2"></circle><circle cx="12" cy="18" r="2"></circle><circle cx="18" cy="18" r="2"></circle></svg>
+                  Equal-groups builder
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Make equal groups that add up to the target. Say the sentence
+                  “___ groups of ___” before you check.
+                </p>
+                <p class="equal-target">Target <strong id="equal-target">12</strong></p>
+                <div class="equal-stage" id="equal-stage"></div>
+                <p class="equal-equation" id="equal-equation"></p>
+                <div class="equal-controls">
+                  <div class="place-control">
+                    <span>Groups</span>
+                    <span class="stepper">
+                      <button type="button" data-equal-sub="g" aria-label="One fewer group">−</button>
+                      <button type="button" data-equal-add="g" aria-label="One more group">+</button>
+                    </span>
+                  </div>
+                  <div class="place-control">
+                    <span>Each group</span>
+                    <span class="stepper">
+                      <button type="button" data-equal-sub="s" aria-label="One fewer per group">−</button>
+                      <button type="button" data-equal-add="s" aria-label="One more per group">+</button>
+                    </span>
+                  </div>
+                </div>
+                <p class="feedback" id="equal-feedback" aria-live="polite"></p>
+                <div class="widget-controls">
+                  <button class="btn-small btn-solid" id="equal-check" type="button">Check</button>
+                  <button class="btn-small" id="equal-new" type="button">New target</button>
+                </div>
+              </div>
+            </div>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">There are 4 bags with 6 marbles in each. Which equation finds the total?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 4 equal groups of 6 make 24 marbles.">4 × 6 = 24</button>
+                  <button class="option-btn" type="button" data-hint="4 + 6 combines one bag and one marble count once. The bags repeat.">4 + 6 = 10</button>
+                  <button class="option-btn" type="button" data-hint="Nothing is being removed. The bags are being combined.">6 − 4 = 2</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which multiplication matches 5 + 5 + 5?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That would be 5 + 5 + 5 + 5 + 5, five groups of 5.">5 × 5</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — three groups of 5, so 3 × 5 = 15.">3 × 5</button>
+                  <button class="option-btn" type="button" data-hint="That is 5 + 3, not three copies of 5.">5 + 3</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Confusing 4 × 3 with 4 + 3.</strong> Multiplication repeats a group; addition combines once. 4 × 3 = 12, 4 + 3 = 7.</li>
+<li><strong>Counting unequal groups as multiplication.</strong> 3 + 5 + 2 is not 3 × something. The groups must match.</li>
+<li><strong>Miscounting groups.</strong> Point to each group once, and count the group, not the individual items.
+</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>Write 6 + 6 + 6 + 6 as a multiplication and find the product.</p><details class="practice-answer"><summary>Show answer</summary><p>4 groups of 6: 4 × 6 = 24.</p></details></li><li><p>Draw 3 groups of 5 dots. How many dots in all? Write two multiplication facts.</p><details class="practice-answer"><summary>Show answer</summary><p>15 dots: 3 × 5 = 15 and 5 × 3 = 15.</p></details></li><li><p>Is 7 + 7 + 7 + 7 the same as 4 × 7? Explain.</p><details class="practice-answer"><summary>Show answer</summary><p>Yes. Four equal groups of 7 is exactly 4 × 7 = 28.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Say “groups of” every time you write the × sign for the first
+                  few weeks. Have the child build the groups with objects before
+                  drawing them.
+                </p>
+                <p>
+                  When a child writes 4 × 3 = 7, they are thinking of addition.
+                  Ask them to build four groups of three and count. The contrast
+                  is the lesson.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Multiplication counts equal groups.</li><li>Repeated addition and multiplication describe the same total.</li><li>The factors describe the groups; the product is the total.</li><li>Equal groups are the requirement, not just “more than one.”</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#overview"><span class="nav-direction">← Course overview</span><span>Start here</span></a>
+<button class="complete-btn" type="button" data-complete="1" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-2"><span class="nav-direction">Next module →</span><span>Arrays</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-2" data-module="2" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 02 · Arrays</p>
+<h1 class="lesson-title">Rows and columns</h1>
+<p class="lesson-subtitle">An array turns equal groups into a rectangle — and shows why order does not matter.</p>
+<div class="lesson-meta"><span>8 min read</span><span>16 min with lab</span><span>Ages 7–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Read an array as rows × columns</span></li><li><span class="objective-num">2</span><span>Use an array to find a product</span></li><li><span class="objective-num">3</span><span>Explain the commutative property</span></li><li><span class="objective-num">4</span><span>Connect arrays to area</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Arrays organize equal groups into rows and columns. They appear everywhere: egg cartons, tiles on a floor, pixels on a screen, seats in a theater. They are also the clearest picture of why 4 × 6 and 6 × 4 give the same answer.
+
+</p>
+<p>Later, arrays become the area model for multiplication and the grid model for fractions and algebra.</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>An array with <strong>r rows and c columns</strong> contains r × c items. Each row is one group; each column is another way to group the same items.
+
+</p>
+<p>Turning the array a quarter turn swaps the rows and columns. The number of items does not change. That is <strong>commutativity</strong>: a × b = b × a.
+
+</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>The same rectangle can be read two ways. “4 rows of 6” and “6 rows of 4” cover the same 24 cells.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>To build an array, decide on a number of rows, then put the same number in every row. The columns emerge from the group size. Count by rows (skip counting) to get the product, or count the total.
+
+</p>
+<p>To multiply with an array, you can also split it. A 4 × 6 array splits into two 4 × 3 arrays, which is an early version of the distributive property.
+
+</p>
+<p>Area connection: if each cell is one square unit, the array's area is the product. A 4-by-6 rectangle has 24 square units. The factors are side lengths.
+
+</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 5 × 7 as an array</h2>
+<div class="worked-example"><p>Build and read a 5-by-7 array.</p><div class="example-step"><span class="step-num">1</span><div>Make 5 rows.</div></div><div class="example-step"><span class="step-num">2</span><div>Put 7 dots in each row.</div></div><div class="example-step"><span class="step-num">3</span><div>Skip count by rows: 7, 14, 21, 28, 35.</div></div><div class="example-step"><span class="step-num">4</span><div>Turn the page: 7 rows of 5. Still 35.</div></div><div class="example-step"><span class="step-num">5</span><div>Write both: 5 × 7 = 35 and 7 × 5 = 35.</div></div></div><p class="example-result">The product is the number of cells. The factors are the side lengths of the rectangle.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/multiplication-division/arrays.svg" data-png="../assets/images/multiplication-division/arrays.png" alt="A four-by-six array and a six-by-four array, both containing twenty-four dots." loading="lazy">
+              </div>
+              <figcaption>4 rows of 6 and 6 rows of 4 contain the same 24 dots. Turning the array does not change the total.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Interactive lab</p>
+<h2>Try it: grow an array</h2>
+<p class="section-intro">Change the rows and columns. Watch the product and the turned-around fact update together.</p>
+<div class="interactive" id="array-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg>
+                  Array builder
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Set the rows and columns and read the array both ways.
+                </p>
+                <div class="array-stage">
+                  <div class="array-grid" id="array-grid"></div>
+                  <p class="array-equation" id="array-equation"></p>
+                  <p class="array-note" id="array-note"></p>
+                </div>
+                <div class="equal-controls">
+                  <div class="place-control">
+                    <span>Rows: <strong id="array-rows">2</strong></span>
+                    <span class="stepper">
+                      <button type="button" data-array-sub="r" aria-label="One fewer row">−</button>
+                      <button type="button" data-array-add="r" aria-label="One more row">+</button>
+                    </span>
+                  </div>
+                  <div class="place-control">
+                    <span>Columns: <strong id="array-cols">3</strong></span>
+                    <span class="stepper">
+                      <button type="button" data-array-sub="c" aria-label="One fewer column">−</button>
+                      <button type="button" data-array-add="c" aria-label="One more column">+</button>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">A 6-by-4 array has how many dots?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That is 6 + 4, which counts one row and one column once.">10</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 6 rows of 4 is 24 dots.">24</button>
+                  <button class="option-btn" type="button" data-hint="That would be a 6-by-6 array. The columns are 4.">36</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Why does 3 × 8 equal 8 × 3?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the array can be turned, so the rows and columns swap without changing the total.">Turning the array swaps rows and columns but keeps the same cells</button>
+                  <button class="option-btn" type="button" data-hint="The results are equal, not opposite. Both products are 24.">Because they add to the same thing, 11</button>
+                  <button class="option-btn" type="button" data-hint="8 ÷ 3 is not a whole number, and it is not the same as either product.">Because 8 ÷ 3 = 3</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Adding rows and columns.</strong> A 4-by-6 array has 24 cells, not 10. Multiply the side lengths.</li>
+<li><strong>Uneven rows.</strong> If one row has 5 and another has 6, it is not a proper array.
+</li>
+<li><strong>Thinking turning the array changes it.</strong> Only the orientation changes, not the count.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>Draw a 3-by-5 array. Write two multiplication facts for it.</p><details class="practice-answer"><summary>Show answer</summary><p>15 dots: 3 × 5 = 15 and 5 × 3 = 15.</p></details></li><li><p>An egg carton has 2 rows of 6. How many eggs can it hold?</p><details class="practice-answer"><summary>Show answer</summary><p>2 × 6 = 12 eggs.</p></details></li><li><p>A rectangle is 7 units by 4 units. What is its area?</p><details class="practice-answer"><summary>Show answer</summary><p>28 square units, because 7 × 4 = 28.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Use tiles or stickers on grid paper. Have the child build the
+                  array and then rotate the paper physically. The commutativity
+                  should be something they see, not a rule they memorize.
+                </p>
+                <p>
+                  Say “rows of” consistently: “four rows of six.” Avoid “four
+                  times six” until the array language is solid.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>An array shows equal groups as rows and columns.</li><li>The product is the total number of cells.</li><li>Turning the array shows a × b = b × a.</li><li>Arrays connect multiplication to area.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-1"><span class="nav-direction">← Previous module</span><span>Groups</span></a>
+<button class="complete-btn" type="button" data-complete="2" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-3"><span class="nav-direction">Next module →</span><span>Tables</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-3" data-module="3" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 03 · Times tables</p>
+<h1 class="lesson-title">Facts from patterns, not memorizing</h1>
+<p class="lesson-subtitle">Doubles, fives, tens, and nines give you shortcuts to the whole table.</p>
+<div class="lesson-meta"><span>9 min read</span><span>17 min with practice</span><span>Ages 7–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Use doubles to build even times-table facts</span></li><li><span class="objective-num">2</span><span>Use the 5s and 10s patterns</span></li><li><span class="objective-num">3</span><span>Derive 9s from 10s</span></li><li><span class="objective-num">4</span><span>Explain a pattern instead of reciting it</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Times tables are not a list to chant. They are a connected web. If you know 5 × 6, you can get 10 × 6 by doubling, and 9 × 6 by subtracting one 6. Facts you can <em>derive</em> are facts you can repair when memory fails.</p>
+<p>Fluent recall still matters for later arithmetic, but fluency is built on structure, not on blind repetition.
+
+</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>Every times-table fact is an array. Patterns appear because the arrays line up:</p>
+<p><strong>Doubles:</strong> 2 × n is n + n. 4 × n is double of 2 × n. 8 × n is double of 4 × n.</p>
+<p><strong>Fives:</strong> 5 × n is half of 10 × n, so the ones digit alternates 5, 0.
+
+</p>
+<p><strong>Nines:</strong> 9 × n is 10 × n minus n. The digits of 9 × n add to 9 (for 1 ≤ n ≤ 10).
+
+</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>A fact you can build from a known fact is not a new fact. It is the same structure seen from another angle.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Build a table by rows. The 1 row is the number itself. The 2 row is doubles. The 4 row doubles the 2 row. The 5 row is half the 10 row. The 9 row is the 10 row minus one group.</p>
+<p>Example: 6 × 7. Use 5 × 7 = 35 and add one more 7: 42. Or use 6 × 6 = 36 and add one more 6: 42. Multiple routes, one answer.
+
+</p>
+<p>The commutative property halves the table again: knowing 3 × 7 also gives 7 × 3. So the whole table has far fewer distinct facts than it looks.
+
+</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 9 × 4</h2>
+<div class="worked-example"><p>Derive the fact instead of recalling it.</p><div class="example-step"><span class="step-num">1</span><div>Start with 10 × 4 = 40.</div></div><div class="example-step"><span class="step-num">2</span><div>9 × 4 is one group of 4 fewer: 40 − 4 = 36.</div></div><div class="example-step"><span class="step-num">3</span><div>Check with digits: 3 + 6 = 9.</div></div><div class="example-step"><span class="step-num">4</span><div>Check with an array: a 9-by-4 array is a 10-by-4 array with one column removed.</div></div><div class="example-step"><span class="step-num">5</span><div>Check with a known fact: 9 × 4 = 4 × 9 = 36.</div></div></div><p class="example-result">Three checks agree. The pattern is a consequence of the array structure, not a magic trick.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/multiplication-division/times-table.svg" data-png="../assets/images/multiplication-division/times-table.png" alt="A six-by-six multiplication table with the doubles highlighted on the diagonal, plus a list of patterns for the 5s, 10s, 2s, 9s, and 1s." loading="lazy">
+              </div>
+              <figcaption>The diagonal is the doubles: 1, 4, 9, 16, 25, 36. The table is symmetric across it, because a × b = b × a.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Try it</p>
+<h2>Derive, do not recite</h2>
+<p class="section-intro">Pick a fact and build it two ways. Write both routes.</p>
+<ol class="practice-list"><li><p>6 × 8 using 5 × 8.</p><details class="practice-answer"><summary>Show answer</summary><p>5 × 8 = 40, plus one more 8: 48.</p></details></li><li><p>7 × 9 using 7 × 10.</p><details class="practice-answer"><summary>Show answer</summary><p>7 × 10 = 70, minus one 7: 63. Also 6 + 3 = 9.</p></details></li><li><p>4 × 7 using 2 × 7.</p><details class="practice-answer"><summary>Show answer</summary><p>2 × 7 = 14; double it: 28.</p></details></li></ol>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Use 10 × 6 to find 9 × 6.</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 60 minus one group of 6 is 54.">54</button>
+                  <button class="option-btn" type="button" data-hint="That is 10 × 6. The 9 row is one group smaller.">60</button>
+                  <button class="option-btn" type="button" data-hint="That subtracts 6 twice. You only remove one group.">48</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">If you know 6 × 7 = 42, which fact do you get for free?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That is 6 + 7, not a product.">6 + 7 = 13</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — turning the array gives 7 × 6 = 42.">7 × 6 = 42</button>
+                  <button class="option-btn" type="button" data-hint="That is one group more: 42 + 7 = 49, not 43.">6 × 7 = 43</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Reciting without meaning.</strong> A chant can be fast and still collapse under a follow-up question.
+</li>
+<li><strong>Mixing up the 4s and 8s.</strong> 8 × n is double 4 × n, not equal to it.</li>
+<li><strong>Applying the digit-sum rule outside its range.</strong> The digits of 9 × n add to 9 for single-digit n, not for every multiple of 9.
+</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>Use doubles to find 8 × 6.</p><details class="practice-answer"><summary>Show answer</summary><p>4 × 6 = 24, doubled: 48. Or 2 × 6 = 12, then 24, then 48.</p></details></li><li><p>Use 5s to find 5 × 12.</p><details class="practice-answer"><summary>Show answer</summary><p>10 × 12 = 120; half is 60.</p></details></li><li><p>Derive 9 × 7 from 10 × 7.</p><details class="practice-answer"><summary>Show answer</summary><p>70 − 7 = 63. Digits: 6 + 3 = 9.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Ask “how did you get that?” after every table answer. A child
+                  who can derive a fact has a backup when memory fails; a child
+                  who only chants does not.
+                </p>
+                <p>
+                  Keep an array picture nearby. Patterns like “the digits add to
+                  9” make more sense when they can be traced back to the 10-row
+                  minus 1-row structure.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Times-table facts connect to each other.</li><li>Doubles build the 2s, 4s, and 8s.</li><li>The 5s are half the 10s; the 9s are the 10s minus one group.</li><li>Commutativity halves the facts you need to remember.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-2"><span class="nav-direction">← Previous module</span><span>Arrays</span></a>
+<button class="complete-btn" type="button" data-complete="3" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-4"><span class="nav-direction">Next module →</span><span>Sharing</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-4" data-module="4" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 04 · Sharing and grouping</p>
+<h1 class="lesson-title">Two questions, one division</h1>
+<p class="lesson-subtitle">12 ÷ 3 can ask “how many in each group?” or “how many groups?”</p>
+<div class="lesson-meta"><span>9 min read</span><span>17 min with practice</span><span>Ages 7–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Model division as sharing</span></li><li><span class="objective-num">2</span><span>Model division as grouping</span></li><li><span class="objective-num">3</span><span>Match a story to the right meaning</span></li><li><span class="objective-num">4</span><span>Connect division to multiplication</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Division is the inverse of multiplication, but it answers two different questions in the real world. Sharing splits a total into a known number of groups. Grouping makes groups of a known size. Both are 12 ÷ 3 in symbols, but the divisor means something different in each.
+
+</p>
+<p>Keeping the two meanings straight prevents the classic error of dividing the wrong way in a word problem.
+
+</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p><strong>Sharing (partitive):</strong> 12 apples into 3 baskets. How many per basket? The number of groups is known; the group size is unknown. 12 ÷ 3 = 4.
+
+</p>
+<p><strong>Grouping (quotative):</strong> 12 apples, 4 per basket. How many baskets? The group size is known; the number of groups is unknown. 12 ÷ 4 = 3.
+
+</p>
+<p>Both are “how many?” questions, but the unknown is different. The division sentence alone does not tell you which story you are in.
+
+</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Ask: <strong>which is known</strong> — the number of groups, or the size of each group? That decides the meaning.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>With objects: for sharing, deal one counter to each group in turn until the pile is empty. For grouping, count out a fixed-size group, set it aside, and repeat.
+
+</p>
+<p>With multiplication: both questions solve a missing factor. Sharing asks “3 × ? = 12.” Grouping asks “? × 4 = 12.” The product is the total, and division finds the missing factor.
+
+</p>
+<p>The quotient can mean “per group” or “number of groups,” so the unit matters. 12 ÷ 3 = 4 could be 4 apples per basket or 4 baskets, depending on the story.
+
+</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 18 stickers</h2>
+<div class="worked-example"><p>Two stories with the same numbers.</p><div class="example-step"><span class="step-num">1</span><div>Sharing: 18 stickers shared equally among 3 friends. Each gets 18 ÷ 3 = 6.</div></div><div class="example-step"><span class="step-num">2</span><div>Grouping: 18 stickers packed 6 to a sheet. How many sheets? 18 ÷ 6 = 3.</div></div><div class="example-step"><span class="step-num">3</span><div>Check sharing with multiplication: 3 × 6 = 18.</div></div><div class="example-step"><span class="step-num">4</span><div>Check grouping with multiplication: 3 × 6 = 18.</div></div><div class="example-step"><span class="step-num">5</span><div>Notice: the same three numbers, but the 6 means “per friend” in one story and “per sheet” in the other.</div></div></div><p class="example-result">The equation is identical in structure. The meaning comes from the story, not the symbols.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/multiplication-division/sharing-grouping.svg" data-png="../assets/images/multiplication-division/sharing-grouping.png" alt="Left: 12 shared into 3 groups gives 4 each. Right: 12 in groups of 4 gives 3 groups." loading="lazy">
+              </div>
+              <figcaption>Sharing asks “how many each?” Grouping asks “how many groups?” Both use division.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Try it</p>
+<h2>Same numbers, different question</h2>
+<p class="section-intro">For each story, say what is known and what is asked before dividing.</p>
+<ol class="practice-list"><li><p>20 pencils shared among 4 children.</p><details class="practice-answer"><summary>Show answer</summary><p>Sharing: groups known (4), size unknown. 20 ÷ 4 = 5 pencils each.</p></details></li><li><p>20 pencils packed 5 to a box.</p><details class="practice-answer"><summary>Show answer</summary><p>Grouping: size known (5), groups unknown. 20 ÷ 5 = 4 boxes.</p></details></li><li><p>Which story would you write for 24 ÷ 8 = 3?</p><details class="practice-answer"><summary>Show answer</summary><p>Either: “24 cookies into 8 bags” (sharing, 3 each) or “24 cookies, 8 per bag” (grouping, 3 bags). Say which meaning you intend.</p></details></li></ol>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">“18 markers shared equally among 6 tables.” Which is unknown?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the number of tables is known, so we are finding how many markers per table: 18 ÷ 6 = 3.">How many markers per table</button>
+                  <button class="option-btn" type="button" data-hint="The story says there are 6 tables, so the number of groups is known.">How many tables</button>
+                  <button class="option-btn" type="button" data-hint="The total, 18 markers, is given.">How many markers in all</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">“18 markers, 6 per table.” Which division answers it?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 18 ÷ 6 = 3 tables.">18 ÷ 6 = 3</button>
+                  <button class="option-btn" type="button" data-hint="That divides by the number of tables, but the tables are what we are finding.">18 ÷ 3 = 6</button>
+                  <button class="option-btn" type="button" data-hint="That multiplies the group size and the total, which is not the question.">18 × 6 = 108</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Dividing the wrong way round.</strong> Decide which quantity is known before writing the equation.
+</li>
+<li><strong>Ignoring the unit of the quotient.</strong> 4 could be 4 per group or 4 groups. Say which.
+</li>
+<li><strong>Thinking division is only “take away” repeatedly.</strong> It can be, but sharing is not repeated subtraction in the same visible way.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>32 chairs arranged in 8 equal rows. How many per row?</p><details class="practice-answer"><summary>Show answer</summary><p>Sharing: 32 ÷ 8 = 4 chairs per row.</p></details></li><li><p>32 chairs arranged 8 per row. How many rows?</p><details class="practice-answer"><summary>Show answer</summary><p>Grouping: 32 ÷ 8 = 4 rows.</p></details></li><li><p>Write a grouping story for 45 ÷ 9 = 5.</p><details class="practice-answer"><summary>Show answer</summary><p>For example: “45 stickers, 9 per page. How many pages?” Answer: 5 pages.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Act both stories out with the same objects. Deal for sharing,
+                  then count out fixed groups for grouping. Ask the child to say
+                  what changed besides the answer.
+                </p>
+                <p>
+                  Avoid teaching one meaning only. Children who see division only
+                  as “put into groups” get stuck when the number of groups is
+                  given instead.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Division can mean sharing or grouping.</li><li>The meaning depends on which quantity is known.</li><li>Both meanings solve a missing-factor multiplication.
+</li><li>The unit of the quotient tells you what the answer counts.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-3"><span class="nav-direction">← Previous module</span><span>Tables</span></a>
+<button class="complete-btn" type="button" data-complete="4" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-5"><span class="nav-direction">Next module →</span><span>Families</span></a>
+</footer>
+</div>
+</article>
+<article class="lesson-module" id="module-5" data-module="5" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 05 · Fact families</p>
+<h1 class="lesson-title">Multiply and divide are inverses</h1>
+<p class="lesson-subtitle">One product and two factors give four connected equations.</p>
+<div class="lesson-meta"><span>8 min read</span><span>17 min with lab</span><span>Ages 7–11</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Identify factors and product in a family</span></li><li><span class="objective-num">2</span><span>Write all four related equations</span></li><li><span class="objective-num">3</span><span>Check division by multiplying</span></li><li><span class="objective-num">4</span><span>Explain why the inverse relationship works</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>A fact family compresses four facts into one relationship. If you know 4 × 6 = 24, you also know 24 ÷ 6 = 4 and 24 ÷ 4 = 6. That is fewer things to memorize and more ways to check yourself.
+</p>
+<p>The inverse relationship is the seed of equation solving: “undo” an operation on both sides. It also explains why division by zero is undefined: no number times zero gives a nonzero product.
+</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>For factors a and b with product c: a × b = c, b × a = c, c ÷ a = b, and c ÷ b = a. The product is the whole; the factors are the parts.
+
+</p>
+<p>Division asks “what times this factor gives the product?” That is why multiplication checks division.
+
+</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>If a × b = c, then c ÷ b = a. Multiplying and dividing by the same number returns you to where you started.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Find the product first: it is the largest number in the family. The other two are factors. Then write the four equations systematically.
+
+</p>
+<p>Example for 3, 8, 24: 3 × 8 = 24; 8 × 3 = 24; 24 ÷ 3 = 8; 24 ÷ 8 = 3.
+
+</p>
+<p>Check membership: an equation belongs to the family only if it uses exactly these three numbers in a valid role. 24 ÷ 3 = 8 belongs; 24 ÷ 3 = 9 does not; 3 + 8 = 11 does not.
+
+</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: family of 5, 7, 35</h2>
+<div class="worked-example"><p>Build the family from a number bond.</p><div class="example-step"><span class="step-num">1</span><div>Product: 35. Factors: 5 and 7.</div></div><div class="example-step"><span class="step-num">2</span><div>5 × 7 = 35.</div></div><div class="example-step"><span class="step-num">3</span><div>7 × 5 = 35.</div></div><div class="example-step"><span class="step-num">4</span><div>35 ÷ 5 = 7.</div></div><div class="example-step"><span class="step-num">5</span><div>35 ÷ 7 = 5.</div></div><div class="example-step"><span class="step-num">6</span><div>Check: 7 × 5 = 35, so 35 ÷ 5 = 7 is right.</div></div></div><p class="example-result">Four equations, three numbers, one bond. The same structure works for every product.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/multiplication-division/mult-div-families.svg" data-png="../assets/images/multiplication-division/mult-div-families.png" alt="A number bond with product 24 and factors 4 and 6, beside the equations 4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, and 24 ÷ 6 = 4." loading="lazy">
+              </div>
+              <figcaption>The product 24 is the whole. The factors 4 and 6 are the parts. Division recovers a part; multiplication rebuilds the whole.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Interactive lab</p>
+<h2>Try it: which fact belongs?</h2>
+<p class="section-intro">Three numbers appear. Choose the equation that belongs to their fact family. When you are right, all four facts are listed.</p>
+<div class="interactive" id="mfact-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="6" r="2.5"></circle><circle cx="6" cy="17" r="2.5"></circle><circle cx="18" cy="17" r="2.5"></circle><path d="M12 8.5 7.4 14.8M12 8.5l4.6 6.3M8.5 17h7"></path></svg>
+                  Fact-family finder
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Find the product, then check each equation against the two
+                  factors.
+                </p>
+                <div class="fact-stage">
+                  <div class="fact-numbers" id="mfact-numbers"></div>
+                  <p class="fact-question" id="mfact-question">Which equation belongs to this fact family?</p>
+                  <div class="fact-options" id="mfact-options"></div>
+                  <ul class="fact-family-list" id="mfact-family-list"></ul>
+                  <p class="feedback" id="mfact-feedback" aria-live="polite"></p>
+                  <div class="widget-controls">
+                    <button class="btn-small" id="mfact-new" type="button">New family</button>
+                    <span class="score-pill" id="mfact-score">0 correct</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which equation belongs to the family of 4, 6, 24?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="24 is the product, so it belongs on the answer side of a multiplication, not as a factor.">24 × 4 = 6</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 24 is the product; dividing by 6 leaves 4.">24 ÷ 6 = 4</button>
+                  <button class="option-btn" type="button" data-hint="4 + 6 makes 10, not 24. This is an addition, not a family fact.">4 + 6 = 24</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">You know 7 × 8 = 56. What is 56 ÷ 8?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — dividing the product by one factor gives the other factor: 7.">7</button>
+                  <button class="option-btn" type="button" data-hint="That is the product. Division should make it smaller here.">56</button>
+                  <button class="option-btn" type="button" data-hint="That is 8 + 8 − 1, not a division fact. Use the family.">15</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Dividing the factors instead of the product.</strong> Start from the whole: 24 ÷ 6, not 6 ÷ 24.
+</li>
+<li><strong>Using a number from another family.</strong> 4, 6, 25 do not belong together because 4 × 6 = 24.
+</li>
+<li><strong>Mixing operations in one family.</strong> 4 + 6 = 10 is true but unrelated to the product family.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>Write all four facts for 6, 9, 54.</p><details class="practice-answer"><summary>Show answer</summary><p>6 × 9 = 54; 9 × 6 = 54; 54 ÷ 6 = 9; 54 ÷ 9 = 6.</p></details></li><li><p>Which does not belong: 8, 63, 7? Why?</p><details class="practice-answer"><summary>Show answer</summary><p>They do belong: 8 × 7 = 56, not 63. So actually 63 is wrong and should be 56.</p></details></li><li><p>Use a fact family to check 72 ÷ 8 = 9.</p><details class="practice-answer"><summary>Show answer</summary><p>8 × 9 = 72, so 72 ÷ 8 = 9 is correct.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Draw a triangle with the product at the top and the two
+                  factors below. Cover one corner and ask what is hidden. This
+                  makes all four equations one object.
+                </p>
+                <p>
+                  When a child mixes up 24 ÷ 6 and 6 ÷ 24, have them build the
+                  bond and say which number is the whole.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>A fact family has one product and two factors.</li><li>Every family gives two multiplications and two divisions.</li><li>Division recovers a factor; multiplication rebuilds the product.</li><li>Multiplication is a reliable check for division.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-4"><span class="nav-direction">← Previous module</span><span>Sharing</span></a>
+<button class="complete-btn" type="button" data-complete="5" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-6"><span class="nav-direction">Next module →</span><span>Multiplying</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-6" data-module="6" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 06 · Multiplying</p>
+<h1 class="lesson-title">Multiply by place value</h1>
+<p class="lesson-subtitle">34 × 3 is 30 × 3 plus 4 × 3, with a carry when the ones overflow.</p>
+<div class="lesson-meta"><span>9 min read</span><span>18 min with practice</span><span>Ages 8–12</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Expand a two-digit number before multiplying</span></li><li><span class="objective-num">2</span><span>Multiply each place separately</span></li><li><span class="objective-num">3</span><span>Regroup when a place exceeds nine</span></li><li><span class="objective-num">4</span><span>Check a product with an estimate</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>You already know 3 × 4. Multiplying 34 × 3 is the same fact applied twice, once to the tens and once to the ones. This is the reasoning behind the written multiplication algorithm, and it scales to any number of digits.
+
+</p>
+<p>It also explains why the carry in multiplication can be larger than 1: 3 × 9 = 27 carries 2 tens, not just 1.
+
+</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>Break the multi-digit factor into places, multiply each part, and add the partial products. Because multiplication distributes over addition: a × (b + c) = a × b + a × c.
+
+</p>
+<p>34 × 3 = (30 + 4) × 3 = 30 × 3 + 4 × 3 = 90 + 12 = 102.
+
+</p>
+<p>The written algorithm does the ones first, regroups the overflow, then does the tens. The carry is just the ten (or hundred) bundled from the ones product.
+
+</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Multiply each place by the single-digit factor, then regroup. Never multiply a ten by a one and call it a one.
+
+</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Write the factors in columns, ones under ones. Multiply the ones digit by the single digit. Write the ones of the result; carry the rest. Multiply the tens digit, add the carry, write the result.
+
+</p>
+<p>For 47 × 6: 6 × 7 = 42, write 2, carry 4 tens. 6 × 4 tens = 24 tens, plus 4 tens is 28 tens. So the product is 282.
+
+</p>
+<p>Estimate first: 47 is about 50, and 50 × 6 = 300. 282 is close, which is a good sign.</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 34 × 3</h2>
+<div class="worked-example"><p>Do it by place value, then by columns.</p><div class="example-step"><span class="step-num">1</span><div>Expand: 34 = 30 + 4.</div></div><div class="example-step"><span class="step-num">2</span><div>Ones: 3 × 4 = 12. That is 1 ten and 2 ones.</div></div><div class="example-step"><span class="step-num">3</span><div>Tens: 3 × 30 = 90.</div></div><div class="example-step"><span class="step-num">4</span><div>Combine: 90 + 12 = 102.</div></div><div class="example-step"><span class="step-num">5</span><div>Column version: write 2, carry 1 ten. Then 3 × 3 + 1 = 10 tens = 100. Write 10 in front: 102.</div></div><div class="example-step"><span class="step-num">6</span><div>Estimate: 34 is about 30, and 30 × 3 = 90. 102 is reasonable.</div></div></div><p class="example-result">The carry is a place-value bundle. Keeping the expanded form visible explains where it goes.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/multiplication-division/multi-digit-multiply.svg" data-png="../assets/images/multiplication-division/multi-digit-multiply.png" alt="The column multiplication 34 × 3 = 102, with 3 × 4 = 12 in the ones and 3 × 3 tens plus the carried ten in the tens." loading="lazy">
+              </div>
+              <figcaption>3 × 4 = 12: write 2, carry 1 ten. Then 3 × 3 tens = 9 tens, plus the carry is 10 tens.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Try it</p>
+<h2>Multiply by place, then check</h2>
+<p class="section-intro">For each product, write the expanded form first, then the column answer.</p>
+<ol class="practice-list"><li><p>23 × 4</p><details class="practice-answer"><summary>Show answer</summary><p>20 × 4 = 80; 3 × 4 = 12; 80 + 12 = 92.</p></details></li><li><p>18 × 5</p><details class="practice-answer"><summary>Show answer</summary><p>10 × 5 = 50; 8 × 5 = 40; 90. Column: 5 × 8 = 40, write 0 carry 4; 5 × 1 + 4 = 9 → 90.</p></details></li><li><p>Why can a multiplication carry be more than 1?</p><details class="practice-answer"><summary>Show answer</summary><p>Because a single digit can multiply to 27 or 45, which bundles two or four tens. In addition, a column can only reach 9 + 9 + 1 = 19.</p></details></li></ol>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">What is 24 × 3?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="That is 20 + 4 + 3. Multiply, do not add.">27</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 20 × 3 = 60 and 4 × 3 = 12, so 72.">72</button>
+                  <button class="option-btn" type="button" data-hint="That drops the 12 ones. 3 × 4 = 12 must be added to the 60.">62</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">In 47 × 6, the ones give 42. What happens to the 4?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 42 is 4 tens and 2 ones. The 4 tens joins the tens column.">It is carried as 4 tens</button>
+                  <button class="option-btn" type="button" data-hint="The 4 is not a ones digit. Its place is tens.">It stays above the ones column</button>
+                  <button class="option-btn" type="button" data-hint="Nothing is discarded in place-value arithmetic. The value must be kept.">It is dropped</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Forgetting the carry.</strong> After 6 × 7 = 42, the 4 tens must be added to 6 × 4 tens.</li>
+<li><strong>Multiplying tens as ones.</strong> 6 × 4 tens is 24 tens, which is 240, not 24.
+</li>
+<li><strong>Misaligned columns.</strong> Write the ones under the ones before multiplying.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>32 × 4</p><details class="practice-answer"><summary>Show answer</summary><p>30 × 4 = 120; 2 × 4 = 8; 128.</p></details></li><li><p>56 × 3</p><details class="practice-answer"><summary>Show answer</summary><p>50 × 3 = 150; 6 × 3 = 18; 168.</p></details></li><li><p>A book has 128 pages. How many pages do 4 books have?</p><details class="practice-answer"><summary>Show answer</summary><p>128 × 4 = 512 pages.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Keep the expanded form written next to the column work. When
+                  the carry appears, point to the matching part of the expanded
+                  sum.
+                </p>
+                <p>
+                  Ask for an estimate before the exact answer. It catches the
+                  common error of multiplying only the ones digit.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Multiply each place by the single-digit factor.</li><li>Partial products are added at the end.</li><li>Carries are place-value bundles and can exceed one.
+</li><li>An estimate checks the size of the answer.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-5"><span class="nav-direction">← Previous module</span><span>Families</span></a>
+<button class="complete-btn" type="button" data-complete="6" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-7"><span class="nav-direction">Next module →</span><span>Remainders</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-7" data-module="7" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 07 · Remainders</p>
+<h1 class="lesson-title">When division does not come out even</h1>
+<p class="lesson-subtitle">23 ÷ 5 = 4 remainder 3, because 4 groups of 5 use 20 and 3 are left.</p>
+<div class="lesson-meta"><span>9 min read</span><span>18 min with lab</span><span>Ages 8–12</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Find a quotient and remainder</span></li><li><span class="objective-num">2</span><span>Check with divisor × quotient + remainder</span></li><li><span class="objective-num">3</span><span>Explain why the remainder is less than the divisor</span></li><li><span class="objective-num">4</span><span>Interpret a remainder in a real context</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Most real divisions leave something over. 23 children into vans of 5 needs 5 vans, not 4, because the last 3 still need seats. 23 pencils into packs of 5 gives 4 packs with 3 left. The arithmetic is the same; the decision about the remainder is different.
+
+</p>
+<p>Remainders also lead directly to decimals and fractions: the leftover 3 can be split into fifths.
+
+</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>Division with whole numbers gives a quotient and a remainder: dividend = divisor × quotient + remainder, where 0 ≤ remainder &lt; divisor.
+
+</p>
+<p>23 = 5 × 4 + 3. The remainder is what cannot fill another whole group.
+
+</p>
+<p>The remainder must be smaller than the divisor. If it were 5 or more, another group would fit.
+
+</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>The remainder is not an error. It is the part left over after making as many full groups as possible.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Skip count the divisor until you pass the dividend: 5, 10, 15, 20, 25. The last one under 23 is 20, which is 4 groups. The remainder is 23 − 20 = 3.</p>
+<p>For larger numbers, use long division: estimate how many times the divisor fits into the leading digits, multiply, subtract, bring down the next digit, repeat. The final subtraction is the remainder.
+
+</p>
+<p>Then interpret it. If the question asks “how many full groups?”, use the quotient. If everything must be packed, round up (ceiling). If it asks how many are left, use the remainder.
+</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: 23 ÷ 5</h2>
+<div class="worked-example"><p>Build groups and read the remainder.</p><div class="example-step"><span class="step-num">1</span><div>Count groups of 5: 5, 10, 15, 20.</div></div><div class="example-step"><span class="step-num">2</span><div>Four groups use 20. One more group would need 25, which is too many.</div></div><div class="example-step"><span class="step-num">3</span><div>Quotient 4, remainder 23 − 20 = 3.</div></div><div class="example-step"><span class="step-num">4</span><div>Check: 4 × 5 + 3 = 23.</div></div><div class="example-step"><span class="step-num">5</span><div>Check the rule: 3 &lt; 5.</div></div></div><p class="example-result">Written as 4 r 3. In a fraction form, the leftover 3 is 3/5 of another group: 4 3/5.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/multiplication-division/division-remainder.svg" data-png="../assets/images/multiplication-division/division-remainder.png" alt="Four groups of five counters with three left over, showing 23 ÷ 5 = 4 remainder 3, checked by 4 × 5 + 3 = 23." loading="lazy">
+              </div>
+              <figcaption>Four full groups of 5 use 20, leaving 3. Since 3 is less than 5, no more group can be made.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Interactive lab</p>
+<h2>Try it: make groups, keep the rest</h2>
+<p class="section-intro">Form full groups until nothing else fits. The leftover counters are the remainder.</p>
+<div class="interactive" id="remainder-lab">
+              <div class="interactive-head">
+                <h3 class="interactive-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="8" height="8" rx="2"></rect><rect x="13" y="4" width="8" height="8" rx="2"></rect><rect x="3" y="14" width="8" height="8" rx="2"></rect><path d="M15 18h4M17 16v4"></path></svg>
+                  Remainder workshop
+                </h3>
+                <span class="interactive-tag">Try it</span>
+              </div>
+              <div class="interactive-body">
+                <p class="interactive-note">
+                  Press to make a full group. Stop when the leftovers cannot
+                  fill another group.
+                </p>
+                <p class="remainder-problem" id="remainder-problem">23 ÷ 5</p>
+                <div class="remainder-stage" id="remainder-stage"></div>
+                <p class="remainder-readout" id="remainder-readout"></p>
+                <p class="feedback" id="remainder-feedback" aria-live="polite"></p>
+                <div class="widget-controls">
+                  <button class="btn-small btn-solid" id="remainder-group" type="button">Make a group of 5</button>
+                  <button class="btn-small" id="remainder-new" type="button">New problem</button>
+                </div>
+              </div>
+            </div>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">What is 29 ÷ 4?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 4 × 7 = 28, so the quotient is 7 and the remainder is 1.">7 remainder 1</button>
+                  <button class="option-btn" type="button" data-hint="4 × 7 = 28 and one more makes 29, so 8 groups would be too many.">8 remainder 3</button>
+                  <button class="option-btn" type="button" data-hint="That ignores the remainder and rounds down the quotient incorrectly.">6 remainder 5</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">Which remainder is impossible when dividing by 5?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-hint="0 is possible: 15 ÷ 5 = 3 remainder 0.">0</button>
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — a remainder of 5 would itself make another group, so remainders are always less than the divisor.">5</button>
+                  <button class="option-btn" type="button" data-hint="4 is possible: 29 ÷ 5 = 5 remainder 4.">4</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Leaving a remainder that is too big.</strong> If it is at least the divisor, another group fits.
+</li>
+<li><strong>Ignoring the remainder in a real problem.</strong> Sometimes you must round up: 23 children and vans of 5 need 5 vans.
+</li>
+<li><strong>Subtracting the remainder instead of adding it in the check.</strong> The check is divisor × quotient + remainder.
+</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>17 ÷ 5</p><details class="practice-answer"><summary>Show answer</summary><p>3 remainder 2, since 3 × 5 = 15 and 17 − 15 = 2.</p></details></li><li><p>38 ÷ 6</p><details class="practice-answer"><summary>Show answer</summary><p>6 remainder 2, since 6 × 6 = 36 and 38 − 36 = 2.</p></details></li><li><p>You have 26 cookies and boxes hold 4. How many boxes to pack all of them?</p><details class="practice-answer"><summary>Show answer</summary><p>26 ÷ 4 = 6 remainder 2. Six boxes hold 24, and the last 2 still need a box, so 7 boxes.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Keep the objects out. Making real groups until the leftover
+                  cannot fill one is the meaning of the remainder, and it
+                  prevents the “ignore it” error later.
+                </p>
+                <p>
+                  Read the story twice: once for the arithmetic, once for the
+                  decision. “How many boxes?” often requires rounding up, while
+                  “how many full boxes?” does not.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Dividend = divisor × quotient + remainder.</li><li>The remainder is always less than the divisor.</li><li>Remainders must be interpreted in context, sometimes by rounding up.</li><li>Remainders are the doorway to fractions and decimals.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-6"><span class="nav-direction">← Previous module</span><span>Multiplying</span></a>
+<button class="complete-btn" type="button" data-complete="7" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#module-8"><span class="nav-direction">Next module →</span><span>Word problems</span></a>
+</footer>
+</div>
+</article>
+
+<article class="lesson-module" id="module-8" data-module="8" data-view hidden>
+<header class="lesson-header">
+<p class="lesson-kicker">Module 08 · Word problems</p>
+<h1 class="lesson-title">Same numbers, different questions</h1>
+<p class="lesson-subtitle">Decide what the story is counting before you multiply or divide.</p>
+<div class="lesson-meta"><span>8 min read</span><span>17 min with practice</span><span>Ages 7–12</span></div>
+<ul class="lesson-objectives"><li><span class="objective-num">1</span><span>Identify equal groups in a story</span></li><li><span class="objective-num">2</span><span>Choose between multiplication and division</span></li><li><span class="objective-num">3</span><span>Solve multi-step problems</span></li><li><span class="objective-num">4</span><span>Check the answer against the story</span></li></ul>
+</header>
+<div class="lesson-body">
+<section class="lesson-section">
+<h2>Why this matters</h2>
+<p>Word problems test whether the operations mean something to you. A student who only drills symbols will add every number they see. A student who models the story can tell that 3 boxes of 8 asks for a total, while 24 cookies into 3 boxes asks for a share.
+
+</p>
+<p>This is the same reasoning that later becomes algebra: name the unknown, write an equation, solve, and check.
+
+</p>
+</section>
+<section class="lesson-section">
+<h2>The big idea</h2>
+<p>Every multiplication or division story has the same skeleton: equal groups. Find the total, the number of groups, and the size of each group. What is unknown decides the operation.
+
+</p>
+<p>Total unknown → multiply. Group size or number of groups unknown → divide.
+
+</p>
+<p>If groups are not equal, do not multiply: add or subtract instead.
+
+</p>
+<div class="callout callout-tip"><span class="callout-label">The key idea</span>Draw the groups before calculating. A quick sketch of boxes and dots exposes what is known and what is missing.</div>
+</section>
+<section class="lesson-section">
+<h2>How it works</h2>
+<p>Step 1: retell the story. Step 2: name the quantities and units. Step 3: decide whether the groups are equal. Step 4: sketch boxes and dots, marking the unknown. Step 5: compute. Step 6: check the answer in the story.
+
+</p>
+<p>For multi-step problems, do one sketch per step and keep the units. “48 eggs, cartons of 6, then 3 cartons sold” needs a division and then a subtraction.
+
+</p>
+<p>Watch for leftover items: if the question asks how many containers are needed, round up. If it asks how many full containers, use the quotient.
+
+</p>
+</section>
+<section class="lesson-section">
+<h2>Worked example: three stories with 24 and 3</h2>
+<div class="worked-example"><p>Use the same numbers, change the question.</p><div class="example-step"><span class="step-num">1</span><div>“3 boxes with 8 cookies each. How many cookies?” Total unknown → 3 × 8 = 24.</div></div><div class="example-step"><span class="step-num">2</span><div>“24 cookies into 3 boxes equally. How many per box?” Group size unknown → 24 ÷ 3 = 8.</div></div><div class="example-step"><span class="step-num">3</span><div>“24 cookies, 8 per box. How many boxes?” Number of groups unknown → 24 ÷ 8 = 3.</div></div><div class="example-step"><span class="step-num">4</span><div>Check each: 3 × 8 = 24 in every story.</div></div></div><p class="example-result">One product, three questions. The sketch tells you which quantity is empty.</p>
+</section>
+<figure class="lesson-figure">
+              <div class="figure-media">
+                <img src="../assets/images/multiplication-division/word-problems-md.svg" data-png="../assets/images/multiplication-division/word-problems-md.png" alt="Three cards: three boxes of eight modeled by 3 × 8 = 24, twenty-four shared into three boxes modeled by 24 ÷ 3 = 8, and twenty-four in boxes of eight modeled by 24 ÷ 8 = 3." loading="lazy">
+              </div>
+              <figcaption>Same 24, three questions: total, size of each group, or number of groups. The unknown decides the operation.</figcaption>
+            </figure>
+<section class="lesson-section">
+<p class="section-kicker">Try it</p>
+<h2>Model before you compute</h2>
+<p class="section-intro">For each story, say what is known and what is unknown.</p>
+<ol class="practice-list"><li><p>“There are 6 tables with 4 chairs each.”</p><details class="practice-answer"><summary>Show answer</summary><p>Total unknown: 6 × 4 = 24 chairs.</p></details></li><li><p>“24 chairs arranged equally at 6 tables.”</p><details class="practice-answer"><summary>Show answer</summary><p>Group size unknown: 24 ÷ 6 = 4 chairs per table.</p></details></li><li><p>“24 chairs, 4 at each table.”</p><details class="practice-answer"><summary>Show answer</summary><p>Number of groups unknown: 24 ÷ 4 = 6 tables.</p></details></li></ol>
+</section>
+<div class="check">
+              <div class="check-head">
+                <span>Check</span>
+                <h3>Did the idea stick?</h3>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">There are 7 bags with 6 oranges each. How many oranges?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the total is unknown, so multiply: 7 × 6 = 42.">42</button>
+                  <button class="option-btn" type="button" data-hint="That is 7 + 6, which combines one bag and one orange count once.">13</button>
+                  <button class="option-btn" type="button" data-hint="That divides, but the total is what is missing here.">1</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+              <div class="quiz-item">
+                <p class="check-question">42 oranges packed into 7 bags equally. How many per bag?</p>
+                <div class="check-options">
+                  <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the group size is unknown: 42 ÷ 7 = 6.">6</button>
+                  <button class="option-btn" type="button" data-hint="That is the total, not the amount per bag.">42</button>
+                  <button class="option-btn" type="button" data-hint="That is 7 + 42. Packing splits the total; it does not add to it.">49</button>
+                </div>
+                <p class="check-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+<section class="lesson-section">
+<h2>Common mistakes</h2>
+<ul class="mistake-list">
+<li><strong>Picking an operation from a keyword.</strong> “Each” can signal multiplication or division. Model the story.
+</li>
+<li><strong>Forgetting the second step.</strong> Multi-step problems need one equation per step.
+</li>
+<li><strong>Ignoring the units and leftovers.</strong> 5 r 3 might mean 6 vans are needed, not 5.</li>
+</ul>
+</section>
+<section class="lesson-section">
+<h2>Practice</h2>
+<ol class="practice-list"><li><p>A page has 8 rows of 9 stickers. How many stickers?</p><details class="practice-answer"><summary>Show answer</summary><p>8 × 9 = 72 stickers.</p></details></li><li><p>72 stickers shared equally onto 8 pages. How many per page?</p><details class="practice-answer"><summary>Show answer</summary><p>72 ÷ 8 = 9 per page.</p></details></li><li><p>There are 50 eggs. Cartons hold 6. How many cartons are needed?</p><details class="practice-answer"><summary>Show answer</summary><p>50 ÷ 6 = 8 remainder 2. Eight cartons hold 48, and 2 eggs still need a carton, so 9 cartons.</p></details></li></ol>
+</section>
+<section class="lesson-section">
+<p class="section-kicker">For teachers &amp; parents</p>
+<details class="teacher-note">
+              <summary>Open the teaching note</summary>
+              <div class="teacher-body">
+                <p>
+                  Require a sketch before any calculation. Label the boxes and
+                  dots with units. The sketch does most of the reasoning.
+                </p>
+                <p>
+                  Give the same numbers with different questions back to back.
+                  The contrast builds the habit of reading for structure.
+                </p>
+              </div>
+            </details>
+</section>
+<section class="takeaways"><h2>Key takeaways</h2><ul><li>Equal groups are the skeleton of × and ÷ stories.</li><li>The unknown quantity chooses the operation.</li><li>Sketching prevents keyword guessing.</li><li>Check the answer, including the units, against the story.</li></ul></section>
+<footer class="lesson-footer">
+<a class="lesson-nav-link prev" href="#module-7"><span class="nav-direction">← Previous module</span><span>Remainders</span></a>
+<button class="complete-btn" type="button" data-complete="8" aria-pressed="false"><span class="check-mark" aria-hidden="true">✓</span><span class="complete-label">Mark complete</span></button>
+<a class="lesson-nav-link next" href="#final-challenge"><span class="nav-direction">Final challenge →</span><span>Show what you know</span></a>
+</footer>
+</div>
+</article>
+<section class="final-card final-view" id="final-challenge" data-view hidden aria-labelledby="final-title" data-success="Multiplication master! You can build products with groups and arrays, and divide with confidence.">
+          <p class="section-kicker">Put it all together</p>
+          <h2 id="final-title">Final challenge</h2>
+          <p>
+            Six questions that mix the whole course: equal groups, arrays,
+            times tables, division meanings, fact families, multiplying by place
+            value, remainders, and word problems. Answer one at a time; every
+            answer comes with an explanation.
+          </p>
+
+          <div class="final-score" aria-live="polite">
+            <strong id="final-score">0 / 6</strong>
+            <span>correct</span>
+            <span class="final-message" id="final-message">
+              Work through the questions — the explanations are part of the
+              learning.
+            </span>
+          </div>
+
+          <div class="check final-quiz" id="final-quiz">
+            <div class="quiz-item">
+              <p class="check-question">
+                What is 6 × 7?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="That is 6 + 7. Multiplication repeats the group.">13</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — six groups of seven make forty-two.">42</button>
+                <button class="option-btn" type="button" data-hint="That is 6 × 8, one group too many.">48</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                What is 56 ÷ 8?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 8 × 7 = 56, so 56 ÷ 8 = 7.">7</button>
+                <button class="option-btn" type="button" data-hint="That is the product. Division recovers a factor.">56</button>
+                <button class="option-btn" type="button" data-hint="8 ÷ 56 is less than one; check the family 8 × 7 = 56.">0.14</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                A rectangle has 5 rows of 9 dots. How many dots?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="That is 5 + 9, which counts one row and one column once.">14</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — an array with 5 rows and 9 columns has 45 dots.">45</button>
+                <button class="option-btn" type="button" data-hint="That would be 5 rows of 5. The columns are 9.">25</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                What is 24 × 3?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-hint="That adds 24 and 3. Multiply the places instead.">27</button>
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 20 × 3 = 60 and 4 × 3 = 12, so 72.">72</button>
+                <button class="option-btn" type="button" data-hint="That is 24 + 24, two groups instead of three.">48</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                What is 29 ÷ 4?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — 4 × 7 = 28, leaving 1, so the answer is 7 remainder 1.">7 remainder 1</button>
+                <button class="option-btn" type="button" data-hint="4 × 8 = 32, which is more than 29. Try one fewer group.">8 remainder 3</button>
+                <button class="option-btn" type="button" data-hint="A remainder of 5 would make another group of 4. Remainders are less than the divisor.">6 remainder 5</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-item">
+              <p class="check-question">
+                There are 6 bags with 7 oranges each. How many oranges?
+              </p>
+              <div class="check-options">
+                <button class="option-btn" type="button" data-correct="true" data-explain="Yes — the total is unknown, so multiply: 6 × 7 = 42.">42</button>
+                <button class="option-btn" type="button" data-hint="That is 6 + 7, not six groups of seven.">13</button>
+                <button class="option-btn" type="button" data-hint="That divides, but the total is what is missing.">1</button>
+              </div>
+              <p class="check-feedback" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="widget-controls">
+            <button class="btn-small" id="final-reset" type="button">
+              Reset challenge
+            </button>
+            <a class="btn-small" href="#module-1">Review the modules</a>
+          </div>
+        </section>
+        </div>
+      </div>
+    </div>
+
+<section class="reference-view" id="reference" data-view hidden>
+<div class="container reference-container">
+<header class="reference-header">
+<p class="section-kicker">Reference</p>
+<h1 tabindex="-1">Glossary &amp; research</h1>
+<p>The vocabulary of multiplication and division, plus the research and teaching sources behind this course. Use the glossary when a term needs a precise definition; use the research list when you want to read further.</p>
+</header>
+<section class="glossary" id="glossary" aria-labelledby="glossary-title">
+          <p class="section-kicker">Language of equal groups</p>
+          <h2 class="section-title" id="glossary-title">Glossary</h2>
+          <dl class="glossary-grid">
+            <div class="glossary-item">
+              <dt>Factor</dt>
+              <dd>One of the numbers being multiplied. In 4 × 6, the factors are 4 and 6.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Product</dt>
+              <dd>The result of a multiplication.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Multiple</dt>
+              <dd>A product of a number and a whole number: 12, 24, and 36 are multiples of 12.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Array</dt>
+              <dd>Objects arranged in equal rows and columns.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Commutative property</dt>
+              <dd>a × b = b × a. Turning the array does not change the total.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Distributive property</dt>
+              <dd>a × (b + c) = a × b + a × c. Splitting a factor into places preserves the product.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Dividend</dt>
+              <dd>The total being divided, as in 24 ÷ 6, where 24 is the dividend.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Divisor</dt>
+              <dd>The number you divide by: 6 in 24 ÷ 6.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Quotient</dt>
+              <dd>The result of a division.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Remainder</dt>
+              <dd>What is left after making as many whole groups as possible; always less than the divisor.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Sharing (partitive division)</dt>
+              <dd>Dividing a total into a known number of groups to find the size of each group.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Grouping (quotative division)</dt>
+              <dd>Dividing a total into groups of a known size to find how many groups.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Fact family</dt>
+              <dd>Two multiplication and two division equations that use the same three numbers.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Inverse operations</dt>
+              <dd>Operations that undo each other, such as multiplication and division.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Equal groups</dt>
+              <dd>Groups that contain the same number of items, the structure multiplication counts.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Times table</dt>
+              <dd>A grid of products organized by factor.</dd>
+            </div>
+            <div class="glossary-item">
+              <dt>Estimate</dt>
+              <dd>A nearby number used to judge whether an exact answer is reasonable.</dd>
+            </div>
+          </dl>
+        </section>
+<section class="references" id="references" aria-labelledby="references-title">
+          <p class="section-kicker">Where these ideas come from</p>
+          <h2 class="section-title" id="references-title">Research notes</h2>
+          <p class="course-intro-note">
+            The course sequence follows established research on how children
+            build multiplicative reasoning. These sources informed the modules,
+            the visual models, and the teaching notes.
+          </p>
+          <ol>
+            <li>
+              Vergnaud, G. (1983). Multiplicative structures. In R. Lesh &amp;
+              M. Landau (Eds.),
+              <em>Acquisition of Mathematics Concepts and Processes</em>
+              (pp. 127–174). Academic Press. — Conceptual fields for
+              multiplication and division.
+            </li>
+            <li>
+              Carpenter, T. P., Fennema, E., Franke, M. L., Levi, L., &amp;
+              Empson, S. B. (2015).
+              <em>Children’s Mathematics: Cognitively Guided Instruction</em>
+              (2nd ed.). Heinemann. — Problem types and children’s strategies.
+            </li>
+            <li>
+              Fuson, K. C. (2003). Developing mathematical power in whole number
+              operations. In J. Kilpatrick, W. G. Martin, &amp; D. Schifter
+              (Eds.), <em>A Research Companion to Principles and Standards for
+              School Mathematics</em> (pp. 69–112). NCTM.
+            </li>
+            <li>
+              Clements, D. H., &amp; Sarama, J. (2014).
+              <em>Learning and Teaching Early Math: The Learning Trajectories
+              Approach</em> (2nd ed.). Routledge. — Early multiplicative
+              trajectories.
+            </li>
+            <li>
+              National Council of Teachers of Mathematics (2000).
+              <em>Principles and Standards for School Mathematics.</em> NCTM. —
+              Number and operation standards.
+            </li>
+            <li>
+              National Research Council (2001).
+              <em>Adding It Up: Helping Children Learn Mathematics.</em> National
+              Academy Press. — Conceptual understanding, fluency, and strategic
+              competence.
+            </li>
+          </ol>
+        </section>
+</div>
+</section>
+  </main>
+
+  <footer class="course-footer">
+    <div class="container course-footer-inner">
+      <p>MathCourse · Multiplication &amp; Division · © <span id="year">2026</span></p>
+      <div class="footer-links">
+        <a href="../index.html#foundations">Back to the catalog</a>
+        <a href="#overview">Course map</a>
+        <a href="#reference">Glossary</a>
+        <a href="#reference">Research</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top" hidden>↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="../course.js"></script>
+  <script src="../multiplication-division.js"></script>
+</body>
+</html>

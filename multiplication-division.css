@@ -1,0 +1,261 @@
+/* ==========================================================================
+   Multiplication & Division — course-specific components
+   ========================================================================== */
+
+/* Equal-groups lab -------------------------------------------------------- */
+
+.equal-target {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 14px;
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-2);
+  font-size: 0.95rem;
+}
+
+.equal-target strong {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--accent);
+}
+
+.equal-stage {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: 10px;
+  min-height: 90px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface-2);
+}
+
+.equal-group-box {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  place-items: center;
+  gap: 6px;
+  min-height: 64px;
+  padding: 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.equal-dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #0b7a55;
+}
+
+.equal-equation {
+  margin: 12px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.equal-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+/* Array lab --------------------------------------------------------------- */
+
+.array-stage {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface-2);
+}
+
+.array-grid {
+  display: grid;
+  gap: 7px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.array-cell {
+  width: clamp(16px, 4.4vw, 26px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #3056d3;
+}
+
+.array-equation {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.array-note {
+  margin: 0;
+  color: var(--faint);
+  font-size: 0.86rem;
+}
+
+/* Fact family ------------------------------------------------------------- */
+
+.fact-stage {
+  display: grid;
+  gap: 16px;
+}
+
+.fact-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.fact-number {
+  display: grid;
+  place-items: center;
+  width: clamp(64px, 16vw, 88px);
+  aspect-ratio: 1;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 5vw, 2.2rem);
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+}
+
+.fact-number.whole {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+  color: var(--accent);
+}
+
+.fact-question {
+  margin: 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+.fact-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.fact-options .option-btn {
+  justify-content: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.fact-family-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fact-family-list li {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-2);
+  font-weight: 700;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.fact-family-list:empty {
+  display: none;
+}
+
+/* Remainder lab ----------------------------------------------------------- */
+
+.remainder-problem {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 6vw, 2.6rem);
+  font-weight: 700;
+  text-align: center;
+}
+
+.remainder-stage {
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface-2);
+}
+
+.remainder-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.remainder-row.is-leftover {
+  border-style: dashed;
+  border-color: #f2a93b;
+  background: #fdf0d8;
+}
+
+[data-theme="dark"] .remainder-row.is-leftover {
+  background: rgba(242, 169, 59, 0.12);
+}
+
+.remainder-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #0b7a55;
+}
+
+.remainder-row.is-leftover .remainder-dot {
+  background: #c77a1e;
+}
+
+.remainder-label {
+  margin-left: auto;
+  color: var(--faint);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.remainder-readout {
+  margin: 10px 0 0;
+  font-weight: 600;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+  .equal-controls,
+  .fact-options,
+  .fact-family-list {
+    grid-template-columns: 1fr;
+  }
+}
