@@ -89,7 +89,9 @@ destructive actions. Legacy course progress keys are never modified.
 - **New concept:** add an entry to `js/data/concepts.js` (id, name, subject,
   level, topic, prerequisites).
 - **New prerequisite between subjects:** add it to
-  `js/data/graph-links.js`.
+  `js/data/graph-links.js`. Subject prerequisites are currently curated for
+  most of the catalog; subjects without metadata stay visible in the graph and
+  are reported by the analytics instead of being guessed.
 - **New question family:** create a template with
   `MC.Generators.define({ id, subject, topic, generate(rng, difficulty) {…}, verify(question) {…} })`
   in a file under `js/engines/generators/` and load it in `study.html`.

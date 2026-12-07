@@ -613,7 +613,17 @@
                   .slice(0, 4)
                   .map((item) => `${item.label} (${item.degree})`)
                   .join(", ")}`
-              ))
+              ),
+              graphStats.cycles.length
+                ? h(
+                    "p",
+                    { class: "small", style: { color: "var(--bad)" } },
+                    `Prerequisite cycles detected: ${graphStats.cycles
+                      .slice(0, 2)
+                      .map((cycle) => cycle.join(" → "))
+                      .join(" | ")}`
+                  )
+                : null)
             )
           ),
           h(

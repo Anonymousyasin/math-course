@@ -88,6 +88,35 @@
     return order;
   }
 
+  /** Directed cycles among prerequisite edges. Empty means the data is a DAG. */
+  function findCycles(graph, nodeIds) {
+    const allowed = nodeIds ? new Set(nodeIds) : null;
+    const color = new Map();
+    const stack = [];
+    const cycles = [];
+    const visit = (id) => {
+      color.set(id, 1);
+      stack.push(id);
+      nextEdgesOut(graph, id).forEach((edge) => {
+        if (allowed && !allowed.has(edge.to)) return;
+        const state = color.get(edge.to) || 0;
+        if (state === 1) {
+          const start = stack.indexOf(edge.to);
+          cycles.push([...stack.slice(start), edge.to]);
+        } else if (state === 0) {
+          visit(edge.to);
+        }
+      });
+      stack.pop();
+      color.set(id, 2);
+    };
+    const ids = allowed ? [...allowed] : [...graph.nodes.keys()];
+    ids.forEach((id) => {
+      if (!color.get(id)) visit(id);
+    });
+    return cycles;
+  }
+
   function shortestPath(graph, fromId, toId) {
     if (fromId === toId) return [fromId];
     const previous = new Map([[fromId, null]]);
@@ -134,18 +163,19 @@
     const ordered = topologicalSort(graph, [...prerequisiteNodes, goalId]);
 
     const essential = new Set();
-    // A prerequisite is essential when some path to the goal uses a
-    // concept-level prerequisite edge.
+    // The primary evidence depends on the goal: explicit concept prerequisites
+    // for a concept, curated subject metadata for a subject. Everything else
+    // reached in the closure is recommended rather than required.
+    const primarySource =
+      goal.kind === "subject" ? "subject-metadata" : "concept";
     prerequisiteNodes.forEach((id) => {
       nextEdgesOut(graph, id).forEach((edge) => {
-        if (edge.from === id && edge.source === "concept") essential.add(id);
+        if (edge.from === id && edge.source === primarySource) essential.add(id);
       });
     });
-    if (goal.kind === "concept" && prereqEdgesIn(graph, goalId).some((e) => e.source === "concept")) {
-      prereqEdgesIn(graph, goalId).forEach((e) => {
-        if (e.source === "concept") essential.add(e.from);
-      });
-    }
+    prereqEdgesIn(graph, goalId).forEach((edge) => {
+      if (edge.source === primarySource) essential.add(edge.from);
+    });
 
     const steps = ordered.map((id) => {
       const node = graph.nodes.get(id);
@@ -256,6 +286,7 @@
       states,
       mostConnected,
       suggestedNext,
+      cycles: findCycles(graph).slice(0, 20),
     };
   }
 
@@ -275,6 +306,7 @@
     descendants,
     topologicalSort,
     shortestPath,
+    findCycles,
     learningPath,
     analytics,
     highlightChain,
