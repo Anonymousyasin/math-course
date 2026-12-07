@@ -43,6 +43,7 @@
       const c = a * x + b;
       return G.buildNumeric(rng, {
         prompt: `Solve for x: ${a}x${signed(b)} = ${c}.`,
+        type: "equation",
         value: x,
         display: String(x),
         difficulty,

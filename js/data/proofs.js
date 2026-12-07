@@ -65,8 +65,8 @@
     steps: [
       { id: "i1", text: "Base case n = 1: the left side is 1 and the right side is 1(2)/2 = 1.", role: "base" },
       { id: "i2", text: "Inductive hypothesis: assume 1 + ⋯ + n = n(n+1)/2 for some n ≥ 1.", role: "hypothesis" },
-      { id: "i3", text: "Then 1 + ⋯ + n + (n+1) = n(n+1)/2 + (n+1).", role: "step" },
-      { id: "i4", text: "This simplifies to (n+1)(n+2)/2, which is the formula with n+1 in place of n.", role: "step" },
+      { id: "i3", text: "Then $1 + \\cdots + n + (n+1) = \\frac{n(n+1)}{2} + (n+1)$.", role: "step" },
+      { id: "i4", text: "This simplifies to $\\frac{(n+1)(n+2)}{2}$, which is the formula with $n+1$ in place of $n$.", role: "step" },
       { id: "i5", text: "By induction, the formula holds for all n ≥ 1.", role: "conclusion" },
     ],
     tasks: [
@@ -112,7 +112,7 @@
     statement: "Prove that there are infinitely many prime numbers.",
     steps: [
       { id: "p1", text: "Suppose, for contradiction, that there are finitely many primes: p₁, …, pₙ.", role: "assumption" },
-      { id: "p2", text: "Consider N = p₁p₂⋯pₙ + 1.", role: "construction" },
+      { id: "p2", text: "Consider $N = p_1 p_2 \\cdots p_n + 1$.", role: "construction" },
       { id: "p3", text: "For each pᵢ, N leaves remainder 1, so no pᵢ divides N.", role: "step" },
       { id: "p4", text: "But N > 1 has a prime factor by the fundamental theorem of arithmetic.", role: "step" },
       { id: "p5", text: "That prime factor is not in the list, contradicting completeness.", role: "contradiction" },

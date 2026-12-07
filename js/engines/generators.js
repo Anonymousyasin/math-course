@@ -86,7 +86,7 @@
     }));
     const correctChoice = choices.find((choice) => choice.correct);
     return {
-      type: "multiple-choice",
+      type: spec.type || "multiple-choice",
       prompt: spec.prompt,
       choices,
       answer: { kind: "choice", value: correctChoice.id },
@@ -104,7 +104,7 @@
   /** Builds a numeric-answer question input. */
   function buildNumeric(rng, spec) {
     return {
-      type: "numerical",
+      type: spec.type || "numerical",
       prompt: spec.prompt,
       choices: [],
       answer: {

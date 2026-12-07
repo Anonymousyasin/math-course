@@ -182,7 +182,7 @@ palette-matched prompts for the Counting images are in
 Open `study.html` (or the **Study hub** link in the catalog header). The hub
 includes:
 
-- **Adaptive problem engine** — 31 parameterized question families across
+- **Adaptive problem engine** — 34 parameterized question families across
   arithmetic, fractions, decimals, percent, algebra, geometry, calculus, set
   theory, logic, linear algebra, and probability. Every generated question is
   validated and independently verified where possible.

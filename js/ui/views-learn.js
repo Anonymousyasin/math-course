@@ -574,6 +574,21 @@
           })(),
           element,
           h(
+            "details",
+            { class: "proof-task" },
+            h("summary", {}, "Scratchpad"),
+            h("textarea", {
+              class: "code-block",
+              placeholder: "Work it out here — this is not graded.",
+              value: workspace.scratch || "",
+              on: {
+                input: (event) => {
+                  workspace.scratch = event.target.value;
+                },
+              },
+            })
+          ),
+          h(
             "ul",
             { class: "hint-list" },
             workspace.hints.map((hint, index) => h("li", {}, `Hint ${index + 1}: ${hint}`))
@@ -582,7 +597,14 @@
             "div",
             { class: "btn-row" },
             submit,
-            hintButton
+            hintButton,
+            button("Skip", {
+              onClick: () => {
+                session.current = null;
+                ctx.state.workspace = null;
+                renderPractice(UI.qs("#app"), ctx);
+              },
+            })
           ),
           feedback
         )

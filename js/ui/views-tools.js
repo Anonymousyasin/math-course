@@ -7,7 +7,7 @@
   const MC = (global.MC = global.MC || {});
   const UI = MC.UI;
   const Views = (MC.Views = MC.Views || {});
-  const { h, chip, meter, panel, field, button, empty, timeAgo } = UI;
+  const { h, chip, meter, panel, field, button, empty, timeAgo, renderText } = UI;
 
   const STATE_COLORS = MC.GraphView.STATE_COLORS;
   const STATE_LABELS = {
@@ -707,7 +707,7 @@
       )
     );
     const body = h("div", { class: "statement-body" });
-    body.append(h("p", {}, statement.body));
+    body.append(h("p", {}, mathText(statement.body)));
     if (statement.latex) {
       const math = h("div", { class: "statement-latex" });
       try {
@@ -773,7 +773,7 @@
             "div",
             { class: "proof-step" },
             h("span", { class: "proof-index" }, String(index + 1)),
-            h("span", {}, step.text, " ", h("span", { class: "small faint" }, `(${step.role})`))
+            h("span", {}, mathText(step.text), " ", h("span", { class: "small faint" }, `(${step.role})`))
           )
         )
       )
@@ -810,6 +810,12 @@
     );
     card.append(body);
     return card;
+  }
+
+  function mathText(text) {
+    const span = h("span", {});
+    renderText(span, text);
+    return span;
   }
 
   function statementRefs(items) {
