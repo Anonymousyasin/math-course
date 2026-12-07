@@ -177,4 +177,82 @@
       },
     ],
   });
+
+  P.define({
+    id: "proof:solve-linear",
+    title: "Solve 3x + 5 = 20",
+    subject: "Algebra",
+    method: "direct",
+    concepts: ["concept:equation", "concept:inverse-operations"],
+    statement: "Solve 3x + 5 = 20, justifying each step.",
+    steps: [
+      { id: "l1", text: "Start with $3x + 5 = 20$.", role: "given" },
+      { id: "l2", text: "Subtract 5 from both sides: $3x = 15$.", role: "step" },
+      { id: "l3", text: "Divide both sides by 3: $x = 5$.", role: "step" },
+      { id: "l4", text: "Check: $3(5) + 5 = 20$.", role: "check" },
+    ],
+    tasks: [
+      {
+        type: "complete-step",
+        prompt: "Subtract 5 from both sides of $3x + 5 = 20$.",
+        previous: "3x + 5 = 20",
+        answer: "3x = 15",
+        verify: "equation",
+        hints: [
+          "Do the same thing to both sides.",
+          "$5 - 5 = 0$ and $20 - 5 = 15$.",
+          "The equation becomes $3x = 15$.",
+        ],
+        explanation: "Subtracting the same quantity from both sides preserves the solution set.",
+        difficulty: "easy",
+      },
+      {
+        type: "complete-step",
+        prompt: "Divide both sides of $3x = 15$ by 3.",
+        previous: "3x = 15",
+        answer: "x = 5",
+        verify: "equation",
+        hints: [
+          "Divide each side by the coefficient of x.",
+          "$15 \\div 3 = 5$.",
+          "The equation becomes $x = 5$.",
+        ],
+        explanation: "Dividing both sides by the same nonzero number preserves the solution set.",
+        difficulty: "easy",
+      },
+    ],
+  });
+
+  P.define({
+    id: "proof:demorgan",
+    title: "De Morgan's law",
+    subject: "Logic",
+    method: "direct",
+    concepts: ["concept:proposition", "concept:logic-connective", "concept:equivalence"],
+    statement: "Show that $\\neg(P \\land Q)$ is logically equivalent to $\\neg P \\lor \\neg Q$.",
+    steps: [
+      { id: "d1", text: "Consider $\\neg(P \\land Q)$: it is false exactly when $P \\land Q$ is true.", role: "reasoning" },
+      { id: "d2", text: "$P \\land Q$ is true exactly when both $P$ and $Q$ are true.", role: "reasoning" },
+      { id: "d3", text: "So $\\neg(P \\land Q)$ is true exactly when at least one of $P$, $Q$ is false.", role: "step" },
+      { id: "d4", text: "That is exactly the meaning of $\\neg P \\lor \\neg Q$.", role: "step" },
+      { id: "d5", text: "The two propositions have the same truth value in every case, so they are equivalent.", role: "conclusion" },
+    ],
+    tasks: [
+      {
+        type: "complete-step",
+        prompt: "Complete the equivalence: $\\neg(P \\land Q) \\equiv$ ?",
+        previous: "¬(P ∧ Q)",
+        answer: "¬P ∨ ¬Q",
+        verify: "logic",
+        hints: [
+          "When is the left side false?",
+          "It is false when both P and Q are true.",
+          "Therefore it is true when P is false or Q is false.",
+        ],
+        explanation: "The exhaustive truth table confirms the two propositions agree in all four cases.",
+        difficulty: "intermediate",
+      },
+    ],
+  });
+
 })(typeof window !== "undefined" ? window : globalThis);

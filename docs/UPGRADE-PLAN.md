@@ -143,7 +143,9 @@ existing course suites.
 
 - LaTeX support is a documented subset rendered to MathML, not a full TeX
   engine.
-- Proof verification is exact for algebraic equality steps; other proof
+- Proof verification is exact for algebraic equality steps (polynomial
+  identities), propositional equivalences (exhaustive truth tables), and
+  single-variable equation steps (solution-set comparison). Other proof
   feedback is pedagogical, clearly labelled.
 - The concept graph is seeded from curated data files. Adding a subject to
   `data.js` registers it automatically, but concept-level prerequisite

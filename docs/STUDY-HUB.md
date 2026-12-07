@@ -72,8 +72,9 @@ natively. The Proofs tab lists proof exercises; **Start proof practice** opens
 them in Practice.
 
 Proof feedback is labelled honestly: algebraic steps are checked as exact
-polynomial identities where possible; everything else is pedagogical feedback,
-not formal verification.
+polynomial identities, propositional equivalences by exhaustive truth tables,
+and equation steps by exact solution-set comparison where possible. Everything
+else is pedagogical feedback, not formal verification.
 
 ## Data and backups
 

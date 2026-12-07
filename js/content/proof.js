@@ -282,12 +282,125 @@
    * Check whether two expression strings are equivalent.
    * Returns { equivalent, method, detail }.
    */
+  function polyProportional(a, b) {
+    const length = Math.max(a.length, b.length);
+    const get = (poly, index) => poly[index] || frac(0);
+    let ratio = null;
+    for (let i = 0; i < length; i += 1) {
+      const x = get(a, i);
+      const y = get(b, i);
+      if (x.n === 0 && y.n === 0) continue;
+      if (x.n === 0 || y.n === 0) return false;
+      const r = fDiv(y, x);
+      if (!ratio) ratio = r;
+      else if (!fEq(r, ratio)) return false;
+    }
+    return true;
+  }
+
+  function verifyEquationStep(before, after) {
+    const split = (text) => {
+      const parts = String(text).split("=");
+      return parts.length === 2 ? parts : null;
+    };
+    const left = split(before);
+    const right = split(after);
+    if (!left || !right) {
+      return {
+        equivalent: false,
+        method: "unverifiable",
+        detail: "An equation step needs exactly one = sign on each side.",
+      };
+    }
+    try {
+      const diffA = { type: "sub", left: parse(left[0]), right: parse(left[1]) };
+      const diffB = { type: "sub", left: parse(right[0]), right: parse(right[1]) };
+      const vars = [...new Set([...variablesOf(diffA), ...variablesOf(diffB)])];
+      const variable = vars.length === 1 ? vars[0] : "x";
+      const polyA = vars.length <= 1 ? toPoly(diffA, variable) : null;
+      const polyB = vars.length <= 1 ? toPoly(diffB, variable) : null;
+
+      if (polyA && polyB) {
+        if (polyProportional(polyA, polyB)) {
+          return {
+            equivalent: true,
+            method: "equation-equivalence",
+            detail:
+              "Both equations reduce to proportional polynomials, so they have the same solution set.",
+          };
+        }
+        return {
+          equivalent: false,
+          method: "equation-equivalence",
+          detail:
+            "The reduced equations are not proportional, so the solution set may have changed.",
+        };
+      }
+
+      // Multivariate equations: compare the difference functions numerically.
+      const samples = [
+        Object.fromEntries(vars.map((name, i) => [name, frac(2 + i)])),
+        Object.fromEntries(vars.map((name, i) => [name, frac(-3 - i)])),
+        Object.fromEntries(vars.map((name, i) => [name, frac(5 + 2 * i, 2)])),
+      ];
+      let ratio = null;
+      for (const env of samples) {
+        const a = evaluate(diffA, env);
+        const b = evaluate(diffB, env);
+        if (a.n === 0 && b.n === 0) continue;
+        if (a.n === 0 || b.n === 0) {
+          return {
+            equivalent: false,
+            method: "numerical-sampling",
+            detail: "One equation vanishes where the other does not.",
+          };
+        }
+        const r = fDiv(b, a);
+        if (!ratio) ratio = r;
+        else if (!fEq(r, ratio)) {
+          return {
+            equivalent: false,
+            method: "numerical-sampling",
+            detail: "The two equations are not proportional.",
+          };
+        }
+      }
+      return {
+        equivalent: true,
+        method: "numerical-sampling",
+        detail:
+          "The equations agreed at the sampled points. This is evidence, not a formal proof.",
+      };
+    } catch (error) {
+      return { equivalent: false, method: "unverifiable", detail: error.message };
+    }
+  }
+
   function verifyStep(before, after) {
+    const textA = String(before);
+    const textB = String(after);
+
+    // Propositional-logic steps: exhaustive truth tables are exact.
+    if (MC.Logic && /[¬∧∨→↔]/.test(textA + textB)) {
+      const verdict = MC.Logic.equivalent(textA, textB);
+      if (verdict.equivalent !== null) {
+        return {
+          ...verdict,
+          method: verdict.method === "truth-table" ? "truth-table" : verdict.method,
+        };
+      }
+    }
+
+    // Equation steps: compare the reduced equations exactly.
+    if (textA.includes("=") || textB.includes("=")) {
+      return verifyEquationStep(textA, textB);
+    }
+
     let astA;
     let astB;
     try {
-      astA = parse(before);
-      astB = parse(after);
+      astA = parse(textA);
+      astB = parse(textB);
     } catch (error) {
       return { equivalent: false, method: "unverifiable", detail: error.message };
     }
@@ -490,7 +603,7 @@
 
     // complete-step: first try algebraic equivalence with the expected step.
     const expected = task.answer;
-    if (task.verify === "algebra" && task.previous) {
+    if (task.verify && task.previous) {
       const verdict = verifyStep(task.previous, response);
       const matchesExpected = normalize(response) === normalize(expected);
       const correct = verdict.equivalent || matchesExpected;
