@@ -812,6 +812,108 @@
     return card;
   }
 
+  function statementRefs(items) {
+    if (!items || !items.length) return null;
+    return h(
+      "ul",
+      { class: "edge-list" },
+      items.map((statement) =>
+        h("li", {}, h("strong", {}, statement.title), " ", chip(statement.type, "info"))
+      )
+    );
+  }
+
+  function courseMetadataCard(meta) {
+    const section = (title, body) =>
+      body
+        ? h(
+            "div",
+            { style: { marginTop: "14px" } },
+            h("h4", { style: { margin: "0 0 4px", fontSize: "0.85rem" } }, title),
+            body
+          )
+        : null;
+
+    return h(
+      "div",
+      {},
+      h("h3", { style: { margin: "0" } }, meta.subject),
+      h(
+        "div",
+        { class: "detail-meta" },
+        meta.level ? chip(meta.level) : null,
+        meta.strand ? chip(meta.strand) : null,
+        chip(`${meta.prerequisites.length} prerequisites`)
+      ),
+      meta.prerequisites.length
+        ? h("p", { class: "small muted" }, `Prerequisites: ${meta.prerequisites.join(", ")}`)
+        : null,
+      meta.preparation ? h("p", { class: "small" }, meta.preparation) : null,
+      section(
+        "Learning objectives",
+        meta.objectives.length
+          ? h("ul", { class: "hint-list" }, meta.objectives.map((item) => h("li", {}, item)))
+          : null
+      ),
+      section("Core definitions", statementRefs(meta.resolved.definitions)),
+      section("Essential theorems", statementRefs(meta.resolved.theorems)),
+      section(
+        "Important proofs",
+        meta.resolved.proofs.length
+          ? h(
+              "ul",
+              { class: "edge-list" },
+              meta.resolved.proofs.map((proof) =>
+                h("li", {}, proof.title, " ", chip(proof.method))
+              )
+            )
+          : null
+      ),
+      section(
+        "Applications",
+        meta.applications.length
+          ? h("ul", { class: "hint-list" }, meta.applications.map((item) => h("li", {}, item)))
+          : null
+      ),
+      section(
+        "Advanced exercises",
+        meta.exercises.length
+          ? h(
+              "ul",
+              { class: "edge-list" },
+              meta.exercises.map((exercise) =>
+                h(
+                  "li",
+                  {},
+                  chip(exercise.concept || "exercise"),
+                  " ",
+                  (exercise.generators || []).map((generator) => chip(generator, "info"))
+                )
+              )
+            )
+          : null
+      ),
+      section("Further reading", statementRefs(meta.resolved.furtherReading)),
+      section(
+        "Related subjects",
+        meta.relatedSubjects.length
+          ? h(
+              "div",
+              { style: { display: "flex", flexWrap: "wrap", gap: "5px" } },
+              meta.relatedSubjects.map((subject) => chip(subject))
+            )
+          : null
+      ),
+      meta.missing.length
+        ? h(
+            "p",
+            { class: "small", style: { color: "var(--bad)" } },
+            `Missing references: ${meta.missing.join(", ")}`
+          )
+        : null
+    );
+  }
+
   Views.library = {
     render(root, ctx) {
       const state =
@@ -832,11 +934,47 @@
             state.tab = "proofs";
             ctx.refresh();
           },
+        }),
+        button("Courses", {
+          variant: state.tab === "courses" ? "solid" : "",
+          onClick: () => {
+            state.tab = "courses";
+            ctx.refresh();
+          },
         })
       );
 
       const content = h("div", { class: "stack" });
-      if (state.tab === "proofs") {
+      if (state.tab === "courses") {
+        const profiles = MC.CourseMetadata.list();
+        if (!profiles.length) {
+          content.append(empty("No course metadata yet."));
+        } else {
+          const active = state.courseSubject || profiles[0].subject;
+          const subjectSelect = h(
+            "select",
+            {
+              on: {
+                change: (event) => {
+                  state.courseSubject = event.target.value;
+                  ctx.refresh();
+                },
+              },
+            },
+            profiles.map((profile) =>
+              h(
+                "option",
+                { value: profile.subject, selected: profile.subject === active },
+                profile.subject
+              )
+            )
+          );
+          content.append(
+            h("div", { class: "form-row" }, field("Subject", subjectSelect)),
+            courseMetadataCard(MC.CourseMetadata.resolve(active))
+          );
+        }
+      } else if (state.tab === "proofs") {
         const exercises = MC.Proof.list();
         if (!exercises.length) content.append(empty("No proof exercises yet."));
         exercises.forEach((exercise) => content.append(proofCard(exercise, ctx)));
@@ -872,7 +1010,7 @@
           {},
           panel(
             "Mathematical library",
-            `${MC.Statements.count()} statements · ${MC.Proof.count()} proof exercises`,
+            `${MC.Statements.count()} statements · ${MC.Proof.count()} proof exercises · ${MC.CourseMetadata.count()} course profiles`,
             tabs,
             h("div", { style: { marginTop: "16px" } }, content)
           )

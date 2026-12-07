@@ -147,6 +147,87 @@
     };
   }
 
+  /** Builds a true/false question input. */
+  function buildTrueFalse(rng, spec) {
+    return buildChoice(rng, {
+      ...spec,
+      correct: spec.value ? "True" : "False",
+      distractors: [{ label: spec.value ? "False" : "True", errorTag: "negated-truth" }],
+      type: "true-false",
+    });
+  }
+
+  /** Builds a multiple-select question input. */
+  function buildMultiSelect(rng, spec) {
+    const entries = [
+      ...spec.correct.map((label) => ({ label, correct: true })),
+      ...(spec.distractors || []).map((item) =>
+        typeof item === "string" ? { label: item } : { ...item, correct: false }
+      ),
+    ];
+    const shuffled = rng.shuffle(entries);
+    const choices = shuffled.map((entry, index) => ({
+      id: `c${index + 1}`,
+      label: entry.label,
+      correct: Boolean(entry.correct),
+      errorTag: entry.errorTag || null,
+      feedback: entry.feedback || "",
+    }));
+    return {
+      type: "multiple-select",
+      prompt: spec.prompt,
+      choices,
+      answer: {
+        kind: "multi-choice",
+        value: choices.filter((choice) => choice.correct).map((choice) => choice.id),
+      },
+      explanation: spec.explanation,
+      hints: spec.hints,
+      steps: spec.steps || [],
+      estimatedSeconds: spec.estimatedSeconds,
+      cognitive: spec.cognitive || "analysis",
+      objective: spec.objective,
+      prerequisites: spec.prerequisites,
+      difficulty: spec.difficulty,
+    };
+  }
+
+  /** Builds a fill-in-the-blanks question input. */
+  function buildFillBlanks(rng, spec) {
+    return {
+      type: "fill-blanks",
+      prompt: spec.prompt,
+      choices: [],
+      answer: { kind: "fill-blanks", value: spec.blanks },
+      explanation: spec.explanation,
+      hints: spec.hints,
+      steps: spec.steps || [],
+      estimatedSeconds: spec.estimatedSeconds,
+      cognitive: spec.cognitive || "application",
+      objective: spec.objective,
+      prerequisites: spec.prerequisites,
+      difficulty: spec.difficulty,
+    };
+  }
+
+  /** Builds a matching question input from a plain object of pairs. */
+  function buildMatching(rng, spec) {
+    return {
+      type: "matching",
+      prompt: spec.prompt,
+      choices: [],
+      answer: { kind: "matching", value: spec.pairs },
+      explanation: spec.explanation,
+      hints: spec.hints,
+      steps: spec.steps || [],
+      estimatedSeconds: spec.estimatedSeconds,
+      cognitive: spec.cognitive || "understanding",
+      objective: spec.objective,
+      prerequisites: spec.prerequisites,
+      difficulty: spec.difficulty,
+    };
+  }
+
   function generate(id, options = {}) {
     const template = get(id);
     if (!template) throw new Error(`Unknown template ${id}`);
@@ -220,6 +301,10 @@
     buildChoice,
     buildNumeric,
     buildText,
+    buildTrueFalse,
+    buildMultiSelect,
+    buildFillBlanks,
+    buildMatching,
     nearestDifficulty,
     _templates: templates,
   };
