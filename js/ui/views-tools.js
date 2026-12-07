@@ -773,7 +773,7 @@
       )
     );
     const body = h("div", { class: "statement-body" });
-    body.append(h("p", {}, exercise.statement));
+    body.append(h("p", {}, mathText(exercise.statement)));
     body.append(
       h(
         "div",

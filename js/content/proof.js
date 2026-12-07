@@ -391,6 +391,28 @@
       }
     }
 
+    // Set-theoretic identities: exhaustive membership tables.
+    if (MC.SetLogic && /[∪∩∅⊆]|\\cup|\\cap/.test(textA + textB)) {
+      const a = textA.split("=");
+      const b = textB.split("=");
+      if (a.length === 2 && b.length === 2) {
+        const left = MC.SetLogic.equivalent(a[0], b[0]);
+        const right = MC.SetLogic.equivalent(a[1], b[1]);
+        if (left.equivalent !== null && right.equivalent !== null) {
+          const equivalent = left.equivalent && right.equivalent;
+          return {
+            equivalent,
+            method: "membership-table",
+            detail: equivalent
+              ? "Both sides of the identity agree in every membership case."
+              : left.detail || right.detail,
+          };
+        }
+      }
+      const verdict = MC.SetLogic.equivalent(textA, textB);
+      if (verdict.equivalent !== null) return verdict;
+    }
+
     // Equation steps: compare the reduced equations exactly.
     if (textA.includes("=") || textB.includes("=")) {
       return verifyEquationStep(textA, textB);
@@ -453,6 +475,68 @@
       equivalent: true,
       method: "numerical-sampling",
       detail: `Agreed at ${checked} rational sample points. This is pedagogical evidence, not a formal proof.`,
+    };
+  }
+
+  /**
+   * Does the conclusion follow from the premises?
+   * Exact for propositional logic (truth tables) and set statements
+   * (membership tables).
+   */
+  function verifyInference(premises, conclusion) {
+    const list = (premises || []).map(String);
+    const text = String(conclusion ?? "");
+
+    if (MC.SetLogic && /[∪∩∅⊆]|\\cup|\\cap/.test(list.join("") + text)) {
+      return MC.SetLogic.entails(list, text);
+    }
+
+    if (MC.Logic) {
+      try {
+        const parsedPremises = list.map((premise) => MC.Logic.parse(premise));
+        const parsedConclusion = MC.Logic.parse(text);
+        const vars = [
+          ...new Set([
+            ...parsedPremises.flatMap((ast) => MC.Logic.variables(ast)),
+            ...MC.Logic.variables(parsedConclusion),
+          ]),
+        ].sort();
+        if (vars.length <= 10) {
+          const total = 2 ** vars.length;
+          for (let mask = 0; mask < total; mask += 1) {
+            const env = {};
+            vars.forEach((name, index) => {
+              env[name] = Boolean((mask >> (vars.length - 1 - index)) & 1);
+            });
+            const premisesHold = parsedPremises.every((ast) =>
+              MC.Logic.evaluate(ast, env)
+            );
+            if (premisesHold && !MC.Logic.evaluate(parsedConclusion, env)) {
+              return {
+                valid: false,
+                method: "truth-table",
+                detail: `The premises hold but the conclusion is false when ${vars
+                  .map((name) => `${name}=${env[name]}`)
+                  .join(", ")}.`,
+                counterexample: env,
+              };
+            }
+          }
+          return {
+            valid: true,
+            method: "truth-table",
+            detail: `Exhaustive truth table over ${vars.length} variable(s); the premises imply the conclusion.`,
+          };
+        }
+      } catch (error) {
+        return { valid: null, method: "unparseable", detail: error.message };
+      }
+    }
+
+    return {
+      valid: null,
+      method: "unverifiable",
+      detail: "This inference is not in a form that can be checked automatically.",
     };
   }
 
@@ -579,6 +663,21 @@
     const task = exercise.tasks[taskIndex];
     if (!task) return { correct: false, verification: "unknown" };
 
+    if (task.type === "deduce") {
+      const verdict = verifyInference(task.premises || [], response);
+      const matches = normalize(response) === normalize(task.answer);
+      const valid = verdict.valid === true || matches;
+      return {
+        correct: valid,
+        verification: verdict.method,
+        feedback: valid
+          ? `The conclusion follows. ${verdict.detail}`
+          : `This does not follow. ${verdict.detail}`,
+        expected: task.answer,
+        detail: verdict.detail,
+      };
+    }
+
     if (task.type === "identify-error") {
       return {
         correct: response === task.answer,
@@ -653,6 +752,7 @@
     toQuestion,
     checkTask,
     verifyStep,
+    verifyInference,
     parse,
     progressFor,
     count: () => proofs.size,

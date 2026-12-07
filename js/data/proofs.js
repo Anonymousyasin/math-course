@@ -255,4 +255,69 @@
     ],
   });
 
+
+  P.define({
+    id: "proof:set-subset-transitive",
+    title: "Subset is transitive",
+    subject: "Set theory",
+    method: "direct",
+    concepts: ["concept:set", "concept:subset", "concept:direct-proof"],
+    statement: "Prove: if $A \\subseteq B$ and $B \\subseteq C$, then $A \\subseteq C$.",
+    steps: [
+      { id: "t1", text: "Assume $A \\subseteq B$ and $B \\subseteq C$.", role: "assumption" },
+      { id: "t2", text: "Let $x \\in A$ be arbitrary.", role: "step" },
+      { id: "t3", text: "Since $A \\subseteq B$, $x \\in B$.", role: "step" },
+      { id: "t4", text: "Since $B \\subseteq C$, $x \\in C$.", role: "step" },
+      { id: "t5", text: "Every element of $A$ is in $C$, so $A \\subseteq C$.", role: "conclusion" },
+    ],
+    tasks: [
+      {
+        type: "deduce",
+        prompt: "From $A \\subseteq B$ and $B \\subseteq C$, what follows?",
+        premises: ["A ⊆ B", "B ⊆ C"],
+        answer: "A ⊆ C",
+        accepted: ["A is a subset of C"],
+        hints: [
+          "Follow one element: if x is in A, where else is it?",
+          "x ∈ A implies x ∈ B, and x ∈ B implies x ∈ C.",
+          "That is exactly the meaning of A ⊆ C.",
+        ],
+        explanation:
+          "Subset is transitive: membership propagates along the chain.",
+        difficulty: "intermediate",
+      },
+    ],
+  });
+
+  P.define({
+    id: "proof:modus-ponens",
+    title: "Modus ponens",
+    subject: "Logic",
+    method: "direct",
+    concepts: ["concept:proposition", "concept:logic-connective", "concept:direct-proof"],
+    statement: "From $P \\to Q$ and $P$, conclude $Q$.",
+    steps: [
+      { id: "m1", text: "We are given $P \\to Q$: if $P$ is true then $Q$ is true.", role: "assumption" },
+      { id: "m2", text: "We are given $P$ is true.", role: "assumption" },
+      { id: "m3", text: "Applying the implication to the true statement $P$, $Q$ must be true.", role: "step" },
+      { id: "m4", text: "Therefore $Q$.", role: "conclusion" },
+    ],
+    tasks: [
+      {
+        type: "deduce",
+        prompt: "What follows from $P \\to Q$ and $P$?",
+        premises: ["P → Q", "P"],
+        answer: "Q",
+        hints: [
+          "The implication says: whenever P holds, Q holds.",
+          "P is known to hold.",
+          "So Q holds.",
+        ],
+        explanation:
+          "This inference is called modus ponens. Its truth table has no case where both premises are true and Q is false.",
+        difficulty: "easy",
+      },
+    ],
+  });
+
 })(typeof window !== "undefined" ? window : globalThis);
